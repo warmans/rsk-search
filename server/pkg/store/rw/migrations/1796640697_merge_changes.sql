@@ -1,0 +1,1 @@
+UPDATE transcript_change SET merged=true WHERE id IN ('C4AtNmRTNoox456WcFsTRE');
