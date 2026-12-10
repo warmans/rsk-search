@@ -12,8 +12,8 @@ server {
 
 # main server block
 server {
-	listen 443 ssl http2 default_server;
-	listen [::]:443 ssl http2 default_server;
+	listen 443 ssl default_server;
+	listen [::]:443 ssl default_server;
 
 	root /config/www;
 	index index.html index.htm index.php;
@@ -29,8 +29,7 @@ server {
 	# enable for ldap auth
 	#include /config/nginx/ldap.conf;
 
-	# enable for Authelia
-	#include /config/nginx/authelia-server.conf;
+	# enable for Authelnclude /config/nginx/authelia-server.conf;
 
 	# enable for geo blocking
 	# See /config/nginx/geoip2.conf for more information.
@@ -83,8 +82,8 @@ server {
 # sample reverse proxy config without url base, but as a subdomain "cp", ip and port same as above
 # notice this is a new server block, you need a new server block for each subdomain
 server {
-       listen 443 ssl http2;
-       listen [::]:443 ssl http2;
+       listen 443 ssl;
+       listen [::]:443 ssl;
 
        server_name metrics.*;
 

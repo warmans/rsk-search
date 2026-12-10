@@ -325,6 +325,26 @@ func (e *Transcript) GetDialogAtPosition(pos string) (time.Duration, time.Durati
 	return max(0, startOffset), min(maximumPossibleOffset, endOffset), dialog, nil
 }
 
+// GetDialogLinesAtPosition returns the dialog identified by a position specification e.g. "20-30".
+// A timestamp range cannot be used for this where lines start at the same moment e.g. a song
+// marker and the first line after it.
+func (e *Transcript) GetDialogLinesAtPosition(pos string) ([]Dialog, error) {
+	startPos, endPos, err := parsePositionRange(pos)
+	if err != nil {
+		return nil, err
+	}
+	dialog := []Dialog{}
+	for _, d := range e.Transcript {
+		if d.Position > endPos {
+			break
+		}
+		if d.Position >= startPos {
+			dialog = append(dialog, d)
+		}
+	}
+	return dialog, nil
+}
+
 // GetEpisodeLength extracts the episode length
 func (e *Transcript) GetEpisodeLength() (time.Duration, error) {
 	if _, ok := e.Meta[MetadataTypeDurationMs]; !ok {

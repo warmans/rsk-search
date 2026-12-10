@@ -9,11 +9,13 @@ import (
 	"github.com/warmans/rsk-search/pkg/discord"
 	"github.com/warmans/rsk-search/pkg/discord/common"
 	"github.com/warmans/rsk-search/pkg/filter"
+	"github.com/warmans/rsk-search/pkg/gif"
 	"github.com/warmans/rsk-search/pkg/searchterms"
 	"github.com/warmans/rsk-search/pkg/util"
 	"go.uber.org/zap"
 	"io"
 	"net/http"
+	"net/url"
 	"strconv"
 	"strings"
 	"time"
@@ -50,14 +52,21 @@ func withAudioExtendOrTrim(duration time.Duration) stateOpt {
 	}
 }
 
+func withDialogOverride(override map[int32]string) stateOpt {
+	return func(c *ScrimpState) {
+		c.DialogOverride = override
+	}
+}
+
 type ScrimpState struct {
-	EpisodeID         string          `json:"e,omitempty"`
-	StartLine         int32           `json:"s,omitempty"`
-	EndLine           int32           `json:"f,omitempty"`
-	NumContextLines   int             `json:"c,omitempty"`
-	AudioShift        time.Duration   `json:"as,omitempty"`
-	AudioExtendOrTrim time.Duration   `json:"ae,omitempty"`
-	ContentModifier   ContentModifier `json:"t,omitempty"`
+	EpisodeID         string           `json:"e,omitempty"`
+	StartLine         int32            `json:"s,omitempty"`
+	EndLine           int32            `json:"f,omitempty"`
+	NumContextLines   int              `json:"c,omitempty"`
+	AudioShift        time.Duration    `json:"as,omitempty"`
+	AudioExtendOrTrim time.Duration    `json:"ae,omitempty"`
+	ContentModifier   ContentModifier  `json:"t,omitempty"`
+	DialogOverride    map[int32]string `json:"o,omitempty"` // the text of lines edited for a gif, by line position
 }
 
 func (c ScrimpState) String() string {
@@ -73,6 +82,7 @@ func (c ScrimpState) withOption(options ...stateOpt) ScrimpState {
 		ContentModifier:   c.ContentModifier,
 		AudioShift:        c.AudioShift,
 		AudioExtendOrTrim: c.AudioExtendOrTrim,
+		DialogOverride:    c.DialogOverride,
 	}
 	for _, v := range options {
 		v(clone)
@@ -80,13 +90,44 @@ func (c ScrimpState) withOption(options ...stateOpt) ScrimpState {
 	return *clone
 }
 
+// dialogText returns the text a line is given in a gif, which is the edited one if it has
+// been edited.
+func (c ScrimpState) dialogText(line *api.Dialog) string {
+	if text, ok := c.DialogOverride[line.Pos]; ok {
+		return text
+	}
+	return line.Content
+}
+
+// hasEditedDialog reports whether any of the selected lines has been edited. An edit stays
+// with its line while the selection changes, so it only counts while that line is selected.
+func (c ScrimpState) hasEditedDialog() bool {
+	for position := range c.DialogOverride {
+		if position >= c.StartLine && position <= c.EndLine {
+			return true
+		}
+	}
+	return false
+}
+
+const (
+	// dialogSeparator divides one line of dialog from the next in the text they are edited in
+	dialogSeparator = "---"
+
+	// maxStateLength leaves room for the rest of the message the state is stored in, which
+	// discord limits to 2000 characters
+	maxStateLength = 1500
+)
+
 type Action string
 
 const (
-	ActionNone               Action = ""
-	ActionUpdateState        Action = "sta"
-	ActionOpenAudioEditModal Action = "oaem"
-	ActionCompleteQuery      Action = "cfm"
+	ActionNone                Action = ""
+	ActionUpdateState         Action = "sta"
+	ActionOpenAudioEditModal  Action = "oaem"
+	ActionOpenDialogEditModal Action = "odem"
+	ActionDialogEdit          Action = "de"
+	ActionCompleteQuery       Action = "cfm"
 )
 
 type ContentModifier uint8
@@ -196,15 +237,17 @@ func (b *SearchCommand) Options() []*discordgo.ApplicationCommandOption {
 
 func (b *SearchCommand) ButtonHandlers() discord.InteractionHandlers {
 	return discord.InteractionHandlers{
-		string(ActionCompleteQuery):      b.queryComplete,
-		string(ActionOpenAudioEditModal): b.handleOpenAudioEditModal,
-		string(ActionUpdateState):        b.handleStateUpdate,
+		string(ActionCompleteQuery):       b.queryComplete,
+		string(ActionOpenAudioEditModal):  b.handleOpenAudioEditModal,
+		string(ActionOpenDialogEditModal): b.handleOpenDialogEditModal,
+		string(ActionUpdateState):         b.handleStateUpdate,
 	}
 }
 
 func (b *SearchCommand) ModalHandlers() discord.InteractionHandlers {
 	return discord.InteractionHandlers{
-		"se": b.handleAudioEdit,
+		"se":                     b.handleAudioEdit,
+		string(ActionDialogEdit): b.handleDialogEdit,
 	}
 }
 
@@ -351,6 +394,14 @@ func (b *SearchCommand) queryComplete(s *discordgo.Session, i *discordgo.Interac
 }
 
 func (b *SearchCommand) updatePreview(s *discordgo.Session, i *discordgo.InteractionCreate, state ScrimpState) error {
+	// this has to happen before the interaction is responded to so that a selection that is
+	// too long for a gif can be rejected without replacing the current preview
+	if state.ContentModifier == ContentModifierGifOnly {
+		if err := b.checkGifSelection(state); err != nil {
+			return err
+		}
+	}
+
 	username := "unknown"
 	if i.Member != nil {
 		username = i.Member.DisplayName()
@@ -442,7 +493,7 @@ func (b *SearchCommand) buttons(state ScrimpState, maxDialogOffset int32) []disc
 			),
 		})
 	}
-	if state.EndLine-state.StartLine < 25 && state.ContentModifier != ContentModifierGifOnly {
+	if state.EndLine-state.StartLine < 25 {
 		if state.StartLine > 0 {
 			editRow1 = append(editRow1, discordgo.Button{
 				// Label is what the user will see on the button.
@@ -613,7 +664,7 @@ func (b *SearchCommand) buttons(state ScrimpState, maxDialogOffset int32) []disc
 			})
 		}
 	}
-	if state.StartLine == state.EndLine && state.NumContextLines == 0 {
+	if state.NumContextLines == 0 {
 		if state.ContentModifier != ContentModifierGifOnly {
 			postButtons.Components = append(postButtons.Components,
 				discordgo.Button{
@@ -649,6 +700,15 @@ func (b *SearchCommand) buttons(state ScrimpState, maxDialogOffset int32) []disc
 						StateUpdate{Type: StateUpdateSetContentModifier, Value: fmt.Sprint(ContentModifierGifOnly)},
 					),
 				},
+				discordgo.Button{
+					Label: "Edit Text",
+					Emoji: &discordgo.ComponentEmoji{
+						Name: "📝",
+					},
+					// marked while any of the selected lines has been edited
+					Style:    successButtonIfTrue(state.hasEditedDialog()),
+					CustomID: fmt.Sprintf("%s:%s", b.Name(), ActionOpenDialogEditModal),
+				},
 			)
 		}
 	}
@@ -656,6 +716,13 @@ func (b *SearchCommand) buttons(state ScrimpState, maxDialogOffset int32) []disc
 	buttons = append(buttons, postButtons)
 
 	return buttons
+}
+
+func successButtonIfTrue(condition bool) discordgo.ButtonStyle {
+	if condition {
+		return discordgo.SuccessButton
+	}
+	return discordgo.SecondaryButton
 }
 
 func (b *SearchCommand) audioFileResponse(
@@ -700,13 +767,14 @@ func (b *SearchCommand) audioFileResponse(
 	cancelFunc := func() {}
 
 	if state.ContentModifier == ContentModifierGifOnly {
-		audioFileURL := fmt.Sprintf(
-			"%s/dl/media/%s.gif?ts=%d-%d",
-			b.webUrl,
-			dialog.TranscriptMeta.ShortId,
-			dialog.Dialog[0].OffsetMs,
-			dialog.Dialog[len(dialog.Dialog)-1].OffsetMs+dialog.Dialog[len(dialog.Dialog)-1].DurationMs,
-		)
+		// the server renders the transcript's own text unless every line is given its text
+		query := url.Values{"pos": {fmt.Sprintf("%d-%d", state.StartLine, state.EndLine)}}
+		if state.hasEditedDialog() {
+			for _, line := range dialog.Dialog {
+				query.Add("text", state.dialogText(line))
+			}
+		}
+		audioFileURL := fmt.Sprintf("%s/dl/media/%s.gif?%s", b.webUrl, dialog.TranscriptMeta.ShortId, query.Encode())
 		resp, err := http.Get(audioFileURL)
 		if err != nil {
 			return nil, 0, func() {}, fmt.Errorf("failed to fetch selected line")
@@ -723,16 +791,20 @@ func (b *SearchCommand) audioFileResponse(
 		cancelFunc = func() {
 			_ = resp.Body.Close()
 		}
+		editedLabel := ""
+		if state.hasEditedDialog() {
+			editedLabel = " (edited)"
+		}
 		content = fmt.Sprintf(
-			"`%s` @ `%s - %s` | [%s](%s) | Posted by %s",
+			"`%s` @ `%s - %s`%s | [%s](%s) | Posted by %s",
 			dialog.TranscriptMeta.Id,
 			(time.Duration(dialog.Dialog[0].OffsetMs)).String(),
 			(time.Duration(dialog.Dialog[len(dialog.Dialog)-1].OffsetMs + dialog.Dialog[len(dialog.Dialog)-1].DurationMs)).String(),
+			editedLabel,
 			strings.TrimPrefix(b.webUrl, "https://"),
 			fmt.Sprintf("%s/ep/%s#pos-%d-%d", b.webUrl, state.EpisodeID, state.StartLine, state.EndLine),
 			username,
 		)
-
 	} else {
 		if state.ContentModifier != ContentModifierTextOnly {
 			audioFileURL := fmt.Sprintf(
@@ -1000,9 +1072,159 @@ func (b *SearchCommand) handleAudioEdit(s *discordgo.Session, i *discordgo.Inter
 	return nil
 }
 
+// fetchDialog returns the dialog selected in a preview.
+func (b *SearchCommand) fetchDialog(state ScrimpState) (*api.TranscriptDialog, error) {
+	dialog, err := b.transcriptApiClient.GetTranscriptDialog(context.Background(), &api.GetTranscriptDialogRequest{
+		Epid: state.EpisodeID,
+		Range: &api.DialogRange{
+			Start: state.StartLine,
+			End:   state.EndLine,
+		},
+	})
+	if err != nil {
+		return nil, fmt.Errorf("failed to fetch selected line")
+	}
+	return dialog, nil
+}
+
+func (b *SearchCommand) handleOpenDialogEditModal(s *discordgo.Session, i *discordgo.InteractionCreate, args ...string) error {
+	state, err := extractStateFromBody[ScrimpState](i.Message)
+	if err != nil {
+		return err
+	}
+	dialog, err := b.fetchDialog(*state)
+	if err != nil {
+		return err
+	}
+
+	// each line is shown with the text it currently has, so that an edit can be corrected
+	text := make([]string, len(dialog.Dialog))
+	for k, line := range dialog.Dialog {
+		text[k] = state.dialogText(line)
+	}
+	value := strings.Join(text, "\n"+dialogSeparator+"\n")
+	if len(value) > gif.MaxTextLength {
+		return fmt.Errorf("the selected dialog is too long to edit (max %d bytes)", gif.MaxTextLength)
+	}
+
+	return s.InteractionRespond(i.Interaction, &discordgo.InteractionResponse{
+		Type: discordgo.InteractionResponseModal,
+		Data: &discordgo.InteractionResponseData{
+			CustomID: fmt.Sprintf("%s:%s", b.Name(), ActionDialogEdit),
+			Title:    "Edit Text",
+			Components: []discordgo.MessageComponent{
+				discordgo.ActionsRow{
+					Components: []discordgo.MessageComponent{
+						discordgo.TextInput{
+							CustomID:  "dialog",
+							Label:     "Dialog (separate lines with ---)",
+							Style:     discordgo.TextInputParagraph,
+							Required:  false,
+							MaxLength: gif.MaxTextLength,
+							Value:     value,
+						},
+					},
+				},
+			},
+		},
+	})
+}
+
+func (b *SearchCommand) handleDialogEdit(s *discordgo.Session, i *discordgo.InteractionCreate, args ...string) error {
+	state, err := extractStateFromBody[ScrimpState](i.Message)
+	if err != nil {
+		return err
+	}
+	dialog, err := b.fetchDialog(*state)
+	if err != nil {
+		return err
+	}
+	text := splitDialogText(i.Interaction.ModalSubmitData().Components[0].(*discordgo.ActionsRow).Components[0].(*discordgo.TextInput).Value)
+	if len(text) != len(dialog.Dialog) {
+		return fmt.Errorf("the number of lines must stay at %d", len(dialog.Dialog))
+	}
+
+	// only lines that differ from the transcript are kept, so that restoring the original
+	// text of a line undoes its edit
+	override := map[int32]string{}
+	for k, line := range dialog.Dialog {
+		if text[k] != strings.TrimSpace(line.Content) {
+			override[line.Pos] = text[k]
+		}
+	}
+	if len(override) == 0 {
+		override = nil
+	}
+	edited := state.withOption(withDialogOverride(override))
+
+	// these checks have to happen before the interaction is responded to so that an edit that
+	// can't be used is rejected without replacing the current preview. The text travels in the
+	// request made for the gif, and the edited lines are stored in the message.
+	length := 0
+	for _, line := range dialog.Dialog {
+		length += len(edited.dialogText(line))
+	}
+	if length > gif.MaxTextLength {
+		return fmt.Errorf("the text is too long for a gif (max %d bytes)", gif.MaxTextLength)
+	}
+	if len(edited.String()) > maxStateLength {
+		return fmt.Errorf("the edited text is too long to store (max %d bytes)", maxStateLength)
+	}
+
+	return b.updatePreview(s, i, edited)
+}
+
+// splitDialogText splits the text the dialog is edited in back into one entry per line. A
+// line holding only the separator divides one line of dialog from the next.
+func splitDialogText(text string) []string {
+	lines := []string{""}
+	for _, line := range strings.Split(strings.ReplaceAll(text, "\r\n", "\n"), "\n") {
+		if strings.TrimSpace(line) == dialogSeparator {
+			lines = append(lines, "")
+			continue
+		}
+		lines[len(lines)-1] += line + "\n"
+	}
+	for k, line := range lines {
+		lines[k] = strings.TrimSpace(line)
+	}
+	return lines
+}
+
 func createFileName(dialog *api.TranscriptDialog, suffix string) string {
 	if contentFilename := contentToFilename(dialog.Dialog[0].Content); contentFilename != "" {
 		return fmt.Sprintf("%s.%s", contentFilename, suffix)
 	}
 	return fmt.Sprintf("%s-%d.%s", dialog.TranscriptMeta.Id, dialog.Dialog[0].Pos, suffix)
+}
+
+func (b *SearchCommand) checkGifSelection(state ScrimpState) error {
+	dialog, err := b.fetchDialog(state)
+	if err != nil {
+		return err
+	}
+	if !gifSelectionFits(gifLines(dialog.Dialog)) {
+		return fmt.Errorf("the selection is too long for a gif (max %s)", gif.MaxDuration)
+	}
+	return nil
+}
+
+// gifSelectionFits reports whether every line can be shown in full in a single gif. A
+// single line always fits because it is only ever cut off at the maximum gif duration.
+func gifSelectionFits(lines []gif.Line) bool {
+	_, truncated := gif.Plan(lines)
+	return !truncated || len(lines) == 1
+}
+
+func gifLines(dialog []*api.Dialog) []gif.Line {
+	lines := make([]gif.Line, 0, len(dialog))
+	for _, d := range dialog {
+		lines = append(lines, gif.Line{
+			Actor: d.Actor,
+			Text:  d.Content,
+			Start: time.Duration(d.OffsetMs) * time.Millisecond,
+			End:   time.Duration(d.OffsetMs+d.DurationMs) * time.Millisecond,
+		})
+	}
+	return lines
 }

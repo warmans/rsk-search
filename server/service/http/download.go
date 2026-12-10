@@ -7,6 +7,7 @@ import (
 	"math/rand/v2"
 	"net/http"
 	"os"
+	"os/exec"
 	"path"
 	"strconv"
 	"strings"
@@ -18,6 +19,7 @@ import (
 	ffmpeg_go "github.com/warmans/ffmpeg-go/v2"
 	"github.com/warmans/rsk-search/pkg/archive"
 	"github.com/warmans/rsk-search/pkg/data"
+	"github.com/warmans/rsk-search/pkg/gif"
 	"github.com/warmans/rsk-search/pkg/mediacache"
 	"github.com/warmans/rsk-search/pkg/meta"
 	"github.com/warmans/rsk-search/pkg/models"
@@ -224,51 +226,24 @@ func (c *DownloadService) servePartialAudioFile(
 
 	switch options.wantFormat {
 	case "gif":
-		rawDialog := episode.GetDialogAtTimestampRange(startTimestamp, endTimestamp)
-
-		// todo concat videos to for multiple lines
-		if len(rawDialog) != 1 {
-			return fmt.Errorf("can only create a gif of a single line")
+		dialog, err := dialogForGif(episode, req.URL.Query().Get("pos"), startTimestamp, endTimestamp)
+		if err == nil {
+			dialog, err = dialogWithText(dialog, req.URL.Query()["text"])
 		}
-		dialog := []string{}
-		for _, v := range rawDialog {
-			dialog = append(dialog, v.Content)
+		if err != nil {
+			// nothing has been written yet so the client can still be told what was wrong
+			http.Error(resp, err.Error(), http.StatusBadRequest)
+			return err
+		}
+		segments, _ := gif.Plan(gifLines(dialog))
+		if len(segments) == 0 {
+			return fmt.Errorf("no dialog found to create a gif from")
 		}
 
 		format = "gif"
 		mimeType = "image/gif"
-		writeData = func(ss time.Duration, to time.Duration, w io.Writer) error {
-
-			videoName := c.getVideoPartialName(rawDialog[0].Actor)
-			args := ffmpeg_go.KwArgs{}
-			if strings.HasSuffix(videoName, ".mp4") {
-				args["ss"] = fmt.Sprintf("%d", rand.IntN(5))
-			}
-
-			return ffmpeg_go.
-				Output(
-					[]*ffmpeg_go.Stream{
-						ffmpeg_go.Input(
-							fmt.Sprintf(
-								"%s/%s",
-								c.serviceConfig.VideoPartialsBasePath,
-								videoName,
-							),
-							args,
-						),
-					},
-					"pipe:",
-					ffmpeg_go.KwArgs{
-						"format": "gif",
-						"t":      fmt.Sprintf("%0.2f", (endTimestamp - startTimestamp).Seconds()),
-						"filter_complex": fmt.Sprintf(
-							"scale=596:336,drawtext=text='%s':fontcolor=white:fontsize=16:box=1:boxcolor=black@0.5:boxborderw=5:x=(w-text_w)/2:y=(h-(text_h+10))",
-							util.FfmpegSanitizeDrawtext(FormatGifText(56, reSplitDialog(dialog))),
-						),
-					},
-				).
-				WithOutput(w, os.Stderr).
-				Run()
+		writeData = func(_ time.Duration, _ time.Duration, w io.Writer) error {
+			return c.renderGif(req.Context(), segments, w)
 		}
 	case "webm":
 		format = "webm"
@@ -474,7 +449,7 @@ func (c *DownloadService) DownloadEpisodeMedia(resp http.ResponseWriter, req *ht
 			// serve partial video
 			case "gif":
 				countingResp := NewCountingResponseWriter(resp)
-				c.downloadGif(req.Context(), countingResp, episode, startTimestamp, endTimestamp, customText)
+				c.downloadGif(req.Context(), countingResp, episode, startTimestamp, endTimestamp, customText, req.URL.Query()["text"])
 				c.recordDownloadUsage(req.Context(), "gif", episode.ShortID(), countingResp.BytesWritten())
 				return
 				// serve partial audio
@@ -597,20 +572,29 @@ func (c *DownloadService) DownloadFile(resp http.ResponseWriter, req *http.Reque
 	c.recordDownloadUsage(req.Context(), "file", fileName, countingResp.BytesWritten())
 }
 
-func (c *DownloadService) downloadGif(ctx context.Context, resp http.ResponseWriter, episode *models.Transcript, startTimestamp time.Duration, endTimestamp time.Duration, customText *string) {
+func (c *DownloadService) downloadGif(ctx context.Context, resp http.ResponseWriter, episode *models.Transcript, startTimestamp time.Duration, endTimestamp time.Duration, customText *string, text []string) {
 
-	c.logger.Debug("Exporting gif", zap.Duration("start", startTimestamp), zap.Duration("end", endTimestamp), zap.Stringp("custom_text", customText))
+	c.logger.Debug("Exporting gif", zap.Duration("start", startTimestamp), zap.Duration("end", endTimestamp), zap.Stringp("custom_text", customText), zap.Int("num_lines_with_text", len(text)))
 
 	clipDuration := endTimestamp - startTimestamp
-	if clipDuration > time.Second*15 {
+	if clipDuration > gif.MaxDuration {
 		// clip dialog to the maximum
-		endTimestamp = startTimestamp + time.Second*15
+		endTimestamp = startTimestamp + gif.MaxDuration
 	}
 	cacheKey := fmt.Sprintf("%s-%s-%s.gif", episode.ShortID(), startTimestamp.String(), endTimestamp.String())
 	startTime := time.Now()
 
-	disableCaching := false
+	// a gif with changed text is for one request only so it must not be cached
+	disableCaching := len(text) > 0
 	dialog := reSplitDialog(episode.GetDialogContentAtTimestampRange(startTimestamp, endTimestamp))
+	if len(text) > 0 {
+		lines, err := dialogWithText(episode.GetDialogAtTimestampRange(startTimestamp, endTimestamp), text)
+		if err != nil {
+			http.Error(resp, err.Error(), http.StatusBadRequest)
+			return
+		}
+		dialog = reSplitDialog(dialogContent(lines))
+	}
 	if customText != nil {
 		disableCaching = true
 		if *customText == "" {
@@ -634,7 +618,7 @@ func (c *DownloadService) downloadGif(ctx context.Context, resp http.ResponseWri
 				ffmpeg_go.KwArgs{
 					"format": "gif",
 					"filter_complex": fmt.Sprintf(
-						"[0:v]drawtext=text='%s':fontcolor=white:fontsize=16:box=1:boxcolor=black@0.5:boxborderw=5:x=(w-text_w)/2:y=(h-(text_h+10))",
+						"[0:v]drawtext=text='%s':expansion=none:fontcolor=white:fontsize=16:box=1:boxcolor=black@0.5:boxborderw=5:x=(w-text_w)/2:y=(h-(text_h+10))",
 						util.FfmpegSanitizeDrawtext(FormatGifText(56, dialog)),
 					),
 				},
@@ -737,6 +721,168 @@ func (c *DownloadService) getVideoPartialName(actor string) string {
 		return names[rand.IntN(len(names))]
 	}
 	return "xfm.jpg"
+}
+
+// dialogForGif returns the dialog a gif is made from. A request that identifies the
+// dialog by position gets exactly those lines. One that gives a timestamp range gets
+// every line starting within it, which cannot tell apart lines that start at the same
+// moment e.g. a song marker and the first line after it.
+func dialogForGif(episode *models.Transcript, position string, startTimestamp time.Duration, endTimestamp time.Duration) ([]models.Dialog, error) {
+	if position != "" {
+		return episode.GetDialogLinesAtPosition(position)
+	}
+	return episode.GetDialogAtTimestampRange(startTimestamp, endTimestamp), nil
+}
+
+// dialogWithText replaces the text of each line with the matching entry of text. An entry
+// must be given for every line, as the bot does for a gif whose lines have been edited.
+func dialogWithText(dialog []models.Dialog, text []string) ([]models.Dialog, error) {
+	if len(text) == 0 {
+		return dialog, nil
+	}
+	if len(text) != len(dialog) {
+		return nil, fmt.Errorf("expected text for %d lines but got %d", len(dialog), len(text))
+	}
+	length := 0
+	for _, line := range text {
+		length += len(line)
+	}
+	if length > gif.MaxTextLength {
+		return nil, fmt.Errorf("the text of a gif cannot be longer than %d bytes", gif.MaxTextLength)
+	}
+	for i, line := range text {
+		dialog[i].Content = line
+	}
+	return dialog, nil
+}
+
+func dialogContent(dialog []models.Dialog) []string {
+	content := make([]string, len(dialog))
+	for i, d := range dialog {
+		content[i] = d.Content
+	}
+	return content
+}
+
+func gifLines(dialog []models.Dialog) []gif.Line {
+	lines := make([]gif.Line, 0, len(dialog))
+	for _, d := range dialog {
+		lines = append(lines, gif.Line{
+			Actor: d.Actor,
+			Text:  d.Content,
+			Start: d.Timestamp,
+			End:   d.Timestamp + d.Duration,
+		})
+	}
+	return lines
+}
+
+const gifRenderTimeout = 30 * time.Second
+
+// renderGif stitches together one clip per segment so that each line of dialog
+// is shown, with the clip matching its actor, for the duration of the line.
+func (c *DownloadService) renderGif(ctx context.Context, segments []gif.Segment, w io.Writer) error {
+	ctx, cancel := context.WithTimeout(ctx, gifRenderTimeout)
+	defer cancel()
+
+	args := gifArgs(segments, func(actor string) string {
+		return path.Join(c.serviceConfig.VideoPartialsBasePath, c.getVideoPartialName(actor))
+	})
+	c.logger.Debug("Rendering gif", zap.String("cmd", strings.Join(append([]string{"ffmpeg"}, args...), " ")))
+
+	cmd := exec.CommandContext(ctx, "ffmpeg", args...)
+	cmd.Stdout = w
+	cmd.Stderr = os.Stderr
+	if err := cmd.Run(); err != nil {
+		if ctxErr := ctx.Err(); ctxErr != nil {
+			return fmt.Errorf("gif render was interrupted: %w", ctxErr)
+		}
+		return fmt.Errorf("gif render failed: %w", err)
+	}
+	return nil
+}
+
+const (
+	// gifClipSeekRange is the part of a clip within which a line is started. Every clip is
+	// longer than this, so a start is always a real position in the clip.
+	gifClipSeekRange = 5 * time.Second
+
+	// gifSeekGap is how far a line's start is kept from the start of the same actor's
+	// previous line, so that their lines don't show the same animation.
+	gifSeekGap = time.Second
+)
+
+// randomSeekAfter chooses where a line starts within its actor's clip. The start is
+// random and, if the actor's previous line started at prev, at least gifSeekGap from it.
+func randomSeekAfter(prev time.Duration, hasPrev bool) time.Duration {
+	span := gifClipSeekRange
+	if hasPrev {
+		// a gap on both sides of prev, one of which is wrapped around the end of the range
+		span -= 2 * gifSeekGap
+	}
+	seek := time.Duration(rand.IntN(int(span/time.Millisecond))) * time.Millisecond
+	if hasPrev {
+		// wrapping around keeps every start outside the gap around prev equally likely
+		seek = (prev + gifSeekGap + seek) % gifClipSeekRange
+	}
+	return seek
+}
+
+// gifArgs builds the ffmpeg arguments that render the segments as a single gif
+// to stdout. Each segment is looped to fill the duration of its line, overlaid
+// with its text and concatenated with the segments around it. The clips are
+// looped because a line is often longer than the clip available for its actor.
+func gifArgs(segments []gif.Segment, videoPartial func(actor string) string) []string {
+	args := []string{"-hide_banner", "-loglevel", "error"}
+	filters := make([]string, 0, len(segments)+1)
+	stitched := strings.Builder{}
+
+	// concat refuses to join clips with different pixel aspect ratios, and a gif has square
+	// pixels regardless, so they are all normalized before being stitched together.
+	normalized := "scale=596:336,setsar=1"
+
+	// an actor keeps the same clip for the whole gif so they don't change scene between
+	// lines, but each of their lines starts at a different point in it
+	clips := map[string]string{}
+	starts := map[string]time.Duration{}
+	for i, segment := range segments {
+		clip, ok := clips[segment.Actor]
+		if !ok {
+			clip = videoPartial(segment.Actor)
+			clips[segment.Actor] = clip
+		}
+		if strings.HasSuffix(clip, ".mp4") {
+			previous, hasPrevious := starts[segment.Actor]
+			start := randomSeekAfter(previous, hasPrevious)
+			starts[segment.Actor] = start
+			args = append(args, "-stream_loop", "-1", "-ss", fmt.Sprintf("%0.3f", start.Seconds()))
+		} else {
+			// anything that isn't a video is expected to be a still image
+			args = append(args, "-loop", "1")
+		}
+		args = append(args, "-t", fmt.Sprintf("%0.3f", segment.Duration.Seconds()), "-i", clip)
+
+		// a line whose text has been removed is shown without any text at all
+		overlay := ""
+		if text := util.FfmpegSanitizeDrawtext(FormatGifText(56, reSplitDialog([]string{segment.Text}))); text != "" {
+			overlay = fmt.Sprintf(
+				",drawtext=text='%s':expansion=none:fontcolor=white:fontsize=16:box=1:boxcolor=black@0.5:boxborderw=5:x=(w-text_w)/2:y=(h-(text_h+10))",
+				text,
+			)
+		}
+
+		label := fmt.Sprintf("v%d", i)
+		filters = append(filters, fmt.Sprintf("[%d:v]%s%s[%s]", i, normalized, overlay, label))
+		fmt.Fprintf(&stitched, "[%s]", label)
+	}
+
+	output := "[v0]"
+	if len(segments) > 1 {
+		filters = append(filters, fmt.Sprintf("%sconcat=n=%d:v=1:a=0[out]", stitched.String(), len(segments)))
+		output = "[out]"
+	}
+
+	return append(args, "-filter_complex", strings.Join(filters, ";"), "-map", output, "-f", "gif", "pipe:")
 }
 
 func (c *DownloadService) DownloadArchiveFile(resp http.ResponseWriter, req *http.Request) {
