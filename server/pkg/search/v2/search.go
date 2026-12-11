@@ -3,6 +3,10 @@ package v2
 import (
 	"context"
 	"fmt"
+	"sort"
+	"strconv"
+	"strings"
+
 	"github.com/blugelabs/bluge"
 	search2 "github.com/blugelabs/bluge/search"
 	"github.com/blugelabs/bluge/search/aggregations"
@@ -17,9 +21,6 @@ import (
 	"github.com/warmans/rsk-search/pkg/search"
 	"github.com/warmans/rsk-search/pkg/store/ro"
 	"go.uber.org/zap"
-	"sort"
-	"strconv"
-	"strings"
 )
 
 const (
@@ -295,7 +296,7 @@ func (s *Search) PredictSearchTerms(ctx context.Context, prefix string, exact bo
 			}
 		}
 
-		if !duplicate && stringsAreNotTooSimilar(prefix, p.Line) {
+		if !duplicate {
 			// highlight and fragment result
 			fragments := highlighter.BestFragments(next.Locations["content"], []byte(p.Line), 1)
 			if len(fragments) > 0 {
