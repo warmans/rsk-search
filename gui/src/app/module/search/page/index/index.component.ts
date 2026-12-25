@@ -24,6 +24,7 @@ import { EpisodeListComponent } from '../../component/episode-list/episode-list.
 import { EpisodeRatingsComponent } from '../../component/episode-ratings/episode-ratings.component';
 import { LoadingOverlayComponent } from '../../../shared/component/loading-overlay/loading-overlay.component';
 import { MatchedRowPosPipe } from '../../pipe/match-row-pos.pipe';
+import { WeekInHistoryComponent } from '../../component/week-in-history/week-in-history.component';
 
 @Component({
   selector: 'app-search-index',
@@ -39,6 +40,7 @@ import { MatchedRowPosPipe } from '../../pipe/match-row-pos.pipe';
     MarkdownComponent,
     EpisodeListComponent,
     EpisodeRatingsComponent,
+    WeekInHistoryComponent,
     LoadingOverlayComponent,
     MatchedRowPosPipe,
   ],
@@ -58,6 +60,8 @@ export class IndexComponent implements OnInit, OnDestroy {
   banner: { image: string; url: string };
 
   private unsubscribe$: EventEmitter<boolean> = new EventEmitter<boolean>();
+
+  showInfoPanel: boolean = false;
 
   activeInfoPanel: 'contribute' | 'changelog' | 'roadmap' = 'contribute';
   roadmapMarkdown: string = 'Loading...';

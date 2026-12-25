@@ -1,5 +1,16 @@
 @import "src/scss/variables";
 
+:host(.large) {
+  .episode-summary .icon {
+    width: 7rem;
+    height: 7rem;
+  }
+
+  .episode-summary .title {
+    font-size: 1.25rem;
+  }
+}
+
 .episode-summary {
   width: 100%;
 

@@ -1,0 +1,46 @@
+@if (featured || loading.length > 0) {
+  <div class="card mb-4">
+    <div class="card-header"><i class="bi-clock-history mr-2"></i>This week's episodes</div>
+    <div class="card-body">
+      <app-loading-spinner [loading]="loading.length > 0"></app-loading-spinner>
+      @if (featured) {
+        <p class="text-muted mb-2">First released this week in {{ featured.releaseDate | date: "yyyy" }}.</p>
+        <app-episode-summary [episode]="featured" [large]="true"></app-episode-summary>
+        @if (featuredTruncated) {
+          <a [routerLink]="['/ep', featured.id]">View full episode</a>
+        }
+      }
+      @if (others.length) {
+        <h6 class="font-weight-bold mt-3 mb-2">Also released this week</h6>
+        <ul class="list-unstyled mb-0">
+          @for (ep of others; track ep.id) {
+            <li class="d-flex align-items-center py-1">
+              <div class="thumb mr-2" [style.background-image]="'url(' + coverUrl(ep) + ')'"></div>
+              <a [routerLink]="['/ep', ep.id]">
+                {{ ep.shortId }}
+                @if (ep.name) {
+                  <span class="text-muted"> - {{ ep.name }}</span>
+                }
+              </a>
+              <span class="ml-auto pl-3 text-muted text-nowrap">{{ ep.releaseDate | date: "d MMM yyyy" }}</span>
+              <span class="play-column ml-3">
+                @if (canPlay(ep)) {
+                  <button
+                    type="button"
+                    class="play-pause"
+                    [class.playing]="isPlaying(ep)"
+                    [title]="isPlaying(ep) ? 'Pause' : 'Play'"
+                    [attr.aria-label]="(isPlaying(ep) ? 'Pause ' : 'Play ') + episodeLabel(ep)"
+                    (click)="toggleEpisode(ep)"
+                  >
+                    <i class="bi" [class.bi-pause-circle-fill]="isPlaying(ep)" [class.bi-play-circle-fill]="!isPlaying(ep)"></i>
+                  </button>
+                }
+              </span>
+            </li>
+          }
+        </ul>
+      }
+    </div>
+  </div>
+}

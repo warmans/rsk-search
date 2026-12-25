@@ -1,0 +1,31 @@
+@import "src/scss/variables";
+
+.thumb {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  background-color: $secondary;
+  background-position: center;
+  background-size: cover;
+  border-radius: 5px;
+}
+
+.play-column {
+  width: 2rem;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.play-pause {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: $text-muted;
+
+  &:hover,
+  &.playing {
+    color: $primary;
+  }
+}

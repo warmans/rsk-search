@@ -15,8 +15,12 @@ import { TimecodeAccuracyPipe } from '../../pipe/timecode-accuracy.pipe';
   styleUrls: ['./episode-summary.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [RouterLink, NgClass, SynopsesComponent, DecimalPipe, TitleCasePipe, DatePipe, FormatSecondsPipe, TimecodeAccuracyPipe],
+  host: { '[class.large]': 'large' },
 })
 export class EpisodeSummaryComponent implements OnInit, OnDestroy {
+  @Input()
+  large: boolean = false;
+
   @Input()
   set episode(value: RskShortTranscript) {
     this._episode = value;
