@@ -1,0 +1,1 @@
+UPDATE transcript_change SET merged=true WHERE id IN ('GEb89kaEC9GKMCj7JtL3LD', '2xE4Q23eJEKffQCPCa2Z4L', '2atpBAPE8LoNqcTygv7q2d');
