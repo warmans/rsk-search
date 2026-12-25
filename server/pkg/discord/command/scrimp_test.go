@@ -328,6 +328,28 @@ func submitDialogEdit(t *testing.T, command *SearchCommand, session *discordgo.S
 	))
 }
 
+// submitFileNameEdit dispatches the submission of the dialog used to rename the mp3 with the
+// given name typed into it.
+func submitFileNameEdit(t *testing.T, command *SearchCommand, session *discordgo.Session, discord *discordStub, state ScrimpState, name string) []discordRequest {
+	t.Helper()
+
+	return dispatch(t, command, session, discord, command.ModalHandlers(), string(ActionFileNameEdit), testInteraction(
+		discordgo.InteractionModalSubmit,
+		fmt.Sprintf("%s:%s", command.Name(), ActionFileNameEdit),
+		state,
+		map[string]any{
+			"components": []any{
+				map[string]any{
+					"type": 1,
+					"components": []any{
+						map[string]any{"type": 4, "custom_id": "filename", "value": name},
+					},
+				},
+			},
+		},
+	))
+}
+
 // testInteraction is an interaction with the preview message it concerns, as discord sends
 // it to the bot. data holds the fields of the interaction data other than the custom id.
 func testInteraction(kind discordgo.InteractionType, customID string, state ScrimpState, data map[string]any) map[string]any {
@@ -408,8 +430,9 @@ func (c *stubTranscriptClient) GetTranscriptDialog(_ context.Context, in *api.Ge
 }
 
 type discordRequest struct {
-	method string
-	body   []byte // the json payload of the request
+	method    string
+	body      []byte   // the json payload of the request
+	filenames []string // the names of the files sent with the payload
 }
 
 // discordStub stands in for the discord API so that interaction handlers can be
@@ -424,19 +447,30 @@ func (d *discordStub) roundTrip(req *http.Request) (*http.Response, error) {
 	if err != nil {
 		return nil, err
 	}
+	request := discordRequest{method: req.Method, body: body}
 	// requests with attachments are multipart with the json payload as the first part
 	if mediaType, params, parseErr := mime.ParseMediaType(req.Header.Get("Content-Type")); parseErr == nil && strings.HasPrefix(mediaType, "multipart/") {
-		part, err := multipart.NewReader(bytes.NewReader(body), params["boundary"]).NextPart()
-		if err != nil {
-			return nil, err
-		}
-		if body, err = io.ReadAll(part); err != nil {
-			return nil, err
+		parts := multipart.NewReader(bytes.NewReader(body), params["boundary"])
+		for {
+			part, err := parts.NextPart()
+			if err == io.EOF {
+				break
+			}
+			if err != nil {
+				return nil, err
+			}
+			if filename := part.FileName(); filename != "" {
+				request.filenames = append(request.filenames, filename)
+				continue
+			}
+			if request.body, err = io.ReadAll(part); err != nil {
+				return nil, err
+			}
 		}
 	}
 
 	d.mu.Lock()
-	d.requests = append(d.requests, discordRequest{method: req.Method, body: body})
+	d.requests = append(d.requests, request)
 	d.mu.Unlock()
 
 	status, responseBody := http.StatusNoContent, []byte(nil)
@@ -490,6 +524,18 @@ func (s *gifServer) requested() []url.Values {
 		queries[i] = requested.Query()
 	}
 	return queries
+}
+
+// newAudioServer stands in for the server that serves mp3s.
+func newAudioServer(t *testing.T) *httptest.Server {
+	t.Helper()
+
+	server := httptest.NewServer(http.HandlerFunc(func(resp http.ResponseWriter, req *http.Request) {
+		resp.Header().Set("Content-Type", "audio/mpeg")
+		_, _ = resp.Write([]byte("audio"))
+	}))
+	t.Cleanup(server.Close)
+	return server
 }
 
 // sentContent returns the content of the single message the bot sent to discord, whether that
@@ -877,5 +923,346 @@ func TestAPostedGifSaysThatItsTextWasEdited(t *testing.T) {
 	}
 	if !strings.Contains(content, "(edited)") {
 		t.Errorf("the posted message %q does not say that the text was edited", content)
+	}
+}
+
+func TestFileNameOverride(t *testing.T) {
+	tests := []struct {
+		name    string
+		typed   string
+		want    string
+		wantErr bool
+	}{
+		{
+			name:  "a name is kept as typed",
+			typed: "Karls Best-Bit_2",
+			want:  "Karls Best-Bit_2",
+		},
+		{
+			name:  "an extension typed at the end is left to be added",
+			typed: "best-bit.MP3",
+			want:  "best-bit",
+		},
+		{
+			name:  "an extension within the name is kept",
+			typed: "best.bit",
+			want:  "best.bit",
+		},
+		{
+			name:  "characters a file name can't hold are dropped",
+			typed: "karl's: best-bit?!/\\",
+			want:  "karls best-bit",
+		},
+		{
+			name:  "line breaks and tabs become spaces",
+			typed: "karls\n\tbest  bit",
+			want:  "karls best bit",
+		},
+		{
+			name:  "space around the name is trimmed",
+			typed: "  best bit  ",
+			want:  "best bit",
+		},
+		{
+			name:  "a long name is cut",
+			typed: strings.Repeat("a", maxFileNameLength+10),
+			want:  strings.Repeat("a", maxFileNameLength),
+		},
+		{
+			name:  "letters of any alphabet are kept",
+			typed: "café über 日本語",
+			want:  "café über 日本語",
+		},
+		{
+			name:  "emoji are dropped",
+			typed: "best 🔊bit",
+			want:  "best bit",
+		},
+		{
+			name:  "an empty name undoes the rename",
+			typed: "",
+			want:  "",
+		},
+		{
+			name:  "a name of spaces undoes the rename",
+			typed: "   ",
+			want:  "",
+		},
+		{
+			name:    "a name with nothing that can be a file name is refused",
+			typed:   "!?..--",
+			wantErr: true,
+		},
+		{
+			name:    "an extension alone is refused",
+			typed:   ".mp3",
+			wantErr: true,
+		},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			got, err := fileNameOverride(tt.typed)
+			if tt.wantErr {
+				if err == nil {
+					t.Errorf("fileNameOverride(%q) = %q, want an error", tt.typed, got)
+				}
+				return
+			}
+			if err != nil || got != tt.want {
+				t.Errorf("fileNameOverride(%q) = %q, %v, want %q", tt.typed, got, err, tt.want)
+			}
+		})
+	}
+}
+
+func TestRenameMP3IsOfferedWhileAnMP3IsPosted(t *testing.T) {
+	secondary, success := discordgo.SecondaryButton, discordgo.SuccessButton
+	tests := []struct {
+		name  string
+		state ScrimpState
+		want  *discordgo.ButtonStyle // nil while the preview holds no mp3
+	}{
+		{
+			name:  "offered while the mp3 is posted with the dialog",
+			state: ScrimpState{StartLine: 5, EndLine: 8, ContentModifier: ContentModifierNone},
+			want:  &secondary,
+		},
+		{
+			name:  "offered while the mp3 is posted alone",
+			state: ScrimpState{StartLine: 5, EndLine: 8, ContentModifier: ContentModifierAudioOnly},
+			want:  &secondary,
+		},
+		{
+			name:  "marked once the mp3 has been renamed",
+			state: ScrimpState{StartLine: 5, EndLine: 8, ContentModifier: ContentModifierAudioOnly, FileNameOverride: "renamed"},
+			want:  &success,
+		},
+		{
+			name:  "not offered while no mp3 is posted",
+			state: ScrimpState{StartLine: 5, EndLine: 8, ContentModifier: ContentModifierTextOnly},
+			want:  nil,
+		},
+		{
+			name:  "not offered in gif mode",
+			state: ScrimpState{StartLine: 5, EndLine: 8, ContentModifier: ContentModifierGifOnly},
+			want:  nil,
+		},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			var got *discordgo.ButtonStyle
+			for _, row := range (&SearchCommand{}).buttons(tt.state, 100) {
+				for _, component := range row.(discordgo.ActionsRow).Components {
+					if button := component.(discordgo.Button); button.Label == "Rename MP3" {
+						style := button.Style
+						got = &style
+					}
+				}
+			}
+			switch {
+			case got == nil && tt.want != nil:
+				t.Errorf("the preview offers no button to rename the mp3, want one of style %d", *tt.want)
+			case got != nil && tt.want == nil:
+				t.Errorf("the preview offers a button to rename the mp3 of style %d, want none", *got)
+			case got != nil && *got != *tt.want:
+				t.Errorf("the Rename MP3 button style is %d, want %d", *got, *tt.want)
+			}
+		})
+	}
+}
+
+func TestNoRowHoldsMoreButtonsThanDiscordAllows(t *testing.T) {
+	// discord refuses a message holding a row of more than five buttons
+	for _, modifier := range []ContentModifier{ContentModifierNone, ContentModifierAudioOnly, ContentModifierTextOnly, ContentModifierGifOnly} {
+		state := ScrimpState{StartLine: 5, EndLine: 8, ContentModifier: modifier, FileNameOverride: "renamed"}
+		rows := (&SearchCommand{}).buttons(state, 100)
+		if len(rows) > 5 {
+			t.Errorf("mode %d holds %d rows of buttons, want at most 5", modifier, len(rows))
+		}
+		for k, row := range rows {
+			if count := len(row.(discordgo.ActionsRow).Components); count > 5 {
+				t.Errorf("mode %d holds %d buttons in row %d, want at most 5", modifier, count, k)
+			}
+		}
+	}
+}
+
+func TestRenameMP3OpensADialogWithTheCurrentName(t *testing.T) {
+	command, session, discord := newTestSearchCommand(t, &stubTranscriptClient{dialog: gifTestDialog}, "")
+
+	state := ScrimpState{EpisodeID: "ep-xfm-S1E01", StartLine: 1, EndLine: 2, ContentModifier: ContentModifierAudioOnly, FileNameOverride: "renamed"}
+
+	// the dialog is opened by the button the preview holds
+	var rename *discordgo.Button
+	for _, row := range command.buttons(state, 100) {
+		for _, component := range row.(discordgo.ActionsRow).Components {
+			if button := component.(discordgo.Button); button.Label == "Rename MP3" {
+				rename = &button
+			}
+		}
+	}
+	if rename == nil {
+		t.Fatal("the preview holds no button to rename the mp3")
+	}
+	requests := dispatch(t, command, session, discord, command.ButtonHandlers(), string(ActionOpenFileNameEditModal), testInteraction(
+		discordgo.InteractionMessageComponent,
+		rename.CustomID,
+		state,
+		nil,
+	))
+
+	if len(requests) != 1 {
+		t.Fatalf("expected a single response, got %d", len(requests))
+	}
+	var modal struct {
+		Type int `json:"type"`
+		Data struct {
+			CustomID   string `json:"custom_id"`
+			Title      string `json:"title"`
+			Components []struct {
+				Components []struct {
+					CustomID  string `json:"custom_id"`
+					Style     int    `json:"style"`
+					Required  bool   `json:"required"`
+					MaxLength int    `json:"max_length"`
+					Value     string `json:"value"`
+				} `json:"components"`
+			} `json:"components"`
+		} `json:"data"`
+	}
+	if err := json.Unmarshal(requests[0].body, &modal); err != nil {
+		t.Fatal(err)
+	}
+	if modal.Type != int(discordgo.InteractionResponseModal) {
+		t.Errorf("responded with type %d, want a modal (%d)", modal.Type, discordgo.InteractionResponseModal)
+	}
+	if modal.Data.CustomID != "scrimp:fne" || modal.Data.Title != "Rename MP3" {
+		t.Errorf("opened modal %q titled %q", modal.Data.CustomID, modal.Data.Title)
+	}
+	if len(modal.Data.Components) != 1 || len(modal.Data.Components[0].Components) != 1 {
+		t.Fatalf("expected the modal to hold a single text box, got %s", requests[0].body)
+	}
+	input := modal.Data.Components[0].Components[0]
+	if input.CustomID != "filename" {
+		t.Errorf("the text box has the custom id %q", input.CustomID)
+	}
+	if input.Value != "renamed" {
+		t.Errorf("the text box holds %q, want the name the mp3 has been given", input.Value)
+	}
+	if input.Style != int(discordgo.TextInputShort) {
+		t.Errorf("the text box is of style %d, want a short one (%d)", input.Style, discordgo.TextInputShort)
+	}
+	if input.MaxLength != maxFileNameLength {
+		t.Errorf("the text box takes up to %d characters, want %d", input.MaxLength, maxFileNameLength)
+	}
+	if input.Required {
+		t.Errorf("the text box is required, want it left empty to name the mp3 after the dialog again")
+	}
+}
+
+var audioState = ScrimpState{
+	EpisodeID:       "ep-xfm-S1E01",
+	StartLine:       1,
+	EndLine:         2,
+	ContentModifier: ContentModifierAudioOnly,
+}
+
+// sentFile returns the names of the files sent with the last of the given requests.
+func sentFile(t *testing.T, requests []discordRequest) []string {
+	t.Helper()
+
+	if len(requests) == 0 {
+		t.Fatal("nothing was sent to discord")
+	}
+	return requests[len(requests)-1].filenames
+}
+
+func TestRenamingTheMP3NamesTheFileAndKeepsTheNameInThePreview(t *testing.T) {
+	command, session, discord := newTestSearchCommand(t, &stubTranscriptClient{dialog: gifTestDialog}, newAudioServer(t).URL)
+
+	requests := submitFileNameEdit(t, command, session, discord, audioState, "karls-best-bit.MP3")
+
+	// the preview is posted then edited, with the mp3 under its new name and a single extension
+	if len(requests) != 2 || requests[0].method != http.MethodPost || requests[1].method != http.MethodPatch {
+		t.Fatalf("expected the preview to be posted then edited, got %+v", requests)
+	}
+	if got := sentFile(t, requests); !slices.Equal(got, []string{"karls-best-bit.mp3"}) {
+		t.Errorf("sent the files %q, want the renamed mp3", got)
+	}
+
+	// the name is kept with the rest of the selection untouched
+	preview, _ := lastPreview(t, requests)
+	if preview.FileNameOverride != "karls-best-bit" {
+		t.Errorf("the preview keeps the name %q, want the one typed without its extension", preview.FileNameOverride)
+	}
+	if preview.StartLine != audioState.StartLine || preview.EndLine != audioState.EndLine || preview.ContentModifier != audioState.ContentModifier {
+		t.Errorf("the rename changed the rest of the selection: %+v", preview)
+	}
+}
+
+func TestTheNameStaysWhileTheSelectionIsEdited(t *testing.T) {
+	command, session, discord := newTestSearchCommand(t, &stubTranscriptClient{dialog: gifTestDialog}, newAudioServer(t).URL)
+
+	state := audioState
+	state.FileNameOverride = "renamed"
+	requests := pressButton(t, command, session, discord, state, StateUpdate{Type: StateUpdateAddPreviousLine})
+
+	preview, _ := lastPreview(t, requests)
+	if preview.FileNameOverride != "renamed" || preview.StartLine != 0 || preview.EndLine != 2 {
+		t.Errorf("after adding a line the preview is %+v, want the name kept with the selection", preview)
+	}
+	if got := sentFile(t, requests); !slices.Equal(got, []string{"renamed.mp3"}) {
+		t.Errorf("sent the files %q, want the renamed mp3", got)
+	}
+}
+
+func TestClearingTheNameNamesTheMP3AfterTheDialogAgain(t *testing.T) {
+	command, session, discord := newTestSearchCommand(t, &stubTranscriptClient{dialog: gifTestDialog}, newAudioServer(t).URL)
+
+	state := audioState
+	state.FileNameOverride = "renamed"
+	requests := submitFileNameEdit(t, command, session, discord, state, "")
+
+	// the first line of the dialog names the mp3 again
+	if got := sentFile(t, requests); !slices.Equal(got, []string{"one.mp3"}) {
+		t.Errorf("sent the files %q, want the mp3 named after the dialog", got)
+	}
+	preview, _ := lastPreview(t, requests)
+	if preview.FileNameOverride != "" {
+		t.Errorf("the preview keeps the name %q, want none", preview.FileNameOverride)
+	}
+}
+
+func TestARenameIsRefusedWhenNothingOfItCanBeAFileName(t *testing.T) {
+	command, session, discord := newTestSearchCommand(t, &stubTranscriptClient{dialog: gifTestDialog}, newAudioServer(t).URL)
+
+	state := audioState
+	state.FileNameOverride = "renamed"
+	requests := submitFileNameEdit(t, command, session, discord, state, "!?")
+
+	// the preview is left alone and the user told why
+	if content := sentContent(t, requests); content != "Request failed with error: the name must contain a letter or digit" {
+		t.Errorf("sent %q", content)
+	}
+}
+
+func TestAPostedMP3KeepsItsName(t *testing.T) {
+	audio := newAudioServer(t)
+	command, session, discord := newTestSearchCommand(t, &stubTranscriptClient{dialog: gifTestDialog}, audio.URL)
+
+	requests := submitFileNameEdit(t, command, session, discord, audioState, "karls-best-bit")
+	_, preview := lastPreview(t, requests)
+
+	// posting repeats the file of the preview, which discord reports back under the name it
+	// was given
+	discord.reset()
+	press := testInteractionOn(discordgo.InteractionMessageComponent, fmt.Sprintf("%s:%s", command.Name(), ActionCompleteQuery), preview, nil)
+	press["message"].(map[string]any)["attachments"] = []any{
+		map[string]any{"id": "1", "url": audio.URL + "/karls-best-bit.mp3", "filename": "karls-best-bit.mp3", "content_type": "audio/mpeg", "size": 5},
+	}
+	posted := dispatch(t, command, session, discord, command.ButtonHandlers(), string(ActionCompleteQuery), press)
+
+	if got := sentFile(t, posted); !slices.Equal(got, []string{"karls-best-bit.mp3"}) {
+		t.Errorf("posted the files %q, want the renamed mp3", got)
 	}
 }

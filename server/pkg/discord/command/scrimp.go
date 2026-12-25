@@ -16,9 +16,11 @@ import (
 	"io"
 	"net/http"
 	"net/url"
+	"regexp"
 	"strconv"
 	"strings"
 	"time"
+	"unicode/utf8"
 )
 
 type stateOpt func(c *ScrimpState)
@@ -58,6 +60,12 @@ func withDialogOverride(override map[int32]string) stateOpt {
 	}
 }
 
+func withFileNameOverride(name string) stateOpt {
+	return func(c *ScrimpState) {
+		c.FileNameOverride = name
+	}
+}
+
 type ScrimpState struct {
 	EpisodeID         string           `json:"e,omitempty"`
 	StartLine         int32            `json:"s,omitempty"`
@@ -66,7 +74,8 @@ type ScrimpState struct {
 	AudioShift        time.Duration    `json:"as,omitempty"`
 	AudioExtendOrTrim time.Duration    `json:"ae,omitempty"`
 	ContentModifier   ContentModifier  `json:"t,omitempty"`
-	DialogOverride    map[int32]string `json:"o,omitempty"` // the text of lines edited for a gif, by line position
+	DialogOverride    map[int32]string `json:"o,omitempty"`  // the text of lines edited for a gif, by line position
+	FileNameOverride  string           `json:"fn,omitempty"` // the name given to the mp3, which is otherwise named after the dialog
 }
 
 func (c ScrimpState) String() string {
@@ -83,6 +92,7 @@ func (c ScrimpState) withOption(options ...stateOpt) ScrimpState {
 		AudioShift:        c.AudioShift,
 		AudioExtendOrTrim: c.AudioExtendOrTrim,
 		DialogOverride:    c.DialogOverride,
+		FileNameOverride:  c.FileNameOverride,
 	}
 	for _, v := range options {
 		v(clone)
@@ -110,6 +120,11 @@ func (c ScrimpState) hasEditedDialog() bool {
 	return false
 }
 
+// hasMP3 reports whether the selection is posted with an mp3.
+func (c ScrimpState) hasMP3() bool {
+	return c.ContentModifier == ContentModifierAudioOnly || c.ContentModifier == ContentModifierNone
+}
+
 const (
 	// dialogSeparator divides one line of dialog from the next in the text they are edited in
 	dialogSeparator = "---"
@@ -122,12 +137,14 @@ const (
 type Action string
 
 const (
-	ActionNone                Action = ""
-	ActionUpdateState         Action = "sta"
-	ActionOpenAudioEditModal  Action = "oaem"
-	ActionOpenDialogEditModal Action = "odem"
-	ActionDialogEdit          Action = "de"
-	ActionCompleteQuery       Action = "cfm"
+	ActionNone                  Action = ""
+	ActionUpdateState           Action = "sta"
+	ActionOpenAudioEditModal    Action = "oaem"
+	ActionOpenDialogEditModal   Action = "odem"
+	ActionOpenFileNameEditModal Action = "ofnem"
+	ActionDialogEdit            Action = "de"
+	ActionFileNameEdit          Action = "fne"
+	ActionCompleteQuery         Action = "cfm"
 )
 
 type ContentModifier uint8
@@ -237,17 +254,19 @@ func (b *SearchCommand) Options() []*discordgo.ApplicationCommandOption {
 
 func (b *SearchCommand) ButtonHandlers() discord.InteractionHandlers {
 	return discord.InteractionHandlers{
-		string(ActionCompleteQuery):       b.queryComplete,
-		string(ActionOpenAudioEditModal):  b.handleOpenAudioEditModal,
-		string(ActionOpenDialogEditModal): b.handleOpenDialogEditModal,
-		string(ActionUpdateState):         b.handleStateUpdate,
+		string(ActionCompleteQuery):         b.queryComplete,
+		string(ActionOpenAudioEditModal):    b.handleOpenAudioEditModal,
+		string(ActionOpenDialogEditModal):   b.handleOpenDialogEditModal,
+		string(ActionOpenFileNameEditModal): b.handleOpenFileNameEditModal,
+		string(ActionUpdateState):           b.handleStateUpdate,
 	}
 }
 
 func (b *SearchCommand) ModalHandlers() discord.InteractionHandlers {
 	return discord.InteractionHandlers{
-		"se":                     b.handleAudioEdit,
-		string(ActionDialogEdit): b.handleDialogEdit,
+		"se":                       b.handleAudioEdit,
+		string(ActionDialogEdit):   b.handleDialogEdit,
+		string(ActionFileNameEdit): b.handleFileNameEdit,
 	}
 }
 
@@ -552,7 +571,7 @@ func (b *SearchCommand) buttons(state ScrimpState, maxDialogOffset int32) []disc
 
 	// audio is only enabled with these modifiers
 	editRow3 := []discordgo.MessageComponent{}
-	if state.ContentModifier == ContentModifierAudioOnly || state.ContentModifier == ContentModifierNone {
+	if state.hasMP3() {
 
 		editRow3 = append(editRow3, discordgo.Button{
 			Label: "Shift Audio Backwards 1s",
@@ -712,6 +731,19 @@ func (b *SearchCommand) buttons(state ScrimpState, maxDialogOffset int32) []disc
 			)
 		}
 	}
+	if state.hasMP3() {
+		postButtons.Components = append(postButtons.Components,
+			discordgo.Button{
+				Label: "Rename MP3",
+				Emoji: &discordgo.ComponentEmoji{
+					Name: "🏷️",
+				},
+				// marked while the mp3 has been given a name of its own
+				Style:    successButtonIfTrue(state.FileNameOverride != ""),
+				CustomID: fmt.Sprintf("%s:%s", b.Name(), ActionOpenFileNameEditModal),
+			},
+		)
+	}
 
 	buttons = append(buttons, postButtons)
 
@@ -825,7 +857,7 @@ func (b *SearchCommand) audioFileResponse(
 				return nil, 0, func() {}, fmt.Errorf("failed to fetch audio: %s", resp.Status)
 			}
 			files = append(files, &discordgo.File{
-				Name:        createFileName(dialog, "mp3"),
+				Name:        mp3FileName(state, dialog),
 				ContentType: "audio/mpeg",
 				Reader:      resp.Body,
 			})
@@ -1072,6 +1104,50 @@ func (b *SearchCommand) handleAudioEdit(s *discordgo.Session, i *discordgo.Inter
 	return nil
 }
 
+func (b *SearchCommand) handleOpenFileNameEditModal(s *discordgo.Session, i *discordgo.InteractionCreate, args ...string) error {
+
+	state, err := extractStateFromBody[ScrimpState](i.Message)
+	if err != nil {
+		return err
+	}
+
+	return s.InteractionRespond(i.Interaction, &discordgo.InteractionResponse{
+		Type: discordgo.InteractionResponseModal,
+		Data: &discordgo.InteractionResponseData{
+			CustomID: fmt.Sprintf("%s:%s", b.Name(), ActionFileNameEdit),
+			Title:    "Rename MP3",
+			Components: []discordgo.MessageComponent{
+				discordgo.ActionsRow{
+					Components: []discordgo.MessageComponent{
+						discordgo.TextInput{
+							CustomID:    "filename",
+							Label:       "File Name",
+							Placeholder: "Leave empty to name it after the dialog",
+							Style:       discordgo.TextInputShort,
+							Required:    false,
+							MaxLength:   maxFileNameLength,
+							Value:       state.FileNameOverride,
+						},
+					},
+				},
+			},
+		},
+	})
+}
+
+func (b *SearchCommand) handleFileNameEdit(s *discordgo.Session, i *discordgo.InteractionCreate, args ...string) error {
+	state, err := extractStateFromBody[ScrimpState](i.Message)
+	if err != nil {
+		return err
+	}
+	name, err := fileNameOverride(i.Interaction.ModalSubmitData().Components[0].(*discordgo.ActionsRow).Components[0].(*discordgo.TextInput).Value)
+	if err != nil {
+		return err
+	}
+
+	return b.updatePreview(s, i, state.withOption(withFileNameOverride(name)))
+}
+
 // fetchDialog returns the dialog selected in a preview.
 func (b *SearchCommand) fetchDialog(state ScrimpState) (*api.TranscriptDialog, error) {
 	dialog, err := b.transcriptApiClient.GetTranscriptDialog(context.Background(), &api.GetTranscriptDialogRequest{
@@ -1196,6 +1272,46 @@ func createFileName(dialog *api.TranscriptDialog, suffix string) string {
 		return fmt.Sprintf("%s.%s", contentFilename, suffix)
 	}
 	return fmt.Sprintf("%s-%d.%s", dialog.TranscriptMeta.Id, dialog.Dialog[0].Pos, suffix)
+}
+
+// mp3FileName is the name given to the mp3, which is the one chosen in the preview if it has
+// been renamed.
+func mp3FileName(state ScrimpState, dialog *api.TranscriptDialog) string {
+	if state.FileNameOverride != "" {
+		return fmt.Sprintf("%s.mp3", state.FileNameOverride)
+	}
+	return createFileName(dialog, "mp3")
+}
+
+const (
+	// maxFileNameLength is the longest name the mp3 can be given
+	maxFileNameLength = 80
+)
+
+// unsafeFileNameChars are the ones dropped from a name typed for the mp3: discord replaces
+// them in the names of files and some of them can't be sent in one at all
+var unsafeFileNameChars = regexp.MustCompile(`[^\p{L}\p{N}\s_.\-]`)
+var letterOrDigit = regexp.MustCompile(`[\p{L}\p{N}]`)
+
+// fileNameOverride is the name typed for the mp3 made into a file name without its extension.
+// The extension is left off because the name is given one, so one typed at the end is dropped.
+func fileNameOverride(raw string) (string, error) {
+	raw = strings.TrimSpace(raw)
+	name := raw
+	if strings.HasSuffix(strings.ToLower(name), ".mp3") {
+		name = name[:len(name)-len(".mp3")]
+	}
+	name = unsafeFileNameChars.ReplaceAllString(name, "")
+	name = strings.TrimSpace(spaces.ReplaceAllString(metaWhitespace.ReplaceAllString(name, " "), " "))
+	if utf8.RuneCountInString(name) > maxFileNameLength {
+		name = strings.TrimSpace(string([]rune(name)[:maxFileNameLength]))
+	}
+	// an empty name leaves the mp3 named after the dialog, but a name must hold something
+	// that can be a file name
+	if raw != "" && !letterOrDigit.MatchString(name) {
+		return "", fmt.Errorf("the name must contain a letter or digit")
+	}
+	return name, nil
 }
 
 func (b *SearchCommand) checkGifSelection(state ScrimpState) error {
