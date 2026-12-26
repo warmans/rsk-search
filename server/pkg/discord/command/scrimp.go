@@ -4,6 +4,15 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"io"
+	"net/http"
+	"net/url"
+	"regexp"
+	"strconv"
+	"strings"
+	"time"
+	"unicode/utf8"
+
 	"github.com/bwmarrin/discordgo"
 	"github.com/warmans/rsk-search/gen/api"
 	"github.com/warmans/rsk-search/pkg/discord"
@@ -13,14 +22,6 @@ import (
 	"github.com/warmans/rsk-search/pkg/searchterms"
 	"github.com/warmans/rsk-search/pkg/util"
 	"go.uber.org/zap"
-	"io"
-	"net/http"
-	"net/url"
-	"regexp"
-	"strconv"
-	"strings"
-	"time"
-	"unicode/utf8"
 )
 
 type stateOpt func(c *ScrimpState)
@@ -145,6 +146,7 @@ const (
 	ActionDialogEdit            Action = "de"
 	ActionFileNameEdit          Action = "fne"
 	ActionCompleteQuery         Action = "cfm"
+	ActionEditAudio             Action = "se"
 )
 
 type ContentModifier uint8
@@ -167,6 +169,7 @@ const StateUpdateTrimLastLine StateUpdateType = "tll"
 const StateUpdateAudioShift StateUpdateType = "as"
 const StateUpdateAudioExtendTrim StateUpdateType = "aet"
 const StateUpdateSetContentModifier StateUpdateType = "scm"
+const StateUpdateSetCustom StateUpdateType = "sc"
 
 type StateUpdate struct {
 	Type  StateUpdateType `json:"t"`
@@ -264,7 +267,7 @@ func (b *SearchCommand) ButtonHandlers() discord.InteractionHandlers {
 
 func (b *SearchCommand) ModalHandlers() discord.InteractionHandlers {
 	return discord.InteractionHandlers{
-		"se":                       b.handleAudioEdit,
+		string(ActionEditAudio):    b.handleAudioEdit,
 		string(ActionDialogEdit):   b.handleDialogEdit,
 		string(ActionFileNameEdit): b.handleFileNameEdit,
 	}
@@ -617,9 +620,13 @@ func (b *SearchCommand) buttons(state ScrimpState, maxDialogOffset int32) []disc
 		})
 
 		editRow3 = append(editRow3, discordgo.Button{
-			Label:    "Custom",
-			Style:    discordgo.SecondaryButton,
-			CustomID: fmt.Sprintf("%s:oaem:%s", b.Name(), state),
+			Label: "Custom",
+			Style: discordgo.SecondaryButton,
+			CustomID: fmt.Sprintf(
+				"%s:%s",
+				b.Name(),
+				ActionOpenAudioEditModal,
+			),
 		})
 	}
 
@@ -951,7 +958,7 @@ func (b *SearchCommand) handleOpenAudioEditModal(s *discordgo.Session, i *discor
 	err = s.InteractionRespond(i.Interaction, &discordgo.InteractionResponse{
 		Type: discordgo.InteractionResponseModal,
 		Data: &discordgo.InteractionResponseData{
-			CustomID:   fmt.Sprintf("%s:se", b.Name()),
+			CustomID:   fmt.Sprintf("%s:%s", b.Name(), ActionEditAudio),
 			Title:      "Edit Audio",
 			Components: fields,
 		},
