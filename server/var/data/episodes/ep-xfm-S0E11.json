@@ -8,9 +8,7 @@
     "version": "0.0.1",
     "release_date": "2001-01-01T00:00:00Z",
     "completion": "complete",
-    "completion_reports": [
-      "Recording checked for all 66 passages originally flagged for review. 2 revised rows retain uncertain wording or speaker attribution."
-    ],
+    "completion_reports": null,
     "bestof": false,
     "special": false,
     "locked": false,
@@ -766,7 +764,7 @@
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
-        "content": "Imagine [unclear].",
+        "content": "I'm writing this down.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
@@ -3031,7 +3029,7 @@
         "type": "chat",
         "actor": "karl",
         "metadata": null,
-        "content": "Thing to do on Sunday.",
+        "content": "Thing to do on a Sunday.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
