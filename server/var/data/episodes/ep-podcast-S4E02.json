@@ -12,7 +12,7 @@
     "bestof": false,
     "special": false,
     "locked": false,
-    "offset_accuracy": 89,
+    "offset_accuracy": 90,
     "audio_quality": "",
     "metadata": {
       "cover_art_url": "/assets/cover/default.jpg",
@@ -7075,11 +7075,11 @@
         "timestamp": 2185700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 22480000000,
+        "duration": 3240000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
-        "content": "It is the perfect Thanksgiving gift or Pancake Tuesday and we've signed one that's going to a lucky winner. We did a competition on the last podcast to give away one of the CD box sets, the World of Karl Pilkington. And we've signed that and Flannels with a D. The new book in the series.",
+        "content": "It is the perfect Thanksgiving gift. Or Pancake Tuesday.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
@@ -7087,6 +7087,36 @@
       {
         "id": "ep-podcast-S4E02-472",
         "pos": 472,
+        "timestamp": 2188940000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1130000000,
+        "type": "chat",
+        "actor": "steve",
+        "metadata": null,
+        "content": "(laughs) Yeah.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S4E02-473",
+        "pos": 473,
+        "timestamp": 2190070000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 18110000000,
+        "type": "chat",
+        "actor": "ricky",
+        "metadata": null,
+        "content": "Um, and we’ve, er, we’ve signed, um, one that’s going to a lucky winner. We did a competition, er, on the last podcast, um, to give away one of the CD box sets, the, er, er, World of Karl Pilkington, and we’ve signed that, and, um, Flanimals of the Deep, er, the new, er, book in the series.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S4E02-474",
+        "pos": 474,
         "timestamp": 2208180000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7100,8 +7130,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-473",
-        "pos": 473,
+        "id": "ep-podcast-S4E02-475",
+        "pos": 475,
         "timestamp": 2210770000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7115,8 +7145,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-474",
-        "pos": 474,
+        "id": "ep-podcast-S4E02-476",
+        "pos": 476,
         "timestamp": 2213090000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7130,8 +7160,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-475",
-        "pos": 475,
+        "id": "ep-podcast-S4E02-477",
+        "pos": 477,
         "timestamp": 2214850000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7145,8 +7175,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-476",
-        "pos": 476,
+        "id": "ep-podcast-S4E02-478",
+        "pos": 478,
         "timestamp": 2216130000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7160,8 +7190,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-477",
-        "pos": 477,
+        "id": "ep-podcast-S4E02-479",
+        "pos": 479,
         "timestamp": 2231370000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7175,46 +7205,16 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-478",
-        "pos": 478,
+        "id": "ep-podcast-S4E02-480",
+        "pos": 480,
         "timestamp": 2234130000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 3760000000,
+        "duration": 3000000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
-        "content": "Let's give those away again. The same things again. Not obviously. These. We'll send these to Rachel.",
-        "notable": false,
-        "placeholder": false,
-        "sentiment": ""
-      },
-      {
-        "id": "ep-podcast-S4E02-479",
-        "pos": 479,
-        "timestamp": 2237890000000,
-        "timestamp_inferred": false,
-        "timestamp_distance": 0,
-        "duration": 6030000000,
-        "type": "chat",
-        "actor": "ricky",
-        "metadata": null,
-        "content": "You get. So you get. Do you want a signed cd? The World Car Pilgrim and Flannimals of the Deep. Okay.",
-        "notable": false,
-        "placeholder": false,
-        "sentiment": ""
-      },
-      {
-        "id": "ep-podcast-S4E02-480",
-        "pos": 480,
-        "timestamp": 2243920000000,
-        "timestamp_inferred": false,
-        "timestamp_distance": 0,
-        "duration": 4480000000,
-        "type": "chat",
-        "actor": "steve",
-        "metadata": null,
-        "content": "Plus we can Also add to that, Rick, the forthcoming extras script book.",
+        "content": "Let’s give those away again. The same things again. Not obviously these, we’ll send these to Rachel.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
@@ -7222,6 +7222,66 @@
       {
         "id": "ep-podcast-S4E02-481",
         "pos": 481,
+        "timestamp": 2237130000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 250000000,
+        "type": "chat",
+        "actor": "ricky",
+        "metadata": null,
+        "content": "No.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S4E02-482",
+        "pos": 482,
+        "timestamp": 2237380000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 510000000,
+        "type": "chat",
+        "actor": "steve",
+        "metadata": null,
+        "content": "A separate set.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S4E02-483",
+        "pos": 483,
+        "timestamp": 2237890000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 6030000000,
+        "type": "chat",
+        "actor": "ricky",
+        "metadata": null,
+        "content": "You get a si— so you get— do you, do you want a signed CD, The World of Karl Pilkington and Flanimals of the Deep? Okay?",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S4E02-484",
+        "pos": 484,
+        "timestamp": 2243920000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 4480000000,
+        "type": "chat",
+        "actor": "steve",
+        "metadata": null,
+        "content": "Plus, we can also add to that, Rick, the forthcoming Extras script book.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S4E02-485",
+        "pos": 485,
         "timestamp": 2248400000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7235,8 +7295,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-482",
-        "pos": 482,
+        "id": "ep-podcast-S4E02-486",
+        "pos": 486,
         "timestamp": 2249920000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7250,8 +7310,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-483",
-        "pos": 483,
+        "id": "ep-podcast-S4E02-487",
+        "pos": 487,
         "timestamp": 2250160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7265,8 +7325,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-484",
-        "pos": 484,
+        "id": "ep-podcast-S4E02-488",
+        "pos": 488,
         "timestamp": 2265200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7280,8 +7340,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-485",
-        "pos": 485,
+        "id": "ep-podcast-S4E02-489",
+        "pos": 489,
         "timestamp": 2265520000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7295,8 +7355,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-486",
-        "pos": 486,
+        "id": "ep-podcast-S4E02-490",
+        "pos": 490,
         "timestamp": 2266160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7310,8 +7370,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-487",
-        "pos": 487,
+        "id": "ep-podcast-S4E02-491",
+        "pos": 491,
         "timestamp": 2268800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7325,8 +7385,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-488",
-        "pos": 488,
+        "id": "ep-podcast-S4E02-492",
+        "pos": 492,
         "timestamp": 2278000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7340,8 +7400,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-489",
-        "pos": 489,
+        "id": "ep-podcast-S4E02-493",
+        "pos": 493,
         "timestamp": 2279676000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7355,8 +7415,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-490",
-        "pos": 490,
+        "id": "ep-podcast-S4E02-494",
+        "pos": 494,
         "timestamp": 2279975000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -7370,8 +7430,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-491",
-        "pos": 491,
+        "id": "ep-podcast-S4E02-495",
+        "pos": 495,
         "timestamp": 2287640000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7385,8 +7445,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-492",
-        "pos": 492,
+        "id": "ep-podcast-S4E02-496",
+        "pos": 496,
         "timestamp": 2305240000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7400,8 +7460,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-493",
-        "pos": 493,
+        "id": "ep-podcast-S4E02-497",
+        "pos": 497,
         "timestamp": 2305840000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7415,8 +7475,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-494",
-        "pos": 494,
+        "id": "ep-podcast-S4E02-498",
+        "pos": 498,
         "timestamp": 2307142000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7430,8 +7490,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-495",
-        "pos": 495,
+        "id": "ep-podcast-S4E02-499",
+        "pos": 499,
         "timestamp": 2307793000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -7445,8 +7505,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-496",
-        "pos": 496,
+        "id": "ep-podcast-S4E02-500",
+        "pos": 500,
         "timestamp": 2313720000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7460,8 +7520,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-497",
-        "pos": 497,
+        "id": "ep-podcast-S4E02-501",
+        "pos": 501,
         "timestamp": 2314760000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7475,8 +7535,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-498",
-        "pos": 498,
+        "id": "ep-podcast-S4E02-502",
+        "pos": 502,
         "timestamp": 2318188000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7490,21 +7550,15 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S4E02-499",
-        "pos": 499,
+        "id": "ep-podcast-S4E02-503",
+        "pos": 503,
         "timestamp": 2323330000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
         "duration": 14670000000,
         "type": "song",
         "actor": "song",
-        "metadata": {
-          "song_album": "Theme Music",
-          "song_album_art": "https://i.scdn.co/image/ab67616d0000b273ab0c253317845a5f36c46b09",
-          "song_artist": "Peppa Pig",
-          "song_track": "Theme Music From Peppa Pig",
-          "spotify_uri": "spotify:track:58ySBl2cnyDKKnH4c99n3h"
-        },
+        "metadata": null,
         "content": "[Theme music]",
         "notable": false,
         "placeholder": false,
@@ -7555,7 +7609,7 @@
       {
         "description": "The competition",
         "start_pos": 462,
-        "end_pos": 490
+        "end_pos": 494
       }
     ],
     "contributors": [],
