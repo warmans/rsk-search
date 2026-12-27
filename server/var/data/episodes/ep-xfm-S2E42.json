@@ -12,7 +12,7 @@
     "bestof": false,
     "special": false,
     "locked": false,
-    "offset_accuracy": 33,
+    "offset_accuracy": 35,
     "audio_quality": "",
     "metadata": {
       "bitrate_kbps": "128.00",
@@ -28,7 +28,7 @@
         "timestamp": 0,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 0,
+        "duration": 1495000000,
         "type": "song",
         "actor": "",
         "metadata": {
@@ -46,10 +46,10 @@
       {
         "id": "ep-xfm-S2E42-2",
         "pos": 2,
-        "timestamp": 0,
-        "timestamp_inferred": false,
+        "timestamp": 1495000000,
+        "timestamp_inferred": true,
         "timestamp_distance": 1,
-        "duration": 616000000,
+        "duration": 2865000000,
         "type": "chat",
         "actor": "",
         "metadata": null,
@@ -61,10 +61,10 @@
       {
         "id": "ep-xfm-S2E42-3",
         "pos": 3,
-        "timestamp": 616000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 2,
-        "duration": 1633000000,
+        "timestamp": 4360000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 6290000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -76,10 +76,10 @@
       {
         "id": "ep-xfm-S2E42-4",
         "pos": 4,
-        "timestamp": 2249000000,
+        "timestamp": 10650000000,
         "timestamp_inferred": true,
-        "timestamp_distance": 2,
-        "duration": 216000000,
+        "timestamp_distance": 1,
+        "duration": 850000000,
         "type": "chat",
         "actor": "",
         "metadata": null,
@@ -91,10 +91,10 @@
       {
         "id": "ep-xfm-S2E42-5",
         "pos": 5,
-        "timestamp": 2465000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 1,
-        "duration": 1283000000,
+        "timestamp": 11500000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 3260000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -106,10 +106,10 @@
       {
         "id": "ep-xfm-S2E42-6",
         "pos": 6,
-        "timestamp": 3748000000,
-        "timestamp_inferred": true,
+        "timestamp": 14760000000,
+        "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 1052000000,
+        "duration": 1460000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
@@ -121,10 +121,10 @@
       {
         "id": "ep-xfm-S2E42-7",
         "pos": 7,
-        "timestamp": 4800000000,
-        "timestamp_inferred": false,
-        "timestamp_distance": 0,
-        "duration": 37179000000,
+        "timestamp": 16220000000,
+        "timestamp_inferred": true,
+        "timestamp_distance": 1,
+        "duration": 27597000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -136,10 +136,10 @@
       {
         "id": "ep-xfm-S2E42-8",
         "pos": 8,
-        "timestamp": 41979000000,
+        "timestamp": 43817000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
-        "duration": 409000000,
+        "duration": 387000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
@@ -151,10 +151,10 @@
       {
         "id": "ep-xfm-S2E42-9",
         "pos": 9,
-        "timestamp": 42388000000,
+        "timestamp": 44204000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
-        "duration": 7435000000,
+        "duration": 5619000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -3856,7 +3856,7 @@
         "timestamp": 788010000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 4008000000,
+        "duration": 1550000000,
         "type": "chat",
         "actor": "karl",
         "metadata": null,
@@ -3868,10 +3868,10 @@
       {
         "id": "ep-xfm-S2E42-256",
         "pos": 256,
-        "timestamp": 792018000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 1,
-        "duration": 3908000000,
+        "timestamp": 789560000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1600000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
@@ -3883,10 +3883,10 @@
       {
         "id": "ep-xfm-S2E42-257",
         "pos": 257,
-        "timestamp": 795926000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 2,
-        "duration": 6914000000,
+        "timestamp": 791160000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 2920000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -3898,10 +3898,10 @@
       {
         "id": "ep-xfm-S2E42-258",
         "pos": 258,
-        "timestamp": 802840000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 3,
-        "duration": 3106000000,
+        "timestamp": 794080000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 2325000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
@@ -3913,10 +3913,10 @@
       {
         "id": "ep-xfm-S2E42-259",
         "pos": 259,
-        "timestamp": 805946000000,
+        "timestamp": 796405000000,
         "timestamp_inferred": true,
-        "timestamp_distance": 4,
-        "duration": 1302000000,
+        "timestamp_distance": 1,
+        "duration": 675000000,
         "type": "chat",
         "actor": "",
         "metadata": null,
@@ -3928,10 +3928,10 @@
       {
         "id": "ep-xfm-S2E42-260",
         "pos": 260,
-        "timestamp": 807248000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 5,
-        "duration": 1603000000,
+        "timestamp": 797080000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1500000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
@@ -3943,10 +3943,10 @@
       {
         "id": "ep-xfm-S2E42-261",
         "pos": 261,
-        "timestamp": 808851000000,
+        "timestamp": 798580000000,
         "timestamp_inferred": true,
-        "timestamp_distance": 6,
-        "duration": 2505000000,
+        "timestamp_distance": 1,
+        "duration": 2030000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -3958,10 +3958,10 @@
       {
         "id": "ep-xfm-S2E42-262",
         "pos": 262,
-        "timestamp": 811356000000,
+        "timestamp": 800610000000,
         "timestamp_inferred": true,
-        "timestamp_distance": 7,
-        "duration": 4000000,
+        "timestamp_distance": 1,
+        "duration": 10750000000,
         "type": "song",
         "actor": "",
         "metadata": {
@@ -5492,7 +5492,7 @@
         "type": "chat",
         "actor": "karl",
         "metadata": null,
-        "content": "[email protected]",
+        "content": "Ricky dot Gervais at XFM dot co dot UK.",
         "notable": false,
         "placeholder": false,
         "sentiment": "negative"
@@ -5747,7 +5747,7 @@
         "type": "chat",
         "actor": "karl",
         "metadata": null,
-        "content": "So email in. [email protected]",
+        "content": "So email in. Ricky dot Gervais at XFM dot co dot UK.",
         "notable": false,
         "placeholder": false,
         "sentiment": "mixed"
@@ -9340,7 +9340,7 @@
         "timestamp": 2073518000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
-        "duration": 170000000,
+        "duration": 592000000,
         "type": "chat",
         "actor": "karl",
         "metadata": null,
@@ -9352,10 +9352,10 @@
       {
         "id": "ep-xfm-S2E42-620",
         "pos": 620,
-        "timestamp": 2073688000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 2,
-        "duration": 340000000,
+        "timestamp": 2074110000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 800000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -9367,10 +9367,10 @@
       {
         "id": "ep-xfm-S2E42-621",
         "pos": 621,
-        "timestamp": 2074028000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 3,
-        "duration": 2000000,
+        "timestamp": 2074910000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 10680000000,
         "type": "song",
         "actor": "",
         "metadata": {
@@ -9388,10 +9388,10 @@
       {
         "id": "ep-xfm-S2E42-622",
         "pos": 622,
-        "timestamp": 2074030000000,
+        "timestamp": 2085590000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 11955000000,
+        "duration": 6670000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -9403,10 +9403,10 @@
       {
         "id": "ep-xfm-S2E42-623",
         "pos": 623,
-        "timestamp": 2085985000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 1,
-        "duration": 10951000000,
+        "timestamp": 2092260000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 5600000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
@@ -9418,10 +9418,10 @@
       {
         "id": "ep-xfm-S2E42-624",
         "pos": 624,
-        "timestamp": 2096936000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 2,
-        "duration": 2814000000,
+        "timestamp": 2097860000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1890000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -10220,7 +10220,7 @@
         "type": "chat",
         "actor": "steve",
         "metadata": null,
-        "content": "I’ve had an email here from Graham: “I had a dream about Karl last night, can I sue? I’ve no idea what he looks like, apart from the baldness, yet he turns up in the middle of my dream. I don’t need this, it’s harassment”. But people are having dreams about you now, Karl. It’s like something that was created by the Brothers Grimm.",
+        "content": "I’ve had an email here from Graham, Old Kent Road. He just says, “I had a dream about Karl last night. I had a dream about Karl last night, can I sue? I’ve no idea what he looks like, apart from the baldness, and yet he turns up in the middle of my dream. I don’t need this, it’s harassment.” Um, but people are having dreams about you now, Karl. You actually- it’s like you’re one of the- something that was created by the Brothers Grimm.",
         "notable": false,
         "placeholder": false,
         "sentiment": "negative"
@@ -12896,7 +12896,7 @@
         "type": "chat",
         "actor": "karl",
         "metadata": null,
-        "content": "No, I’m just saying, we’re not doing this to, sort of, again, take the mickey out of the animals. There are true stories and that. But yeah, coming next Cheeky Freak of the Week.",
+        "content": "No, I’m just saying, we’re not doing this to, sort of, again, take the mickey out of the animals and stuff. These are true stories and that. But yeah, coming next, Freak of the Week.",
         "notable": false,
         "placeholder": false,
         "sentiment": "mixed"
@@ -12907,7 +12907,7 @@
         "timestamp": 2985387000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
-        "duration": 502000000,
+        "duration": 583000000,
         "type": "chat",
         "actor": "",
         "metadata": null,
@@ -12919,10 +12919,25 @@
       {
         "id": "ep-xfm-S2E42-857",
         "pos": 857,
-        "timestamp": 2985889000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 2,
-        "duration": 1000000,
+        "timestamp": 2985970000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 6550000000,
+        "type": "chat",
+        "actor": "",
+        "metadata": null,
+        "content": "A short musical clip plays.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-xfm-S2E42-858",
+        "pos": 858,
+        "timestamp": 2992520000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 4720000000,
         "type": "song",
         "actor": "",
         "metadata": {
@@ -12938,23 +12953,23 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-858",
-        "pos": 858,
-        "timestamp": 2985890000000,
+        "id": "ep-xfm-S2E42-859",
+        "pos": 859,
+        "timestamp": 2997240000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 29490000000,
+        "duration": 18140000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
-        "content": "Kings of Leon – Red Morning Light on XFM 104.9. I’m Ricky Gervais, with me Steve Merchant and little Karl Pilkington. It’s getting exciting because it’s time of the week where he gets to talk about the Cheeky Freak of the Week.",
+        "content": "Kings of Leon, “Red Morning Light” on XFM 104.9. I’m Ricky Gervais, with me, uh, Steve Merchant and little Karl Pilkington. It’s getting exciting ’cause it’s, uh, it’s a special time of the week where he gets to talk about a Cheeky Freak of the Week.",
         "notable": false,
         "placeholder": false,
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-859",
-        "pos": 859,
+        "id": "ep-xfm-S2E42-860",
+        "pos": 860,
         "timestamp": 3015380000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -12968,8 +12983,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-860",
-        "pos": 860,
+        "id": "ep-xfm-S2E42-861",
+        "pos": 861,
         "timestamp": 3021780000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -12983,8 +12998,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-861",
-        "pos": 861,
+        "id": "ep-xfm-S2E42-862",
+        "pos": 862,
         "timestamp": 3041410000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -12998,8 +13013,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-862",
-        "pos": 862,
+        "id": "ep-xfm-S2E42-863",
+        "pos": 863,
         "timestamp": 3050198000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13013,8 +13028,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-863",
-        "pos": 863,
+        "id": "ep-xfm-S2E42-864",
+        "pos": 864,
         "timestamp": 3051210000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13028,8 +13043,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-864",
-        "pos": 864,
+        "id": "ep-xfm-S2E42-865",
+        "pos": 865,
         "timestamp": 3061306000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13043,8 +13058,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-865",
-        "pos": 865,
+        "id": "ep-xfm-S2E42-866",
+        "pos": 866,
         "timestamp": 3061619000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13058,8 +13073,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-866",
-        "pos": 866,
+        "id": "ep-xfm-S2E42-867",
+        "pos": 867,
         "timestamp": 3063312000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -13073,8 +13088,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-867",
-        "pos": 867,
+        "id": "ep-xfm-S2E42-868",
+        "pos": 868,
         "timestamp": 3064127000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -13088,8 +13103,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-868",
-        "pos": 868,
+        "id": "ep-xfm-S2E42-869",
+        "pos": 869,
         "timestamp": 3065067000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -13103,8 +13118,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-869",
-        "pos": 869,
+        "id": "ep-xfm-S2E42-870",
+        "pos": 870,
         "timestamp": 3065756000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -13118,8 +13133,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-870",
-        "pos": 870,
+        "id": "ep-xfm-S2E42-871",
+        "pos": 871,
         "timestamp": 3066445000000,
         "timestamp_inferred": true,
         "timestamp_distance": 7,
@@ -13133,8 +13148,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-871",
-        "pos": 871,
+        "id": "ep-xfm-S2E42-872",
+        "pos": 872,
         "timestamp": 3068080000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13148,8 +13163,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-872",
-        "pos": 872,
+        "id": "ep-xfm-S2E42-873",
+        "pos": 873,
         "timestamp": 3072320000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13163,8 +13178,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-873",
-        "pos": 873,
+        "id": "ep-xfm-S2E42-874",
+        "pos": 874,
         "timestamp": 3074000000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13178,8 +13193,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-874",
-        "pos": 874,
+        "id": "ep-xfm-S2E42-875",
+        "pos": 875,
         "timestamp": 3076080000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13193,8 +13208,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-875",
-        "pos": 875,
+        "id": "ep-xfm-S2E42-876",
+        "pos": 876,
         "timestamp": 3076480000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -13208,8 +13223,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-876",
-        "pos": 876,
+        "id": "ep-xfm-S2E42-877",
+        "pos": 877,
         "timestamp": 3079200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13223,8 +13238,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-877",
-        "pos": 877,
+        "id": "ep-xfm-S2E42-878",
+        "pos": 878,
         "timestamp": 3084808000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13238,8 +13253,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-878",
-        "pos": 878,
+        "id": "ep-xfm-S2E42-879",
+        "pos": 879,
         "timestamp": 3084960000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13253,8 +13268,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-879",
-        "pos": 879,
+        "id": "ep-xfm-S2E42-880",
+        "pos": 880,
         "timestamp": 3099588000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13268,8 +13283,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-880",
-        "pos": 880,
+        "id": "ep-xfm-S2E42-881",
+        "pos": 881,
         "timestamp": 3103531000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13283,8 +13298,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-881",
-        "pos": 881,
+        "id": "ep-xfm-S2E42-882",
+        "pos": 882,
         "timestamp": 3104740000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13298,8 +13313,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-882",
-        "pos": 882,
+        "id": "ep-xfm-S2E42-883",
+        "pos": 883,
         "timestamp": 3111336000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13313,8 +13328,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-883",
-        "pos": 883,
+        "id": "ep-xfm-S2E42-884",
+        "pos": 884,
         "timestamp": 3115069000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13328,8 +13343,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-884",
-        "pos": 884,
+        "id": "ep-xfm-S2E42-885",
+        "pos": 885,
         "timestamp": 3115877000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -13343,8 +13358,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-885",
-        "pos": 885,
+        "id": "ep-xfm-S2E42-886",
+        "pos": 886,
         "timestamp": 3117806000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -13358,8 +13373,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-886",
-        "pos": 886,
+        "id": "ep-xfm-S2E42-887",
+        "pos": 887,
         "timestamp": 3118990000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13373,8 +13388,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-887",
-        "pos": 887,
+        "id": "ep-xfm-S2E42-888",
+        "pos": 888,
         "timestamp": 3130685000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13388,8 +13403,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-888",
-        "pos": 888,
+        "id": "ep-xfm-S2E42-889",
+        "pos": 889,
         "timestamp": 3131300000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13403,8 +13418,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-889",
-        "pos": 889,
+        "id": "ep-xfm-S2E42-890",
+        "pos": 890,
         "timestamp": 3132787000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -13418,8 +13433,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-890",
-        "pos": 890,
+        "id": "ep-xfm-S2E42-891",
+        "pos": 891,
         "timestamp": 3133248000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -13433,8 +13448,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-891",
-        "pos": 891,
+        "id": "ep-xfm-S2E42-892",
+        "pos": 892,
         "timestamp": 3137556000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -13448,8 +13463,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-892",
-        "pos": 892,
+        "id": "ep-xfm-S2E42-893",
+        "pos": 893,
         "timestamp": 3139560000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13463,8 +13478,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-893",
-        "pos": 893,
+        "id": "ep-xfm-S2E42-894",
+        "pos": 894,
         "timestamp": 3144865000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13478,8 +13493,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-894",
-        "pos": 894,
+        "id": "ep-xfm-S2E42-895",
+        "pos": 895,
         "timestamp": 3150120000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13493,8 +13508,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-895",
-        "pos": 895,
+        "id": "ep-xfm-S2E42-896",
+        "pos": 896,
         "timestamp": 3161880000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13508,8 +13523,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-896",
-        "pos": 896,
+        "id": "ep-xfm-S2E42-897",
+        "pos": 897,
         "timestamp": 3165684000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13523,8 +13538,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-897",
-        "pos": 897,
+        "id": "ep-xfm-S2E42-898",
+        "pos": 898,
         "timestamp": 3166133000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13538,8 +13553,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-898",
-        "pos": 898,
+        "id": "ep-xfm-S2E42-899",
+        "pos": 899,
         "timestamp": 3166340000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -13553,8 +13568,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-899",
-        "pos": 899,
+        "id": "ep-xfm-S2E42-900",
+        "pos": 900,
         "timestamp": 3166858000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -13568,8 +13583,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-900",
-        "pos": 900,
+        "id": "ep-xfm-S2E42-901",
+        "pos": 901,
         "timestamp": 3167310000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13583,8 +13598,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-901",
-        "pos": 901,
+        "id": "ep-xfm-S2E42-902",
+        "pos": 902,
         "timestamp": 3172886000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13598,8 +13613,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-902",
-        "pos": 902,
+        "id": "ep-xfm-S2E42-903",
+        "pos": 903,
         "timestamp": 3173392000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13613,8 +13628,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-903",
-        "pos": 903,
+        "id": "ep-xfm-S2E42-904",
+        "pos": 904,
         "timestamp": 3176350000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13628,8 +13643,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-904",
-        "pos": 904,
+        "id": "ep-xfm-S2E42-905",
+        "pos": 905,
         "timestamp": 3181213000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13643,8 +13658,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-905",
-        "pos": 905,
+        "id": "ep-xfm-S2E42-906",
+        "pos": 906,
         "timestamp": 3181630000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13658,8 +13673,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-906",
-        "pos": 906,
+        "id": "ep-xfm-S2E42-907",
+        "pos": 907,
         "timestamp": 3184197000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13673,8 +13688,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-907",
-        "pos": 907,
+        "id": "ep-xfm-S2E42-908",
+        "pos": 908,
         "timestamp": 3186200000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13688,8 +13703,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-908",
-        "pos": 908,
+        "id": "ep-xfm-S2E42-909",
+        "pos": 909,
         "timestamp": 3186607000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -13703,8 +13718,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-909",
-        "pos": 909,
+        "id": "ep-xfm-S2E42-910",
+        "pos": 910,
         "timestamp": 3188892000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -13718,8 +13733,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-910",
-        "pos": 910,
+        "id": "ep-xfm-S2E42-911",
+        "pos": 911,
         "timestamp": 3190269000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -13733,8 +13748,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-911",
-        "pos": 911,
+        "id": "ep-xfm-S2E42-912",
+        "pos": 912,
         "timestamp": 3191615000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -13748,8 +13763,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-912",
-        "pos": 912,
+        "id": "ep-xfm-S2E42-913",
+        "pos": 913,
         "timestamp": 3191771000000,
         "timestamp_inferred": true,
         "timestamp_distance": 7,
@@ -13763,8 +13778,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-913",
-        "pos": 913,
+        "id": "ep-xfm-S2E42-914",
+        "pos": 914,
         "timestamp": 3192178000000,
         "timestamp_inferred": true,
         "timestamp_distance": 8,
@@ -13778,8 +13793,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-914",
-        "pos": 914,
+        "id": "ep-xfm-S2E42-915",
+        "pos": 915,
         "timestamp": 3193840000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13793,8 +13808,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-915",
-        "pos": 915,
+        "id": "ep-xfm-S2E42-916",
+        "pos": 916,
         "timestamp": 3199480000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13808,8 +13823,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-916",
-        "pos": 916,
+        "id": "ep-xfm-S2E42-917",
+        "pos": 917,
         "timestamp": 3210694000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13823,8 +13838,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-917",
-        "pos": 917,
+        "id": "ep-xfm-S2E42-918",
+        "pos": 918,
         "timestamp": 3211160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13838,8 +13853,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-918",
-        "pos": 918,
+        "id": "ep-xfm-S2E42-919",
+        "pos": 919,
         "timestamp": 3213104000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13853,8 +13868,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-919",
-        "pos": 919,
+        "id": "ep-xfm-S2E42-920",
+        "pos": 920,
         "timestamp": 3213907000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13868,8 +13883,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-920",
-        "pos": 920,
+        "id": "ep-xfm-S2E42-921",
+        "pos": 921,
         "timestamp": 3214118000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -13883,8 +13898,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-921",
-        "pos": 921,
+        "id": "ep-xfm-S2E42-922",
+        "pos": 922,
         "timestamp": 3215640000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -13898,8 +13913,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-922",
-        "pos": 922,
+        "id": "ep-xfm-S2E42-923",
+        "pos": 923,
         "timestamp": 3218117000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -13913,8 +13928,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-923",
-        "pos": 923,
+        "id": "ep-xfm-S2E42-924",
+        "pos": 924,
         "timestamp": 3218397000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -13928,8 +13943,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-924",
-        "pos": 924,
+        "id": "ep-xfm-S2E42-925",
+        "pos": 925,
         "timestamp": 3219051000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -13943,8 +13958,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-925",
-        "pos": 925,
+        "id": "ep-xfm-S2E42-926",
+        "pos": 926,
         "timestamp": 3224800000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -13958,8 +13973,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-926",
-        "pos": 926,
+        "id": "ep-xfm-S2E42-927",
+        "pos": 927,
         "timestamp": 3225407000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -13973,8 +13988,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-927",
-        "pos": 927,
+        "id": "ep-xfm-S2E42-928",
+        "pos": 928,
         "timestamp": 3227136000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -13988,8 +14003,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-928",
-        "pos": 928,
+        "id": "ep-xfm-S2E42-929",
+        "pos": 929,
         "timestamp": 3229660000000,
         "timestamp_inferred": true,
         "timestamp_distance": 7,
@@ -14003,8 +14018,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-929",
-        "pos": 929,
+        "id": "ep-xfm-S2E42-930",
+        "pos": 930,
         "timestamp": 3230361000000,
         "timestamp_inferred": true,
         "timestamp_distance": 8,
@@ -14018,8 +14033,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-930",
-        "pos": 930,
+        "id": "ep-xfm-S2E42-931",
+        "pos": 931,
         "timestamp": 3237890000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14033,8 +14048,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-931",
-        "pos": 931,
+        "id": "ep-xfm-S2E42-932",
+        "pos": 932,
         "timestamp": 3240437000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14048,8 +14063,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-932",
-        "pos": 932,
+        "id": "ep-xfm-S2E42-933",
+        "pos": 933,
         "timestamp": 3242451000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -14063,8 +14078,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-933",
-        "pos": 933,
+        "id": "ep-xfm-S2E42-934",
+        "pos": 934,
         "timestamp": 3246540000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14078,8 +14093,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-934",
-        "pos": 934,
+        "id": "ep-xfm-S2E42-935",
+        "pos": 935,
         "timestamp": 3253505000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14093,8 +14108,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-935",
-        "pos": 935,
+        "id": "ep-xfm-S2E42-936",
+        "pos": 936,
         "timestamp": 3255580000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14108,8 +14123,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-936",
-        "pos": 936,
+        "id": "ep-xfm-S2E42-937",
+        "pos": 937,
         "timestamp": 3261647000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14123,8 +14138,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-937",
-        "pos": 937,
+        "id": "ep-xfm-S2E42-938",
+        "pos": 938,
         "timestamp": 3262658000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -14138,8 +14153,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-938",
-        "pos": 938,
+        "id": "ep-xfm-S2E42-939",
+        "pos": 939,
         "timestamp": 3267947000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -14153,8 +14168,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-939",
-        "pos": 939,
+        "id": "ep-xfm-S2E42-940",
+        "pos": 940,
         "timestamp": 3269580000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -14168,8 +14183,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-940",
-        "pos": 940,
+        "id": "ep-xfm-S2E42-941",
+        "pos": 941,
         "timestamp": 3278448000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -14183,8 +14198,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-941",
-        "pos": 941,
+        "id": "ep-xfm-S2E42-942",
+        "pos": 942,
         "timestamp": 3280859000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -14198,8 +14213,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-942",
-        "pos": 942,
+        "id": "ep-xfm-S2E42-943",
+        "pos": 943,
         "timestamp": 3281870000000,
         "timestamp_inferred": true,
         "timestamp_distance": 7,
@@ -14213,8 +14228,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-943",
-        "pos": 943,
+        "id": "ep-xfm-S2E42-944",
+        "pos": 944,
         "timestamp": 3288248000000,
         "timestamp_inferred": true,
         "timestamp_distance": 8,
@@ -14228,8 +14243,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-944",
-        "pos": 944,
+        "id": "ep-xfm-S2E42-945",
+        "pos": 945,
         "timestamp": 3289726000000,
         "timestamp_inferred": true,
         "timestamp_distance": 9,
@@ -14243,8 +14258,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-945",
-        "pos": 945,
+        "id": "ep-xfm-S2E42-946",
+        "pos": 946,
         "timestamp": 3292530000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14258,8 +14273,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-946",
-        "pos": 946,
+        "id": "ep-xfm-S2E42-947",
+        "pos": 947,
         "timestamp": 3296568000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14273,8 +14288,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-947",
-        "pos": 947,
+        "id": "ep-xfm-S2E42-948",
+        "pos": 948,
         "timestamp": 3298226000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -14288,8 +14303,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-948",
-        "pos": 948,
+        "id": "ep-xfm-S2E42-949",
+        "pos": 949,
         "timestamp": 3299163000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -14303,8 +14318,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-949",
-        "pos": 949,
+        "id": "ep-xfm-S2E42-950",
+        "pos": 950,
         "timestamp": 3301398000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -14318,8 +14333,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-950",
-        "pos": 950,
+        "id": "ep-xfm-S2E42-951",
+        "pos": 951,
         "timestamp": 3303273000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -14333,8 +14348,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-951",
-        "pos": 951,
+        "id": "ep-xfm-S2E42-952",
+        "pos": 952,
         "timestamp": 3306662000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -14348,8 +14363,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-952",
-        "pos": 952,
+        "id": "ep-xfm-S2E42-953",
+        "pos": 953,
         "timestamp": 3307094000000,
         "timestamp_inferred": true,
         "timestamp_distance": 7,
@@ -14363,8 +14378,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-953",
-        "pos": 953,
+        "id": "ep-xfm-S2E42-954",
+        "pos": 954,
         "timestamp": 3321518000000,
         "timestamp_inferred": true,
         "timestamp_distance": 8,
@@ -14378,8 +14393,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-954",
-        "pos": 954,
+        "id": "ep-xfm-S2E42-955",
+        "pos": 955,
         "timestamp": 3322460000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14393,8 +14408,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-955",
-        "pos": 955,
+        "id": "ep-xfm-S2E42-956",
+        "pos": 956,
         "timestamp": 3325300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14408,8 +14423,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-956",
-        "pos": 956,
+        "id": "ep-xfm-S2E42-957",
+        "pos": 957,
         "timestamp": 3328340000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14423,8 +14438,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-957",
-        "pos": 957,
+        "id": "ep-xfm-S2E42-958",
+        "pos": 958,
         "timestamp": 3331980000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14438,8 +14453,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-958",
-        "pos": 958,
+        "id": "ep-xfm-S2E42-959",
+        "pos": 959,
         "timestamp": 3333180000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -14453,8 +14468,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-959",
-        "pos": 959,
+        "id": "ep-xfm-S2E42-960",
+        "pos": 960,
         "timestamp": 3338420000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -14468,8 +14483,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-960",
-        "pos": 960,
+        "id": "ep-xfm-S2E42-961",
+        "pos": 961,
         "timestamp": 3338660000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -14483,8 +14498,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-961",
-        "pos": 961,
+        "id": "ep-xfm-S2E42-962",
+        "pos": 962,
         "timestamp": 3339700000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -14498,8 +14513,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-962",
-        "pos": 962,
+        "id": "ep-xfm-S2E42-963",
+        "pos": 963,
         "timestamp": 3339940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14513,8 +14528,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-963",
-        "pos": 963,
+        "id": "ep-xfm-S2E42-964",
+        "pos": 964,
         "timestamp": 3344420000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14528,8 +14543,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-964",
-        "pos": 964,
+        "id": "ep-xfm-S2E42-965",
+        "pos": 965,
         "timestamp": 3344793000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -14543,8 +14558,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-965",
-        "pos": 965,
+        "id": "ep-xfm-S2E42-966",
+        "pos": 966,
         "timestamp": 3347281000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -14558,8 +14573,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-966",
-        "pos": 966,
+        "id": "ep-xfm-S2E42-967",
+        "pos": 967,
         "timestamp": 3347780000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14573,8 +14588,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-967",
-        "pos": 967,
+        "id": "ep-xfm-S2E42-968",
+        "pos": 968,
         "timestamp": 3352341000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14588,8 +14603,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-968",
-        "pos": 968,
+        "id": "ep-xfm-S2E42-969",
+        "pos": 969,
         "timestamp": 3353493000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -14603,8 +14618,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-969",
-        "pos": 969,
+        "id": "ep-xfm-S2E42-970",
+        "pos": 970,
         "timestamp": 3355500000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14618,8 +14633,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-970",
-        "pos": 970,
+        "id": "ep-xfm-S2E42-971",
+        "pos": 971,
         "timestamp": 3358700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14633,8 +14648,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-971",
-        "pos": 971,
+        "id": "ep-xfm-S2E42-972",
+        "pos": 972,
         "timestamp": 3361660000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14648,8 +14663,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-972",
-        "pos": 972,
+        "id": "ep-xfm-S2E42-973",
+        "pos": 973,
         "timestamp": 3370380000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14663,8 +14678,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-973",
-        "pos": 973,
+        "id": "ep-xfm-S2E42-974",
+        "pos": 974,
         "timestamp": 3375868000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14678,8 +14693,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-974",
-        "pos": 974,
+        "id": "ep-xfm-S2E42-975",
+        "pos": 975,
         "timestamp": 3376560000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -14693,8 +14708,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-975",
-        "pos": 975,
+        "id": "ep-xfm-S2E42-976",
+        "pos": 976,
         "timestamp": 3379064000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -14708,8 +14723,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-976",
-        "pos": 976,
+        "id": "ep-xfm-S2E42-977",
+        "pos": 977,
         "timestamp": 3383380000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -14723,8 +14738,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-977",
-        "pos": 977,
+        "id": "ep-xfm-S2E42-978",
+        "pos": 978,
         "timestamp": 3384980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14738,8 +14753,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-978",
-        "pos": 978,
+        "id": "ep-xfm-S2E42-979",
+        "pos": 979,
         "timestamp": 3386980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14753,8 +14768,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-979",
-        "pos": 979,
+        "id": "ep-xfm-S2E42-980",
+        "pos": 980,
         "timestamp": 3391460000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14768,8 +14783,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-980",
-        "pos": 980,
+        "id": "ep-xfm-S2E42-981",
+        "pos": 981,
         "timestamp": 3392100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14783,8 +14798,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-981",
-        "pos": 981,
+        "id": "ep-xfm-S2E42-982",
+        "pos": 982,
         "timestamp": 3394340000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14798,8 +14813,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-982",
-        "pos": 982,
+        "id": "ep-xfm-S2E42-983",
+        "pos": 983,
         "timestamp": 3406530000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14813,8 +14828,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-983",
-        "pos": 983,
+        "id": "ep-xfm-S2E42-984",
+        "pos": 984,
         "timestamp": 3411859000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -14828,8 +14843,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-984",
-        "pos": 984,
+        "id": "ep-xfm-S2E42-985",
+        "pos": 985,
         "timestamp": 3412477000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -14843,8 +14858,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-985",
-        "pos": 985,
+        "id": "ep-xfm-S2E42-986",
+        "pos": 986,
         "timestamp": 3413047000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -14858,8 +14873,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-986",
-        "pos": 986,
+        "id": "ep-xfm-S2E42-987",
+        "pos": 987,
         "timestamp": 3414093000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -14873,8 +14888,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-987",
-        "pos": 987,
+        "id": "ep-xfm-S2E42-988",
+        "pos": 988,
         "timestamp": 3415187000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -14888,8 +14903,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-988",
-        "pos": 988,
+        "id": "ep-xfm-S2E42-989",
+        "pos": 989,
         "timestamp": 3417708000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -14903,8 +14918,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-989",
-        "pos": 989,
+        "id": "ep-xfm-S2E42-990",
+        "pos": 990,
         "timestamp": 3418326000000,
         "timestamp_inferred": true,
         "timestamp_distance": 7,
@@ -14918,8 +14933,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-990",
-        "pos": 990,
+        "id": "ep-xfm-S2E42-991",
+        "pos": 991,
         "timestamp": 3420562000000,
         "timestamp_inferred": true,
         "timestamp_distance": 8,
@@ -14933,8 +14948,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-991",
-        "pos": 991,
+        "id": "ep-xfm-S2E42-992",
+        "pos": 992,
         "timestamp": 3421132000000,
         "timestamp_inferred": true,
         "timestamp_distance": 9,
@@ -14948,8 +14963,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-992",
-        "pos": 992,
+        "id": "ep-xfm-S2E42-993",
+        "pos": 993,
         "timestamp": 3424843000000,
         "timestamp_inferred": true,
         "timestamp_distance": 10,
@@ -14963,8 +14978,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-993",
-        "pos": 993,
+        "id": "ep-xfm-S2E42-994",
+        "pos": 994,
         "timestamp": 3425461000000,
         "timestamp_inferred": true,
         "timestamp_distance": 11,
@@ -14978,8 +14993,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-994",
-        "pos": 994,
+        "id": "ep-xfm-S2E42-995",
+        "pos": 995,
         "timestamp": 3426610000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -14993,8 +15008,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-995",
-        "pos": 995,
+        "id": "ep-xfm-S2E42-996",
+        "pos": 996,
         "timestamp": 3431627000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15008,8 +15023,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-996",
-        "pos": 996,
+        "id": "ep-xfm-S2E42-997",
+        "pos": 997,
         "timestamp": 3433108000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15023,8 +15038,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-997",
-        "pos": 997,
+        "id": "ep-xfm-S2E42-998",
+        "pos": 998,
         "timestamp": 3441710000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15038,8 +15053,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-998",
-        "pos": 998,
+        "id": "ep-xfm-S2E42-999",
+        "pos": 999,
         "timestamp": 3443570000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15053,8 +15068,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-999",
-        "pos": 999,
+        "id": "ep-xfm-S2E42-1000",
+        "pos": 1000,
         "timestamp": 3444190000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15068,8 +15083,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1000",
-        "pos": 1000,
+        "id": "ep-xfm-S2E42-1001",
+        "pos": 1001,
         "timestamp": 3447270000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15083,8 +15098,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1001",
-        "pos": 1001,
+        "id": "ep-xfm-S2E42-1002",
+        "pos": 1002,
         "timestamp": 3450190000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15098,8 +15113,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1002",
-        "pos": 1002,
+        "id": "ep-xfm-S2E42-1003",
+        "pos": 1003,
         "timestamp": 3453550000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15113,8 +15128,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1003",
-        "pos": 1003,
+        "id": "ep-xfm-S2E42-1004",
+        "pos": 1004,
         "timestamp": 3462445000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15128,8 +15143,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1004",
-        "pos": 1004,
+        "id": "ep-xfm-S2E42-1005",
+        "pos": 1005,
         "timestamp": 3463543000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15143,8 +15158,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1005",
-        "pos": 1005,
+        "id": "ep-xfm-S2E42-1006",
+        "pos": 1006,
         "timestamp": 3465690000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15158,8 +15173,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1006",
-        "pos": 1006,
+        "id": "ep-xfm-S2E42-1007",
+        "pos": 1007,
         "timestamp": 3483322000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15173,8 +15188,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1007",
-        "pos": 1007,
+        "id": "ep-xfm-S2E42-1008",
+        "pos": 1008,
         "timestamp": 3484253000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15188,8 +15203,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1008",
-        "pos": 1008,
+        "id": "ep-xfm-S2E42-1009",
+        "pos": 1009,
         "timestamp": 3491239000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -15203,8 +15218,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1009",
-        "pos": 1009,
+        "id": "ep-xfm-S2E42-1010",
+        "pos": 1010,
         "timestamp": 3491640000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15218,8 +15233,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1010",
-        "pos": 1010,
+        "id": "ep-xfm-S2E42-1011",
+        "pos": 1011,
         "timestamp": 3500360000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15233,8 +15248,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1011",
-        "pos": 1011,
+        "id": "ep-xfm-S2E42-1012",
+        "pos": 1012,
         "timestamp": 3514724000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15248,8 +15263,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1012",
-        "pos": 1012,
+        "id": "ep-xfm-S2E42-1013",
+        "pos": 1013,
         "timestamp": 3515013000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15263,8 +15278,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1013",
-        "pos": 1013,
+        "id": "ep-xfm-S2E42-1014",
+        "pos": 1014,
         "timestamp": 3518140000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -15278,8 +15293,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1014",
-        "pos": 1014,
+        "id": "ep-xfm-S2E42-1015",
+        "pos": 1015,
         "timestamp": 3518429000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -15293,8 +15308,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1015",
-        "pos": 1015,
+        "id": "ep-xfm-S2E42-1016",
+        "pos": 1016,
         "timestamp": 3519355000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -15308,8 +15323,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1016",
-        "pos": 1016,
+        "id": "ep-xfm-S2E42-1017",
+        "pos": 1017,
         "timestamp": 3521440000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -15323,8 +15338,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1017",
-        "pos": 1017,
+        "id": "ep-xfm-S2E42-1018",
+        "pos": 1018,
         "timestamp": 3522660000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15338,8 +15353,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1018",
-        "pos": 1018,
+        "id": "ep-xfm-S2E42-1019",
+        "pos": 1019,
         "timestamp": 3528860000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15353,12 +15368,12 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1019",
-        "pos": 1019,
+        "id": "ep-xfm-S2E42-1020",
+        "pos": 1020,
         "timestamp": 3533010000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
-        "duration": 1284000000,
+        "duration": 2220000000,
         "type": "chat",
         "actor": "",
         "metadata": null,
@@ -15368,12 +15383,12 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1020",
-        "pos": 1020,
-        "timestamp": 3534294000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 2,
-        "duration": 2966000000,
+        "id": "ep-xfm-S2E42-1021",
+        "pos": 1021,
+        "timestamp": 3535230000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1910000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -15383,12 +15398,12 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1021",
-        "pos": 1021,
-        "timestamp": 3537260000000,
+        "id": "ep-xfm-S2E42-1022",
+        "pos": 1022,
+        "timestamp": 3537140000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 14452000000,
+        "duration": 3500000000,
         "type": "chat",
         "actor": "karl",
         "metadata": null,
@@ -15398,12 +15413,12 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1022",
-        "pos": 1022,
-        "timestamp": 3551712000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 1,
-        "duration": 2843000000,
+        "id": "ep-xfm-S2E42-1023",
+        "pos": 1023,
+        "timestamp": 3540640000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 660000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
@@ -15413,27 +15428,102 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1023",
-        "pos": 1023,
-        "timestamp": 3554555000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 2,
-        "duration": 3553000000,
+        "id": "ep-xfm-S2E42-1024",
+        "pos": 1024,
+        "timestamp": 3541300000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 220000000,
         "type": "chat",
         "actor": "karl",
         "metadata": null,
-        "content": "Kirsty MacColl?",
+        "content": "All right.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-xfm-S2E42-1025",
+        "pos": 1025,
+        "timestamp": 3541520000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1880000000,
+        "type": "chat",
+        "actor": "ricky",
+        "metadata": null,
+        "content": "Brilliant. What are you playing? You gonna play a song?",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-xfm-S2E42-1026",
+        "pos": 1026,
+        "timestamp": 3543400000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 870000000,
+        "type": "chat",
+        "actor": "karl",
+        "metadata": null,
+        "content": "Kirsty MacColl.",
         "notable": false,
         "placeholder": false,
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1024",
-        "pos": 1024,
-        "timestamp": 3558108000000,
-        "timestamp_inferred": true,
-        "timestamp_distance": 3,
-        "duration": 2000000,
+        "id": "ep-xfm-S2E42-1027",
+        "pos": 1027,
+        "timestamp": 3544270000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 320000000,
+        "type": "chat",
+        "actor": "ricky",
+        "metadata": null,
+        "content": "Yeah.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-xfm-S2E42-1028",
+        "pos": 1028,
+        "timestamp": 3544590000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1170000000,
+        "type": "chat",
+        "actor": "karl",
+        "metadata": null,
+        "content": "I’ll see you later.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-xfm-S2E42-1029",
+        "pos": 1029,
+        "timestamp": 3545760000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 790000000,
+        "type": "chat",
+        "actor": "steve",
+        "metadata": null,
+        "content": "Cheers.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-xfm-S2E42-1030",
+        "pos": 1030,
+        "timestamp": 3546550000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 12310000000,
         "type": "song",
         "actor": "",
         "metadata": {
@@ -15449,12 +15539,12 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1025",
-        "pos": 1025,
-        "timestamp": 3558110000000,
+        "id": "ep-xfm-S2E42-1031",
+        "pos": 1031,
+        "timestamp": 3558860000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 10807000000,
+        "duration": 10057000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
@@ -15464,8 +15554,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1026",
-        "pos": 1026,
+        "id": "ep-xfm-S2E42-1032",
+        "pos": 1032,
         "timestamp": 3568917000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15479,8 +15569,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1027",
-        "pos": 1027,
+        "id": "ep-xfm-S2E42-1033",
+        "pos": 1033,
         "timestamp": 3569364000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15494,8 +15584,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1028",
-        "pos": 1028,
+        "id": "ep-xfm-S2E42-1034",
+        "pos": 1034,
         "timestamp": 3570900000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15509,8 +15599,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1029",
-        "pos": 1029,
+        "id": "ep-xfm-S2E42-1035",
+        "pos": 1035,
         "timestamp": 3574220000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15524,8 +15614,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1030",
-        "pos": 1030,
+        "id": "ep-xfm-S2E42-1036",
+        "pos": 1036,
         "timestamp": 3578070000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15539,8 +15629,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1031",
-        "pos": 1031,
+        "id": "ep-xfm-S2E42-1037",
+        "pos": 1037,
         "timestamp": 3578851000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15554,8 +15644,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1032",
-        "pos": 1032,
+        "id": "ep-xfm-S2E42-1038",
+        "pos": 1038,
         "timestamp": 3581194000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -15569,8 +15659,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1033",
-        "pos": 1033,
+        "id": "ep-xfm-S2E42-1039",
+        "pos": 1039,
         "timestamp": 3581417000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -15584,8 +15674,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1034",
-        "pos": 1034,
+        "id": "ep-xfm-S2E42-1040",
+        "pos": 1040,
         "timestamp": 3584541000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -15599,8 +15689,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1035",
-        "pos": 1035,
+        "id": "ep-xfm-S2E42-1041",
+        "pos": 1041,
         "timestamp": 3585380000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15614,8 +15704,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1036",
-        "pos": 1036,
+        "id": "ep-xfm-S2E42-1042",
+        "pos": 1042,
         "timestamp": 3589474000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15629,8 +15719,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1037",
-        "pos": 1037,
+        "id": "ep-xfm-S2E42-1043",
+        "pos": 1043,
         "timestamp": 3589940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15644,8 +15734,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1038",
-        "pos": 1038,
+        "id": "ep-xfm-S2E42-1044",
+        "pos": 1044,
         "timestamp": 3594856000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15659,8 +15749,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1039",
-        "pos": 1039,
+        "id": "ep-xfm-S2E42-1045",
+        "pos": 1045,
         "timestamp": 3596978000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15674,8 +15764,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1040",
-        "pos": 1040,
+        "id": "ep-xfm-S2E42-1046",
+        "pos": 1046,
         "timestamp": 3597704000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -15689,8 +15779,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1041",
-        "pos": 1041,
+        "id": "ep-xfm-S2E42-1047",
+        "pos": 1047,
         "timestamp": 3606475000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -15704,8 +15794,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1042",
-        "pos": 1042,
+        "id": "ep-xfm-S2E42-1048",
+        "pos": 1048,
         "timestamp": 3608709000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -15719,8 +15809,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1043",
-        "pos": 1043,
+        "id": "ep-xfm-S2E42-1049",
+        "pos": 1049,
         "timestamp": 3609323000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -15734,8 +15824,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1044",
-        "pos": 1044,
+        "id": "ep-xfm-S2E42-1050",
+        "pos": 1050,
         "timestamp": 3611390000000,
         "timestamp_inferred": true,
         "timestamp_distance": 7,
@@ -15749,8 +15839,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1045",
-        "pos": 1045,
+        "id": "ep-xfm-S2E42-1051",
+        "pos": 1051,
         "timestamp": 3613177000000,
         "timestamp_inferred": true,
         "timestamp_distance": 8,
@@ -15764,8 +15854,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1046",
-        "pos": 1046,
+        "id": "ep-xfm-S2E42-1052",
+        "pos": 1052,
         "timestamp": 3614238000000,
         "timestamp_inferred": true,
         "timestamp_distance": 9,
@@ -15779,8 +15869,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1047",
-        "pos": 1047,
+        "id": "ep-xfm-S2E42-1053",
+        "pos": 1053,
         "timestamp": 3614573000000,
         "timestamp_inferred": true,
         "timestamp_distance": 10,
@@ -15794,8 +15884,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1048",
-        "pos": 1048,
+        "id": "ep-xfm-S2E42-1054",
+        "pos": 1054,
         "timestamp": 3617650000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15809,8 +15899,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1049",
-        "pos": 1049,
+        "id": "ep-xfm-S2E42-1055",
+        "pos": 1055,
         "timestamp": 3620878000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15824,8 +15914,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1050",
-        "pos": 1050,
+        "id": "ep-xfm-S2E42-1056",
+        "pos": 1056,
         "timestamp": 3621319000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15839,8 +15929,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1051",
-        "pos": 1051,
+        "id": "ep-xfm-S2E42-1057",
+        "pos": 1057,
         "timestamp": 3621490000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15854,8 +15944,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1052",
-        "pos": 1052,
+        "id": "ep-xfm-S2E42-1058",
+        "pos": 1058,
         "timestamp": 3629950000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15869,8 +15959,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1053",
-        "pos": 1053,
+        "id": "ep-xfm-S2E42-1059",
+        "pos": 1059,
         "timestamp": 3638230000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15884,8 +15974,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1054",
-        "pos": 1054,
+        "id": "ep-xfm-S2E42-1060",
+        "pos": 1060,
         "timestamp": 3653670000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15899,8 +15989,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1055",
-        "pos": 1055,
+        "id": "ep-xfm-S2E42-1061",
+        "pos": 1061,
         "timestamp": 3658490000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15914,8 +16004,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1056",
-        "pos": 1056,
+        "id": "ep-xfm-S2E42-1062",
+        "pos": 1062,
         "timestamp": 3661101000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15929,8 +16019,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1057",
-        "pos": 1057,
+        "id": "ep-xfm-S2E42-1063",
+        "pos": 1063,
         "timestamp": 3663304000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -15938,14 +16028,14 @@
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
-        "content": "Wave him off. And call in in the week as well. [email protected], send him anything. Just clog up his email.",
+        "content": "Wave him off. And call in in the week as well. Karl dot Pilkington at XFM dot co dot UK, send him anything. Just clog up his email.",
         "notable": false,
         "placeholder": false,
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1058",
-        "pos": 1058,
+        "id": "ep-xfm-S2E42-1064",
+        "pos": 1064,
         "timestamp": 3672118000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -15959,8 +16049,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1059",
-        "pos": 1059,
+        "id": "ep-xfm-S2E42-1065",
+        "pos": 1065,
         "timestamp": 3672610000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -15974,8 +16064,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1060",
-        "pos": 1060,
+        "id": "ep-xfm-S2E42-1066",
+        "pos": 1066,
         "timestamp": 3677724000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -15989,8 +16079,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1061",
-        "pos": 1061,
+        "id": "ep-xfm-S2E42-1067",
+        "pos": 1067,
         "timestamp": 3678090000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16004,8 +16094,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1062",
-        "pos": 1062,
+        "id": "ep-xfm-S2E42-1068",
+        "pos": 1068,
         "timestamp": 3692352000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -16019,8 +16109,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1063",
-        "pos": 1063,
+        "id": "ep-xfm-S2E42-1069",
+        "pos": 1069,
         "timestamp": 3692870000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16034,8 +16124,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1064",
-        "pos": 1064,
+        "id": "ep-xfm-S2E42-1070",
+        "pos": 1070,
         "timestamp": 3700383000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -16049,8 +16139,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1065",
-        "pos": 1065,
+        "id": "ep-xfm-S2E42-1071",
+        "pos": 1071,
         "timestamp": 3700710000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16064,8 +16154,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1066",
-        "pos": 1066,
+        "id": "ep-xfm-S2E42-1072",
+        "pos": 1072,
         "timestamp": 3711230000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16079,8 +16169,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1067",
-        "pos": 1067,
+        "id": "ep-xfm-S2E42-1073",
+        "pos": 1073,
         "timestamp": 3719186000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -16094,8 +16184,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1068",
-        "pos": 1068,
+        "id": "ep-xfm-S2E42-1074",
+        "pos": 1074,
         "timestamp": 3719380000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -16109,8 +16199,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1069",
-        "pos": 1069,
+        "id": "ep-xfm-S2E42-1075",
+        "pos": 1075,
         "timestamp": 3719930000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16124,8 +16214,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1070",
-        "pos": 1070,
+        "id": "ep-xfm-S2E42-1076",
+        "pos": 1076,
         "timestamp": 3727018000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -16139,8 +16229,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1071",
-        "pos": 1071,
+        "id": "ep-xfm-S2E42-1077",
+        "pos": 1077,
         "timestamp": 3727370000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16154,8 +16244,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1072",
-        "pos": 1072,
+        "id": "ep-xfm-S2E42-1078",
+        "pos": 1078,
         "timestamp": 3738530000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16163,14 +16253,14 @@
         "type": "chat",
         "actor": "steve",
         "metadata": null,
-        "content": "There are plenty of ways to torture Karl Pilkignton--",
+        "content": "There are plenty of ways to torture Karl Pilkington--",
         "notable": false,
         "placeholder": false,
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1073",
-        "pos": 1073,
+        "id": "ep-xfm-S2E42-1079",
+        "pos": 1079,
         "timestamp": 3740739000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -16184,8 +16274,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1074",
-        "pos": 1074,
+        "id": "ep-xfm-S2E42-1080",
+        "pos": 1080,
         "timestamp": 3741281000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -16199,8 +16289,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1075",
-        "pos": 1075,
+        "id": "ep-xfm-S2E42-1081",
+        "pos": 1081,
         "timestamp": 3743615000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -16214,8 +16304,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1076",
-        "pos": 1076,
+        "id": "ep-xfm-S2E42-1082",
+        "pos": 1082,
         "timestamp": 3744824000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -16229,8 +16319,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1077",
-        "pos": 1077,
+        "id": "ep-xfm-S2E42-1083",
+        "pos": 1083,
         "timestamp": 3745910000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16244,8 +16334,8 @@
         "sentiment": "positive"
       },
       {
-        "id": "ep-xfm-S2E42-1078",
-        "pos": 1078,
+        "id": "ep-xfm-S2E42-1084",
+        "pos": 1084,
         "timestamp": 3756910000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16259,8 +16349,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1079",
-        "pos": 1079,
+        "id": "ep-xfm-S2E42-1085",
+        "pos": 1085,
         "timestamp": 3758070000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16274,8 +16364,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1080",
-        "pos": 1080,
+        "id": "ep-xfm-S2E42-1086",
+        "pos": 1086,
         "timestamp": 3763190000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -16289,8 +16379,8 @@
         "sentiment": "negative"
       },
       {
-        "id": "ep-xfm-S2E42-1081",
-        "pos": 1081,
+        "id": "ep-xfm-S2E42-1087",
+        "pos": 1087,
         "timestamp": 3771042000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -16304,8 +16394,8 @@
         "sentiment": "mixed"
       },
       {
-        "id": "ep-xfm-S2E42-1082",
-        "pos": 1082,
+        "id": "ep-xfm-S2E42-1088",
+        "pos": 1088,
         "timestamp": 3771999000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -16378,18 +16468,18 @@
       },
       {
         "description": "Rockbusters answers",
-        "start_pos": 858,
-        "end_pos": 940
+        "start_pos": 859,
+        "end_pos": 941
       },
       {
         "description": "Lizard Man and the hairy woman",
-        "start_pos": 941,
-        "end_pos": 1023
+        "start_pos": 942,
+        "end_pos": 1026
       },
       {
         "description": "Karl leaves early",
-        "start_pos": 1025,
-        "end_pos": 1081
+        "start_pos": 1031,
+        "end_pos": 1087
       }
     ],
     "contributors": [
