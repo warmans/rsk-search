@@ -97,7 +97,7 @@ jobs:
     needs:
       - build
       - test
-    if: ${{ github.ref == 'refs/heads/main' }}
+    if: ${{ github.repository == 'warmans/rsk-search' && github.ref == 'refs/heads/main' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v3
