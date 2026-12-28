@@ -194,7 +194,7 @@ endif
 	./bin/rsk-search db merge-transcript-changes --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
 	./bin/rsk-search db merge-transcript-ratings --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
 	./bin/rsk-search db merge-transcript-tags --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
-	$(MAKE) dev.infer-offsets dev.refresh-data
+	$(MAKE) dev.infer-offsets dev.refresh-transcripts
 
 .PHONY: extract.dev
 extract.dev: build
@@ -215,11 +215,14 @@ endif
 dev.infer-offsets:
 	./bin/rsk-search data infer-missing-offsets
 
-.PHONY: dev.refresh-data
-dev.refresh-data:
+.PHONY: dev.refresh-transcripts
+dev.refresh-transcripts:
 	./bin/rsk-search data refresh && \
- 	./bin/rsk-search data infer-missing-offsets && \
- 	./bin/rsk-search data dump-metadata-embeds && \
+	./bin/rsk-search data infer-missing-offsets && \
+	./bin/rsk-search data dump-metadata-embeds
+
+.PHONY: dev.refresh-data
+dev.refresh-data: dev.refresh-transcripts
 	$(MAKE) update.spotify-links
 
 .PHONY: dev.merge-sentiments

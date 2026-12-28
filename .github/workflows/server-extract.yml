@@ -67,8 +67,6 @@ jobs:
         working-directory: server
         env:
           PROD_DB_DSN: "postgres://${{ secrets.PROD_DB_USERNAME }}:${{ secrets.PROD_DB_PASSWORD }}@127.0.0.1:5433/${{ secrets.PROD_DB_DATABASE }}?sslmode=disable"
-          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
-          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
         run: make extract.prod
 
       - name: Commit changes
