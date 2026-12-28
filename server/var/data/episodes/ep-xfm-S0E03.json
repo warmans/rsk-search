@@ -8,9 +8,7 @@
     "version": "0.0.1",
     "release_date": "1998-06-07T00:00:00Z",
     "completion": "complete",
-    "completion_reports": [
-      "Recording checked for all 129 passages originally flagged for review. 1 revised rows retain uncertain wording or speaker attribution."
-    ],
+    "completion_reports": null,
     "bestof": false,
     "special": false,
     "locked": false,
@@ -6674,11 +6672,11 @@
         "timestamp": 1113180000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 8400000000,
+        "duration": 6690000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
-        "content": "Night of the Haunted by Mudhoney. On XFM 104.9.",
+        "content": "Night of the Haunted by Mudhoney. On XFM 104 point… what is it? Nine. Yeah, it’s nine.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
@@ -6686,14 +6684,14 @@
       {
         "id": "ep-xfm-S0E03-444",
         "pos": 444,
-        "timestamp": 1121580000000,
+        "timestamp": 1119870000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 1737000000,
+        "duration": 1280000000,
         "type": "chat",
-        "actor": "ricky",
+        "actor": "steve",
         "metadata": null,
-        "content": "Where do you make the ice arrow?",
+        "content": "104.9, yeah.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
@@ -6701,6 +6699,21 @@
       {
         "id": "ep-xfm-S0E03-445",
         "pos": 445,
+        "timestamp": 1121150000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 2167000000,
+        "type": "chat",
+        "actor": "ricky",
+        "metadata": null,
+        "content": "Yeah. Um, where do you make the, um, ice arrow?",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-xfm-S0E03-446",
+        "pos": 446,
         "timestamp": 1123317000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -6714,8 +6727,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-446",
-        "pos": 446,
+        "id": "ep-xfm-S0E03-447",
+        "pos": 447,
         "timestamp": 1126465000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -6729,8 +6742,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-447",
-        "pos": 447,
+        "id": "ep-xfm-S0E03-448",
+        "pos": 448,
         "timestamp": 1131080000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6744,8 +6757,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-448",
-        "pos": 448,
+        "id": "ep-xfm-S0E03-449",
+        "pos": 449,
         "timestamp": 1132580000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6759,8 +6772,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-449",
-        "pos": 449,
+        "id": "ep-xfm-S0E03-450",
+        "pos": 450,
         "timestamp": 1133783000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -6774,8 +6787,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-450",
-        "pos": 450,
+        "id": "ep-xfm-S0E03-451",
+        "pos": 451,
         "timestamp": 1136280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6789,8 +6802,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-451",
-        "pos": 451,
+        "id": "ep-xfm-S0E03-452",
+        "pos": 452,
         "timestamp": 1151940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6804,8 +6817,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-452",
-        "pos": 452,
+        "id": "ep-xfm-S0E03-453",
+        "pos": 453,
         "timestamp": 1158041000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -6819,8 +6832,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-453",
-        "pos": 453,
+        "id": "ep-xfm-S0E03-454",
+        "pos": 454,
         "timestamp": 1158453000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -6834,8 +6847,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-454",
-        "pos": 454,
+        "id": "ep-xfm-S0E03-455",
+        "pos": 455,
         "timestamp": 1166700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6849,8 +6862,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-455",
-        "pos": 455,
+        "id": "ep-xfm-S0E03-456",
+        "pos": 456,
         "timestamp": 1166980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6864,8 +6877,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-456",
-        "pos": 456,
+        "id": "ep-xfm-S0E03-457",
+        "pos": 457,
         "timestamp": 1168160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6879,8 +6892,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-457",
-        "pos": 457,
+        "id": "ep-xfm-S0E03-458",
+        "pos": 458,
         "timestamp": 1173600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6894,8 +6907,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-458",
-        "pos": 458,
+        "id": "ep-xfm-S0E03-459",
+        "pos": 459,
         "timestamp": 1174480000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6909,8 +6922,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-459",
-        "pos": 459,
+        "id": "ep-xfm-S0E03-460",
+        "pos": 460,
         "timestamp": 1176420000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6924,8 +6937,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-460",
-        "pos": 460,
+        "id": "ep-xfm-S0E03-461",
+        "pos": 461,
         "timestamp": 1179180000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6945,8 +6958,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-461",
-        "pos": 461,
+        "id": "ep-xfm-S0E03-462",
+        "pos": 462,
         "timestamp": 1182740000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6960,8 +6973,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-462",
-        "pos": 462,
+        "id": "ep-xfm-S0E03-463",
+        "pos": 463,
         "timestamp": 1188520000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6975,8 +6988,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-463",
-        "pos": 463,
+        "id": "ep-xfm-S0E03-464",
+        "pos": 464,
         "timestamp": 1193640000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6990,8 +7003,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-464",
-        "pos": 464,
+        "id": "ep-xfm-S0E03-465",
+        "pos": 465,
         "timestamp": 1199260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7005,8 +7018,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-465",
-        "pos": 465,
+        "id": "ep-xfm-S0E03-466",
+        "pos": 466,
         "timestamp": 1200780000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7020,8 +7033,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-466",
-        "pos": 466,
+        "id": "ep-xfm-S0E03-467",
+        "pos": 467,
         "timestamp": 1203520000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7035,8 +7048,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-467",
-        "pos": 467,
+        "id": "ep-xfm-S0E03-468",
+        "pos": 468,
         "timestamp": 1205320000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7050,8 +7063,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-468",
-        "pos": 468,
+        "id": "ep-xfm-S0E03-469",
+        "pos": 469,
         "timestamp": 1206240000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7065,8 +7078,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-469",
-        "pos": 469,
+        "id": "ep-xfm-S0E03-470",
+        "pos": 470,
         "timestamp": 1206840000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7080,8 +7093,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-470",
-        "pos": 470,
+        "id": "ep-xfm-S0E03-471",
+        "pos": 471,
         "timestamp": 1209460000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7095,8 +7108,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-471",
-        "pos": 471,
+        "id": "ep-xfm-S0E03-472",
+        "pos": 472,
         "timestamp": 1210840000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7110,8 +7123,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-472",
-        "pos": 472,
+        "id": "ep-xfm-S0E03-473",
+        "pos": 473,
         "timestamp": 1211080000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7125,8 +7138,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-473",
-        "pos": 473,
+        "id": "ep-xfm-S0E03-474",
+        "pos": 474,
         "timestamp": 1215460000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7140,8 +7153,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-474",
-        "pos": 474,
+        "id": "ep-xfm-S0E03-475",
+        "pos": 475,
         "timestamp": 1216120000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7155,8 +7168,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-475",
-        "pos": 475,
+        "id": "ep-xfm-S0E03-476",
+        "pos": 476,
         "timestamp": 1219400000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7170,8 +7183,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-476",
-        "pos": 476,
+        "id": "ep-xfm-S0E03-477",
+        "pos": 477,
         "timestamp": 1221180000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7185,8 +7198,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-477",
-        "pos": 477,
+        "id": "ep-xfm-S0E03-478",
+        "pos": 478,
         "timestamp": 1224160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7200,8 +7213,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-478",
-        "pos": 478,
+        "id": "ep-xfm-S0E03-479",
+        "pos": 479,
         "timestamp": 1228480000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7215,8 +7228,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-479",
-        "pos": 479,
+        "id": "ep-xfm-S0E03-480",
+        "pos": 480,
         "timestamp": 1228880000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7230,8 +7243,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-480",
-        "pos": 480,
+        "id": "ep-xfm-S0E03-481",
+        "pos": 481,
         "timestamp": 1229500000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7245,8 +7258,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-481",
-        "pos": 481,
+        "id": "ep-xfm-S0E03-482",
+        "pos": 482,
         "timestamp": 1230120000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7260,8 +7273,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-482",
-        "pos": 482,
+        "id": "ep-xfm-S0E03-483",
+        "pos": 483,
         "timestamp": 1238280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7275,8 +7288,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-483",
-        "pos": 483,
+        "id": "ep-xfm-S0E03-484",
+        "pos": 484,
         "timestamp": 1238940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7290,8 +7303,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-484",
-        "pos": 484,
+        "id": "ep-xfm-S0E03-485",
+        "pos": 485,
         "timestamp": 1239260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7305,8 +7318,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-485",
-        "pos": 485,
+        "id": "ep-xfm-S0E03-486",
+        "pos": 486,
         "timestamp": 1239820000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7320,8 +7333,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-486",
-        "pos": 486,
+        "id": "ep-xfm-S0E03-487",
+        "pos": 487,
         "timestamp": 1241060000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7335,8 +7348,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-487",
-        "pos": 487,
+        "id": "ep-xfm-S0E03-488",
+        "pos": 488,
         "timestamp": 1244040000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7350,8 +7363,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-488",
-        "pos": 488,
+        "id": "ep-xfm-S0E03-489",
+        "pos": 489,
         "timestamp": 1250400000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7365,8 +7378,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-489",
-        "pos": 489,
+        "id": "ep-xfm-S0E03-490",
+        "pos": 490,
         "timestamp": 1251160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7380,8 +7393,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-490",
-        "pos": 490,
+        "id": "ep-xfm-S0E03-491",
+        "pos": 491,
         "timestamp": 1263245000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7395,8 +7408,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-491",
-        "pos": 491,
+        "id": "ep-xfm-S0E03-492",
+        "pos": 492,
         "timestamp": 1263720000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7410,8 +7423,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-492",
-        "pos": 492,
+        "id": "ep-xfm-S0E03-493",
+        "pos": 493,
         "timestamp": 1272260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7425,8 +7438,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-493",
-        "pos": 493,
+        "id": "ep-xfm-S0E03-494",
+        "pos": 494,
         "timestamp": 1272740000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7440,8 +7453,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-494",
-        "pos": 494,
+        "id": "ep-xfm-S0E03-495",
+        "pos": 495,
         "timestamp": 1276040000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7455,8 +7468,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-495",
-        "pos": 495,
+        "id": "ep-xfm-S0E03-496",
+        "pos": 496,
         "timestamp": 1277290000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7470,8 +7483,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-496",
-        "pos": 496,
+        "id": "ep-xfm-S0E03-497",
+        "pos": 497,
         "timestamp": 1290300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7485,8 +7498,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-497",
-        "pos": 497,
+        "id": "ep-xfm-S0E03-498",
+        "pos": 498,
         "timestamp": 1290412000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7500,8 +7513,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-498",
-        "pos": 498,
+        "id": "ep-xfm-S0E03-499",
+        "pos": 499,
         "timestamp": 1291020000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7515,8 +7528,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-499",
-        "pos": 499,
+        "id": "ep-xfm-S0E03-500",
+        "pos": 500,
         "timestamp": 1291280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7530,8 +7543,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-500",
-        "pos": 500,
+        "id": "ep-xfm-S0E03-501",
+        "pos": 501,
         "timestamp": 1292980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7545,8 +7558,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-501",
-        "pos": 501,
+        "id": "ep-xfm-S0E03-502",
+        "pos": 502,
         "timestamp": 1293380000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7560,8 +7573,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-502",
-        "pos": 502,
+        "id": "ep-xfm-S0E03-503",
+        "pos": 503,
         "timestamp": 1293940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7575,8 +7588,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-503",
-        "pos": 503,
+        "id": "ep-xfm-S0E03-504",
+        "pos": 504,
         "timestamp": 1296600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7590,8 +7603,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-504",
-        "pos": 504,
+        "id": "ep-xfm-S0E03-505",
+        "pos": 505,
         "timestamp": 1297280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7605,8 +7618,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-505",
-        "pos": 505,
+        "id": "ep-xfm-S0E03-506",
+        "pos": 506,
         "timestamp": 1312620000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7620,8 +7633,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-506",
-        "pos": 506,
+        "id": "ep-xfm-S0E03-507",
+        "pos": 507,
         "timestamp": 1314200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7635,8 +7648,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-507",
-        "pos": 507,
+        "id": "ep-xfm-S0E03-508",
+        "pos": 508,
         "timestamp": 1316320000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7650,8 +7663,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-508",
-        "pos": 508,
+        "id": "ep-xfm-S0E03-509",
+        "pos": 509,
         "timestamp": 1316880000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7665,8 +7678,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-509",
-        "pos": 509,
+        "id": "ep-xfm-S0E03-510",
+        "pos": 510,
         "timestamp": 1318700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7680,8 +7693,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-510",
-        "pos": 510,
+        "id": "ep-xfm-S0E03-511",
+        "pos": 511,
         "timestamp": 1319500000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7695,8 +7708,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-511",
-        "pos": 511,
+        "id": "ep-xfm-S0E03-512",
+        "pos": 512,
         "timestamp": 1324866000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7710,8 +7723,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-512",
-        "pos": 512,
+        "id": "ep-xfm-S0E03-513",
+        "pos": 513,
         "timestamp": 1328056000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -7725,8 +7738,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-513",
-        "pos": 513,
+        "id": "ep-xfm-S0E03-514",
+        "pos": 514,
         "timestamp": 1330160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7740,8 +7753,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-514",
-        "pos": 514,
+        "id": "ep-xfm-S0E03-515",
+        "pos": 515,
         "timestamp": 1336300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7755,8 +7768,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-515",
-        "pos": 515,
+        "id": "ep-xfm-S0E03-516",
+        "pos": 516,
         "timestamp": 1337430000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -7770,8 +7783,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-516",
-        "pos": 516,
+        "id": "ep-xfm-S0E03-517",
+        "pos": 517,
         "timestamp": 1338161000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -7785,8 +7798,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-517",
-        "pos": 517,
+        "id": "ep-xfm-S0E03-518",
+        "pos": 518,
         "timestamp": 1342220000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7800,8 +7813,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-518",
-        "pos": 518,
+        "id": "ep-xfm-S0E03-519",
+        "pos": 519,
         "timestamp": 1342460000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7815,8 +7828,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-519",
-        "pos": 519,
+        "id": "ep-xfm-S0E03-520",
+        "pos": 520,
         "timestamp": 1345060000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7830,8 +7843,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-520",
-        "pos": 520,
+        "id": "ep-xfm-S0E03-521",
+        "pos": 521,
         "timestamp": 1345960000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7845,8 +7858,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-521",
-        "pos": 521,
+        "id": "ep-xfm-S0E03-522",
+        "pos": 522,
         "timestamp": 1347000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7860,8 +7873,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-522",
-        "pos": 522,
+        "id": "ep-xfm-S0E03-523",
+        "pos": 523,
         "timestamp": 1351400000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7875,8 +7888,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-523",
-        "pos": 523,
+        "id": "ep-xfm-S0E03-524",
+        "pos": 524,
         "timestamp": 1352360000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7890,8 +7903,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-524",
-        "pos": 524,
+        "id": "ep-xfm-S0E03-525",
+        "pos": 525,
         "timestamp": 1352980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7905,8 +7918,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-525",
-        "pos": 525,
+        "id": "ep-xfm-S0E03-526",
+        "pos": 526,
         "timestamp": 1354320000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7920,8 +7933,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-526",
-        "pos": 526,
+        "id": "ep-xfm-S0E03-527",
+        "pos": 527,
         "timestamp": 1355520000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7935,8 +7948,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-527",
-        "pos": 527,
+        "id": "ep-xfm-S0E03-528",
+        "pos": 528,
         "timestamp": 1360100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7950,8 +7963,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-528",
-        "pos": 528,
+        "id": "ep-xfm-S0E03-529",
+        "pos": 529,
         "timestamp": 1361280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7965,8 +7978,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-529",
-        "pos": 529,
+        "id": "ep-xfm-S0E03-530",
+        "pos": 530,
         "timestamp": 1363980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7980,8 +7993,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-530",
-        "pos": 530,
+        "id": "ep-xfm-S0E03-531",
+        "pos": 531,
         "timestamp": 1364380000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -7995,8 +8008,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-531",
-        "pos": 531,
+        "id": "ep-xfm-S0E03-532",
+        "pos": 532,
         "timestamp": 1368200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8010,8 +8023,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-532",
-        "pos": 532,
+        "id": "ep-xfm-S0E03-533",
+        "pos": 533,
         "timestamp": 1370180000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8025,8 +8038,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-533",
-        "pos": 533,
+        "id": "ep-xfm-S0E03-534",
+        "pos": 534,
         "timestamp": 1371240000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8040,8 +8053,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-534",
-        "pos": 534,
+        "id": "ep-xfm-S0E03-535",
+        "pos": 535,
         "timestamp": 1372020000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8055,8 +8068,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-535",
-        "pos": 535,
+        "id": "ep-xfm-S0E03-536",
+        "pos": 536,
         "timestamp": 1372300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8070,8 +8083,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-536",
-        "pos": 536,
+        "id": "ep-xfm-S0E03-537",
+        "pos": 537,
         "timestamp": 1377820000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8085,8 +8098,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-537",
-        "pos": 537,
+        "id": "ep-xfm-S0E03-538",
+        "pos": 538,
         "timestamp": 1378060000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8100,8 +8113,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-538",
-        "pos": 538,
+        "id": "ep-xfm-S0E03-539",
+        "pos": 539,
         "timestamp": 1381764000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -8115,8 +8128,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-539",
-        "pos": 539,
+        "id": "ep-xfm-S0E03-540",
+        "pos": 540,
         "timestamp": 1382004000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -8130,8 +8143,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-540",
-        "pos": 540,
+        "id": "ep-xfm-S0E03-541",
+        "pos": 541,
         "timestamp": 1383014000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -8145,8 +8158,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-541",
-        "pos": 541,
+        "id": "ep-xfm-S0E03-542",
+        "pos": 542,
         "timestamp": 1383160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8160,8 +8173,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-542",
-        "pos": 542,
+        "id": "ep-xfm-S0E03-543",
+        "pos": 543,
         "timestamp": 1386180000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8175,8 +8188,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-543",
-        "pos": 543,
+        "id": "ep-xfm-S0E03-544",
+        "pos": 544,
         "timestamp": 1388625000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8190,8 +8203,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-544",
-        "pos": 544,
+        "id": "ep-xfm-S0E03-545",
+        "pos": 545,
         "timestamp": 1394640000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8205,8 +8218,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-545",
-        "pos": 545,
+        "id": "ep-xfm-S0E03-546",
+        "pos": 546,
         "timestamp": 1395820000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8220,8 +8233,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-546",
-        "pos": 546,
+        "id": "ep-xfm-S0E03-547",
+        "pos": 547,
         "timestamp": 1404860000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8235,8 +8248,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-547",
-        "pos": 547,
+        "id": "ep-xfm-S0E03-548",
+        "pos": 548,
         "timestamp": 1405658000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8250,8 +8263,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-548",
-        "pos": 548,
+        "id": "ep-xfm-S0E03-549",
+        "pos": 549,
         "timestamp": 1408318000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -8265,8 +8278,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-549",
-        "pos": 549,
+        "id": "ep-xfm-S0E03-550",
+        "pos": 550,
         "timestamp": 1412220000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8280,8 +8293,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-550",
-        "pos": 550,
+        "id": "ep-xfm-S0E03-551",
+        "pos": 551,
         "timestamp": 1413180000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8295,8 +8308,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-551",
-        "pos": 551,
+        "id": "ep-xfm-S0E03-552",
+        "pos": 552,
         "timestamp": 1420960000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8310,8 +8323,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-552",
-        "pos": 552,
+        "id": "ep-xfm-S0E03-553",
+        "pos": 553,
         "timestamp": 1421260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8325,8 +8338,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-553",
-        "pos": 553,
+        "id": "ep-xfm-S0E03-554",
+        "pos": 554,
         "timestamp": 1431200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8340,8 +8353,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-554",
-        "pos": 554,
+        "id": "ep-xfm-S0E03-555",
+        "pos": 555,
         "timestamp": 1438380000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8355,8 +8368,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-555",
-        "pos": 555,
+        "id": "ep-xfm-S0E03-556",
+        "pos": 556,
         "timestamp": 1439060000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8370,8 +8383,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-556",
-        "pos": 556,
+        "id": "ep-xfm-S0E03-557",
+        "pos": 557,
         "timestamp": 1439800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8385,8 +8398,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-557",
-        "pos": 557,
+        "id": "ep-xfm-S0E03-558",
+        "pos": 558,
         "timestamp": 1441160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8400,8 +8413,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-558",
-        "pos": 558,
+        "id": "ep-xfm-S0E03-559",
+        "pos": 559,
         "timestamp": 1443860000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8415,8 +8428,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-559",
-        "pos": 559,
+        "id": "ep-xfm-S0E03-560",
+        "pos": 560,
         "timestamp": 1448220000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8430,8 +8443,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-560",
-        "pos": 560,
+        "id": "ep-xfm-S0E03-561",
+        "pos": 561,
         "timestamp": 1449520000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8445,8 +8458,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-561",
-        "pos": 561,
+        "id": "ep-xfm-S0E03-562",
+        "pos": 562,
         "timestamp": 1461201000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8460,8 +8473,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-562",
-        "pos": 562,
+        "id": "ep-xfm-S0E03-563",
+        "pos": 563,
         "timestamp": 1462000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8475,8 +8488,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-563",
-        "pos": 563,
+        "id": "ep-xfm-S0E03-564",
+        "pos": 564,
         "timestamp": 1467817000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8490,8 +8503,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-564",
-        "pos": 564,
+        "id": "ep-xfm-S0E03-565",
+        "pos": 565,
         "timestamp": 1475600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8505,8 +8518,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-565",
-        "pos": 565,
+        "id": "ep-xfm-S0E03-566",
+        "pos": 566,
         "timestamp": 1477200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8520,8 +8533,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-566",
-        "pos": 566,
+        "id": "ep-xfm-S0E03-567",
+        "pos": 567,
         "timestamp": 1479820000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8535,8 +8548,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-567",
-        "pos": 567,
+        "id": "ep-xfm-S0E03-568",
+        "pos": 568,
         "timestamp": 1480076000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8550,8 +8563,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-568",
-        "pos": 568,
+        "id": "ep-xfm-S0E03-569",
+        "pos": 569,
         "timestamp": 1493831000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -8565,8 +8578,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-569",
-        "pos": 569,
+        "id": "ep-xfm-S0E03-570",
+        "pos": 570,
         "timestamp": 1498604000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -8580,8 +8593,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-570",
-        "pos": 570,
+        "id": "ep-xfm-S0E03-571",
+        "pos": 571,
         "timestamp": 1498860000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -8595,8 +8608,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-571",
-        "pos": 571,
+        "id": "ep-xfm-S0E03-572",
+        "pos": 572,
         "timestamp": 1500091000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -8610,8 +8623,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-572",
-        "pos": 572,
+        "id": "ep-xfm-S0E03-573",
+        "pos": 573,
         "timestamp": 1500347000000,
         "timestamp_inferred": true,
         "timestamp_distance": 6,
@@ -8625,8 +8638,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-573",
-        "pos": 573,
+        "id": "ep-xfm-S0E03-574",
+        "pos": 574,
         "timestamp": 1504709000000,
         "timestamp_inferred": true,
         "timestamp_distance": 7,
@@ -8640,8 +8653,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-574",
-        "pos": 574,
+        "id": "ep-xfm-S0E03-575",
+        "pos": 575,
         "timestamp": 1504965000000,
         "timestamp_inferred": true,
         "timestamp_distance": 8,
@@ -8655,8 +8668,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-575",
-        "pos": 575,
+        "id": "ep-xfm-S0E03-576",
+        "pos": 576,
         "timestamp": 1508820000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8670,8 +8683,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-576",
-        "pos": 576,
+        "id": "ep-xfm-S0E03-577",
+        "pos": 577,
         "timestamp": 1510260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8685,8 +8698,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-577",
-        "pos": 577,
+        "id": "ep-xfm-S0E03-578",
+        "pos": 578,
         "timestamp": 1516440000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8700,8 +8713,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-578",
-        "pos": 578,
+        "id": "ep-xfm-S0E03-579",
+        "pos": 579,
         "timestamp": 1517040000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8715,8 +8728,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-579",
-        "pos": 579,
+        "id": "ep-xfm-S0E03-580",
+        "pos": 580,
         "timestamp": 1517280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8730,8 +8743,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-580",
-        "pos": 580,
+        "id": "ep-xfm-S0E03-581",
+        "pos": 581,
         "timestamp": 1528403000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8745,8 +8758,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-581",
-        "pos": 581,
+        "id": "ep-xfm-S0E03-582",
+        "pos": 582,
         "timestamp": 1529475000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -8760,8 +8773,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-582",
-        "pos": 582,
+        "id": "ep-xfm-S0E03-583",
+        "pos": 583,
         "timestamp": 1531340000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8775,8 +8788,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-583",
-        "pos": 583,
+        "id": "ep-xfm-S0E03-584",
+        "pos": 584,
         "timestamp": 1532740000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8790,8 +8803,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-584",
-        "pos": 584,
+        "id": "ep-xfm-S0E03-585",
+        "pos": 585,
         "timestamp": 1534353000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8805,8 +8818,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-585",
-        "pos": 585,
+        "id": "ep-xfm-S0E03-586",
+        "pos": 586,
         "timestamp": 1534940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8820,8 +8833,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-586",
-        "pos": 586,
+        "id": "ep-xfm-S0E03-587",
+        "pos": 587,
         "timestamp": 1539406000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8835,8 +8848,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-587",
-        "pos": 587,
+        "id": "ep-xfm-S0E03-588",
+        "pos": 588,
         "timestamp": 1539668000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -8850,8 +8863,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-588",
-        "pos": 588,
+        "id": "ep-xfm-S0E03-589",
+        "pos": 589,
         "timestamp": 1540720000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8865,8 +8878,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-589",
-        "pos": 589,
+        "id": "ep-xfm-S0E03-590",
+        "pos": 590,
         "timestamp": 1556860000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8880,8 +8893,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-590",
-        "pos": 590,
+        "id": "ep-xfm-S0E03-591",
+        "pos": 591,
         "timestamp": 1557480000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8895,8 +8908,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-591",
-        "pos": 591,
+        "id": "ep-xfm-S0E03-592",
+        "pos": 592,
         "timestamp": 1567860000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8910,8 +8923,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-592",
-        "pos": 592,
+        "id": "ep-xfm-S0E03-593",
+        "pos": 593,
         "timestamp": 1568036000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8925,8 +8938,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-593",
-        "pos": 593,
+        "id": "ep-xfm-S0E03-594",
+        "pos": 594,
         "timestamp": 1572160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8940,8 +8953,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-594",
-        "pos": 594,
+        "id": "ep-xfm-S0E03-595",
+        "pos": 595,
         "timestamp": 1572496000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -8955,8 +8968,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-595",
-        "pos": 595,
+        "id": "ep-xfm-S0E03-596",
+        "pos": 596,
         "timestamp": 1574940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8970,8 +8983,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-596",
-        "pos": 596,
+        "id": "ep-xfm-S0E03-597",
+        "pos": 597,
         "timestamp": 1575360000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -8985,8 +8998,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-597",
-        "pos": 597,
+        "id": "ep-xfm-S0E03-598",
+        "pos": 598,
         "timestamp": 1577420000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9000,8 +9013,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-598",
-        "pos": 598,
+        "id": "ep-xfm-S0E03-599",
+        "pos": 599,
         "timestamp": 1577700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9015,8 +9028,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-599",
-        "pos": 599,
+        "id": "ep-xfm-S0E03-600",
+        "pos": 600,
         "timestamp": 1584040000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9030,8 +9043,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-600",
-        "pos": 600,
+        "id": "ep-xfm-S0E03-601",
+        "pos": 601,
         "timestamp": 1584880000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9045,8 +9058,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-601",
-        "pos": 601,
+        "id": "ep-xfm-S0E03-602",
+        "pos": 602,
         "timestamp": 1588600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9060,8 +9073,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-602",
-        "pos": 602,
+        "id": "ep-xfm-S0E03-603",
+        "pos": 603,
         "timestamp": 1591260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9081,8 +9094,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-603",
-        "pos": 603,
+        "id": "ep-xfm-S0E03-604",
+        "pos": 604,
         "timestamp": 1591800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9096,8 +9109,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-604",
-        "pos": 604,
+        "id": "ep-xfm-S0E03-605",
+        "pos": 605,
         "timestamp": 1593220000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9111,8 +9124,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-605",
-        "pos": 605,
+        "id": "ep-xfm-S0E03-606",
+        "pos": 606,
         "timestamp": 1594780000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9126,8 +9139,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-606",
-        "pos": 606,
+        "id": "ep-xfm-S0E03-607",
+        "pos": 607,
         "timestamp": 1599620000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9141,8 +9154,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-607",
-        "pos": 607,
+        "id": "ep-xfm-S0E03-608",
+        "pos": 608,
         "timestamp": 1614774000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9156,8 +9169,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-608",
-        "pos": 608,
+        "id": "ep-xfm-S0E03-609",
+        "pos": 609,
         "timestamp": 1615034000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -9171,8 +9184,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-609",
-        "pos": 609,
+        "id": "ep-xfm-S0E03-610",
+        "pos": 610,
         "timestamp": 1631700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9186,8 +9199,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-610",
-        "pos": 610,
+        "id": "ep-xfm-S0E03-611",
+        "pos": 611,
         "timestamp": 1643340000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9201,8 +9214,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-611",
-        "pos": 611,
+        "id": "ep-xfm-S0E03-612",
+        "pos": 612,
         "timestamp": 1649780000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9216,8 +9229,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-612",
-        "pos": 612,
+        "id": "ep-xfm-S0E03-613",
+        "pos": 613,
         "timestamp": 1650900000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9231,8 +9244,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-613",
-        "pos": 613,
+        "id": "ep-xfm-S0E03-614",
+        "pos": 614,
         "timestamp": 1651060000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9246,8 +9259,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-614",
-        "pos": 614,
+        "id": "ep-xfm-S0E03-615",
+        "pos": 615,
         "timestamp": 1651920000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9261,8 +9274,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-615",
-        "pos": 615,
+        "id": "ep-xfm-S0E03-616",
+        "pos": 616,
         "timestamp": 1654540000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9276,8 +9289,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-616",
-        "pos": 616,
+        "id": "ep-xfm-S0E03-617",
+        "pos": 617,
         "timestamp": 1656611000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9291,8 +9304,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-617",
-        "pos": 617,
+        "id": "ep-xfm-S0E03-618",
+        "pos": 618,
         "timestamp": 1656857000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -9306,8 +9319,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-618",
-        "pos": 618,
+        "id": "ep-xfm-S0E03-619",
+        "pos": 619,
         "timestamp": 1657744000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -9321,8 +9334,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-619",
-        "pos": 619,
+        "id": "ep-xfm-S0E03-620",
+        "pos": 620,
         "timestamp": 1660260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9336,8 +9349,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-620",
-        "pos": 620,
+        "id": "ep-xfm-S0E03-621",
+        "pos": 621,
         "timestamp": 1660731000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9351,8 +9364,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-621",
-        "pos": 621,
+        "id": "ep-xfm-S0E03-622",
+        "pos": 622,
         "timestamp": 1662080000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9366,8 +9379,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-622",
-        "pos": 622,
+        "id": "ep-xfm-S0E03-623",
+        "pos": 623,
         "timestamp": 1662440000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9381,8 +9394,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-623",
-        "pos": 623,
+        "id": "ep-xfm-S0E03-624",
+        "pos": 624,
         "timestamp": 1677900000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9396,8 +9409,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-624",
-        "pos": 624,
+        "id": "ep-xfm-S0E03-625",
+        "pos": 625,
         "timestamp": 1682760000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9411,8 +9424,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-625",
-        "pos": 625,
+        "id": "ep-xfm-S0E03-626",
+        "pos": 626,
         "timestamp": 1684020000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9426,8 +9439,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-626",
-        "pos": 626,
+        "id": "ep-xfm-S0E03-627",
+        "pos": 627,
         "timestamp": 1684254000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9441,8 +9454,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-627",
-        "pos": 627,
+        "id": "ep-xfm-S0E03-628",
+        "pos": 628,
         "timestamp": 1686320000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9456,8 +9469,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-628",
-        "pos": 628,
+        "id": "ep-xfm-S0E03-629",
+        "pos": 629,
         "timestamp": 1690180000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9471,8 +9484,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-629",
-        "pos": 629,
+        "id": "ep-xfm-S0E03-630",
+        "pos": 630,
         "timestamp": 1694240000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9486,8 +9499,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-630",
-        "pos": 630,
+        "id": "ep-xfm-S0E03-631",
+        "pos": 631,
         "timestamp": 1698240000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9501,8 +9514,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-631",
-        "pos": 631,
+        "id": "ep-xfm-S0E03-632",
+        "pos": 632,
         "timestamp": 1701940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9516,8 +9529,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-632",
-        "pos": 632,
+        "id": "ep-xfm-S0E03-633",
+        "pos": 633,
         "timestamp": 1708200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9531,8 +9544,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-633",
-        "pos": 633,
+        "id": "ep-xfm-S0E03-634",
+        "pos": 634,
         "timestamp": 1709100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9546,8 +9559,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-634",
-        "pos": 634,
+        "id": "ep-xfm-S0E03-635",
+        "pos": 635,
         "timestamp": 1710120000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9561,8 +9574,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-635",
-        "pos": 635,
+        "id": "ep-xfm-S0E03-636",
+        "pos": 636,
         "timestamp": 1710480000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9576,8 +9589,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-636",
-        "pos": 636,
+        "id": "ep-xfm-S0E03-637",
+        "pos": 637,
         "timestamp": 1711540000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9591,8 +9604,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-637",
-        "pos": 637,
+        "id": "ep-xfm-S0E03-638",
+        "pos": 638,
         "timestamp": 1711764000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9606,8 +9619,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-638",
-        "pos": 638,
+        "id": "ep-xfm-S0E03-639",
+        "pos": 639,
         "timestamp": 1713200000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -9621,8 +9634,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-639",
-        "pos": 639,
+        "id": "ep-xfm-S0E03-640",
+        "pos": 640,
         "timestamp": 1713424000000,
         "timestamp_inferred": true,
         "timestamp_distance": 3,
@@ -9636,8 +9649,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-640",
-        "pos": 640,
+        "id": "ep-xfm-S0E03-641",
+        "pos": 641,
         "timestamp": 1714591000000,
         "timestamp_inferred": true,
         "timestamp_distance": 4,
@@ -9651,8 +9664,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-641",
-        "pos": 641,
+        "id": "ep-xfm-S0E03-642",
+        "pos": 642,
         "timestamp": 1714815000000,
         "timestamp_inferred": true,
         "timestamp_distance": 5,
@@ -9666,8 +9679,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-642",
-        "pos": 642,
+        "id": "ep-xfm-S0E03-643",
+        "pos": 643,
         "timestamp": 1715760000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9681,8 +9694,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-643",
-        "pos": 643,
+        "id": "ep-xfm-S0E03-644",
+        "pos": 644,
         "timestamp": 1716920000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9696,8 +9709,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-644",
-        "pos": 644,
+        "id": "ep-xfm-S0E03-645",
+        "pos": 645,
         "timestamp": 1720021000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9711,8 +9724,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-645",
-        "pos": 645,
+        "id": "ep-xfm-S0E03-646",
+        "pos": 646,
         "timestamp": 1720990000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -9726,8 +9739,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-646",
-        "pos": 646,
+        "id": "ep-xfm-S0E03-647",
+        "pos": 647,
         "timestamp": 1732040000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9741,8 +9754,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-647",
-        "pos": 647,
+        "id": "ep-xfm-S0E03-648",
+        "pos": 648,
         "timestamp": 1734760000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9756,8 +9769,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-648",
-        "pos": 648,
+        "id": "ep-xfm-S0E03-649",
+        "pos": 649,
         "timestamp": 1742188000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9771,8 +9784,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-649",
-        "pos": 649,
+        "id": "ep-xfm-S0E03-650",
+        "pos": 650,
         "timestamp": 1742471000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -9786,8 +9799,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-650",
-        "pos": 650,
+        "id": "ep-xfm-S0E03-651",
+        "pos": 651,
         "timestamp": 1744060000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9801,8 +9814,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-651",
-        "pos": 651,
+        "id": "ep-xfm-S0E03-652",
+        "pos": 652,
         "timestamp": 1745545000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9816,8 +9829,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-652",
-        "pos": 652,
+        "id": "ep-xfm-S0E03-653",
+        "pos": 653,
         "timestamp": 1745898000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -9831,8 +9844,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-653",
-        "pos": 653,
+        "id": "ep-xfm-S0E03-654",
+        "pos": 654,
         "timestamp": 1746960000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9846,8 +9859,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-654",
-        "pos": 654,
+        "id": "ep-xfm-S0E03-655",
+        "pos": 655,
         "timestamp": 1748760000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9861,8 +9874,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-655",
-        "pos": 655,
+        "id": "ep-xfm-S0E03-656",
+        "pos": 656,
         "timestamp": 1750000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9876,8 +9889,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-656",
-        "pos": 656,
+        "id": "ep-xfm-S0E03-657",
+        "pos": 657,
         "timestamp": 1751580000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9891,8 +9904,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-657",
-        "pos": 657,
+        "id": "ep-xfm-S0E03-658",
+        "pos": 658,
         "timestamp": 1752737000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9906,8 +9919,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-658",
-        "pos": 658,
+        "id": "ep-xfm-S0E03-659",
+        "pos": 659,
         "timestamp": 1754280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9921,8 +9934,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-659",
-        "pos": 659,
+        "id": "ep-xfm-S0E03-660",
+        "pos": 660,
         "timestamp": 1755650000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -9936,8 +9949,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-660",
-        "pos": 660,
+        "id": "ep-xfm-S0E03-661",
+        "pos": 661,
         "timestamp": 1755800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9951,8 +9964,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-661",
-        "pos": 661,
+        "id": "ep-xfm-S0E03-662",
+        "pos": 662,
         "timestamp": 1759320000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9966,8 +9979,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-662",
-        "pos": 662,
+        "id": "ep-xfm-S0E03-663",
+        "pos": 663,
         "timestamp": 1762520000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9981,8 +9994,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-663",
-        "pos": 663,
+        "id": "ep-xfm-S0E03-664",
+        "pos": 664,
         "timestamp": 1763500000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -9996,8 +10009,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-664",
-        "pos": 664,
+        "id": "ep-xfm-S0E03-665",
+        "pos": 665,
         "timestamp": 1767260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10011,8 +10024,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-665",
-        "pos": 665,
+        "id": "ep-xfm-S0E03-666",
+        "pos": 666,
         "timestamp": 1768060000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10026,8 +10039,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-666",
-        "pos": 666,
+        "id": "ep-xfm-S0E03-667",
+        "pos": 667,
         "timestamp": 1768300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10041,8 +10054,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-667",
-        "pos": 667,
+        "id": "ep-xfm-S0E03-668",
+        "pos": 668,
         "timestamp": 1769820000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10056,8 +10069,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-668",
-        "pos": 668,
+        "id": "ep-xfm-S0E03-669",
+        "pos": 669,
         "timestamp": 1773800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10071,23 +10084,23 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-669",
-        "pos": 669,
+        "id": "ep-xfm-S0E03-670",
+        "pos": 670,
         "timestamp": 1776640000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
         "duration": 1440000000,
         "type": "chat",
-        "actor": "",
+        "actor": "voiceover",
         "metadata": null,
-        "content": "[A whispered voice in the jingle is indistinct.]",
+        "content": "Excuse us.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-670",
-        "pos": 670,
+        "id": "ep-xfm-S0E03-671",
+        "pos": 671,
         "timestamp": 1778080000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10101,8 +10114,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-671",
-        "pos": 671,
+        "id": "ep-xfm-S0E03-672",
+        "pos": 672,
         "timestamp": 1779300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10116,8 +10129,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-672",
-        "pos": 672,
+        "id": "ep-xfm-S0E03-673",
+        "pos": 673,
         "timestamp": 1781820000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10131,8 +10144,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-673",
-        "pos": 673,
+        "id": "ep-xfm-S0E03-674",
+        "pos": 674,
         "timestamp": 1783040000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10146,8 +10159,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-674",
-        "pos": 674,
+        "id": "ep-xfm-S0E03-675",
+        "pos": 675,
         "timestamp": 1783920000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10161,8 +10174,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-675",
-        "pos": 675,
+        "id": "ep-xfm-S0E03-676",
+        "pos": 676,
         "timestamp": 1784680000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10176,8 +10189,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-676",
-        "pos": 676,
+        "id": "ep-xfm-S0E03-677",
+        "pos": 677,
         "timestamp": 1785960000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10191,8 +10204,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-677",
-        "pos": 677,
+        "id": "ep-xfm-S0E03-678",
+        "pos": 678,
         "timestamp": 1788720000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10206,8 +10219,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-678",
-        "pos": 678,
+        "id": "ep-xfm-S0E03-679",
+        "pos": 679,
         "timestamp": 1789900000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10221,8 +10234,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-679",
-        "pos": 679,
+        "id": "ep-xfm-S0E03-680",
+        "pos": 680,
         "timestamp": 1791340000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10236,8 +10249,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-680",
-        "pos": 680,
+        "id": "ep-xfm-S0E03-681",
+        "pos": 681,
         "timestamp": 1793220000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10251,8 +10264,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-681",
-        "pos": 681,
+        "id": "ep-xfm-S0E03-682",
+        "pos": 682,
         "timestamp": 1794840000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10266,8 +10279,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-682",
-        "pos": 682,
+        "id": "ep-xfm-S0E03-683",
+        "pos": 683,
         "timestamp": 1796360000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10281,8 +10294,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-xfm-S0E03-683",
-        "pos": 683,
+        "id": "ep-xfm-S0E03-684",
+        "pos": 684,
         "timestamp": 1798780000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -10340,22 +10353,22 @@
       {
         "description": "The perfect murder",
         "start_pos": 380,
-        "end_pos": 459
+        "end_pos": 460
       },
       {
         "description": "Paul Simon's lyrics",
-        "start_pos": 466,
-        "end_pos": 529
+        "start_pos": 467,
+        "end_pos": 530
       },
       {
         "description": "Listeners' perfect murders",
-        "start_pos": 529,
-        "end_pos": 603
+        "start_pos": 530,
+        "end_pos": 604
       },
       {
         "description": "Gig ticket winners",
-        "start_pos": 606,
-        "end_pos": 668
+        "start_pos": 607,
+        "end_pos": 669
       }
     ],
     "contributors": null,
