@@ -185,16 +185,14 @@ dev.extract.ratings: build
 # Misc.
 #----------------------------------------------------------------------------------------------
 
+# Keep nightly exports to ratings and tags. Transcript changes are reviewed in Git.
 .PHONY: extract.prod
 extract.prod: build
 ifndef PROD_DB_DSN
 	$(error "PROD_DB_DSN required")
 endif
-	./bin/rsk-search db extract-tscript --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
-	./bin/rsk-search db merge-transcript-changes --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
 	./bin/rsk-search db merge-transcript-ratings --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
 	./bin/rsk-search db merge-transcript-tags --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
-	$(MAKE) dev.infer-offsets dev.refresh-data
 
 .PHONY: extract.dev
 extract.dev: build
