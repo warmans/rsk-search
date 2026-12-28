@@ -2127,7 +2127,7 @@
         "timestamp_distance": 1,
         "duration": 4044000000,
         "type": "chat",
-        "actor": "",
+        "actor": "guardian unlimited voiceover artist",
         "metadata": null,
         "content": "The Ricky Gervais show on Guardian Unlimited.",
         "notable": false,
@@ -3670,11 +3670,11 @@
         "timestamp": 1197280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 3840000000,
+        "duration": 1430000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
-        "content": "Yeah. It's a Disney image in his head.",
+        "content": "Yeah, it's a Disney image in his head, isn't it?",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
@@ -3682,14 +3682,14 @@
       {
         "id": "ep-podcast-S1E06-245",
         "pos": 245,
-        "timestamp": 1201120000000,
+        "timestamp": 1198710000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 2680000000,
+        "duration": 710000000,
         "type": "chat",
-        "actor": "karl",
+        "actor": "ricky",
         "metadata": null,
-        "content": "But anyway, that's, that's, you know.",
+        "content": "He's thinking of-",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
@@ -3697,14 +3697,14 @@
       {
         "id": "ep-podcast-S1E06-246",
         "pos": 246,
-        "timestamp": 1203800000000,
+        "timestamp": 1199420000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 2030000000,
+        "duration": 290000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
-        "content": "So he's pink, singing a song in your mind and running off, yeah.",
+        "content": "And they're pink.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
@@ -3712,6 +3712,51 @@
       {
         "id": "ep-podcast-S1E06-247",
         "pos": 247,
+        "timestamp": 1199710000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1190000000,
+        "type": "chat",
+        "actor": "karl",
+        "metadata": null,
+        "content": "But- but anyway.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S1E06-248",
+        "pos": 248,
+        "timestamp": 1200900000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 1920000000,
+        "type": "chat",
+        "actor": "karl",
+        "metadata": null,
+        "content": "But- but anyway, that's, that's, you know, that's not the main thing.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S1E06-249",
+        "pos": 249,
+        "timestamp": 1202820000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 3010000000,
+        "type": "chat",
+        "actor": "steve",
+        "metadata": null,
+        "content": "So it's pink, singing a song in your mind and running off, yeah.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S1E06-250",
+        "pos": 250,
         "timestamp": 1205830000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3725,8 +3770,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-248",
-        "pos": 248,
+        "id": "ep-podcast-S1E06-251",
+        "pos": 251,
         "timestamp": 1212560000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3740,8 +3785,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-249",
-        "pos": 249,
+        "id": "ep-podcast-S1E06-252",
+        "pos": 252,
         "timestamp": 1213340000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3755,8 +3800,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-250",
-        "pos": 250,
+        "id": "ep-podcast-S1E06-253",
+        "pos": 253,
         "timestamp": 1214760000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3770,8 +3815,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-251",
-        "pos": 251,
+        "id": "ep-podcast-S1E06-254",
+        "pos": 254,
         "timestamp": 1215330000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3785,8 +3830,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-252",
-        "pos": 252,
+        "id": "ep-podcast-S1E06-255",
+        "pos": 255,
         "timestamp": 1216630000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3800,8 +3845,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-253",
-        "pos": 253,
+        "id": "ep-podcast-S1E06-256",
+        "pos": 256,
         "timestamp": 1219980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3815,8 +3860,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-254",
-        "pos": 254,
+        "id": "ep-podcast-S1E06-257",
+        "pos": 257,
         "timestamp": 1222750000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3830,8 +3875,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-255",
-        "pos": 255,
+        "id": "ep-podcast-S1E06-258",
+        "pos": 258,
         "timestamp": 1223690000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3845,8 +3890,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-256",
-        "pos": 256,
+        "id": "ep-podcast-S1E06-259",
+        "pos": 259,
         "timestamp": 1225260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3860,8 +3905,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-257",
-        "pos": 257,
+        "id": "ep-podcast-S1E06-260",
+        "pos": 260,
         "timestamp": 1225930000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3875,8 +3920,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-258",
-        "pos": 258,
+        "id": "ep-podcast-S1E06-261",
+        "pos": 261,
         "timestamp": 1242015000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -3890,8 +3935,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-259",
-        "pos": 259,
+        "id": "ep-podcast-S1E06-262",
+        "pos": 262,
         "timestamp": 1243600000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -3905,8 +3950,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-260",
-        "pos": 260,
+        "id": "ep-podcast-S1E06-263",
+        "pos": 263,
         "timestamp": 1245470000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3920,8 +3965,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-261",
-        "pos": 261,
+        "id": "ep-podcast-S1E06-264",
+        "pos": 264,
         "timestamp": 1274780000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3935,8 +3980,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-262",
-        "pos": 262,
+        "id": "ep-podcast-S1E06-265",
+        "pos": 265,
         "timestamp": 1277640000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3950,8 +3995,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-263",
-        "pos": 263,
+        "id": "ep-podcast-S1E06-266",
+        "pos": 266,
         "timestamp": 1279360000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3965,8 +4010,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-264",
-        "pos": 264,
+        "id": "ep-podcast-S1E06-267",
+        "pos": 267,
         "timestamp": 1280750000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3980,8 +4025,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-265",
-        "pos": 265,
+        "id": "ep-podcast-S1E06-268",
+        "pos": 268,
         "timestamp": 1282100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -3995,8 +4040,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-266",
-        "pos": 266,
+        "id": "ep-podcast-S1E06-269",
+        "pos": 269,
         "timestamp": 1292660000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4010,8 +4055,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-267",
-        "pos": 267,
+        "id": "ep-podcast-S1E06-270",
+        "pos": 270,
         "timestamp": 1331560000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4025,8 +4070,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-268",
-        "pos": 268,
+        "id": "ep-podcast-S1E06-271",
+        "pos": 271,
         "timestamp": 1348470000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4040,8 +4085,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-269",
-        "pos": 269,
+        "id": "ep-podcast-S1E06-272",
+        "pos": 272,
         "timestamp": 1348810000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4055,8 +4100,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-270",
-        "pos": 270,
+        "id": "ep-podcast-S1E06-273",
+        "pos": 273,
         "timestamp": 1354480000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4070,8 +4115,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-271",
-        "pos": 271,
+        "id": "ep-podcast-S1E06-274",
+        "pos": 274,
         "timestamp": 1354890000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4085,8 +4130,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-272",
-        "pos": 272,
+        "id": "ep-podcast-S1E06-275",
+        "pos": 275,
         "timestamp": 1355850000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4100,8 +4145,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-273",
-        "pos": 273,
+        "id": "ep-podcast-S1E06-276",
+        "pos": 276,
         "timestamp": 1356140000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4115,8 +4160,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-274",
-        "pos": 274,
+        "id": "ep-podcast-S1E06-277",
+        "pos": 277,
         "timestamp": 1357300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4130,8 +4175,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-275",
-        "pos": 275,
+        "id": "ep-podcast-S1E06-278",
+        "pos": 278,
         "timestamp": 1358620000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4145,8 +4190,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-276",
-        "pos": 276,
+        "id": "ep-podcast-S1E06-279",
+        "pos": 279,
         "timestamp": 1366970000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4160,8 +4205,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-277",
-        "pos": 277,
+        "id": "ep-podcast-S1E06-280",
+        "pos": 280,
         "timestamp": 1371172000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -4175,8 +4220,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-278",
-        "pos": 278,
+        "id": "ep-podcast-S1E06-281",
+        "pos": 281,
         "timestamp": 1371360000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4190,8 +4235,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-279",
-        "pos": 279,
+        "id": "ep-podcast-S1E06-282",
+        "pos": 282,
         "timestamp": 1376560000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4205,8 +4250,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-280",
-        "pos": 280,
+        "id": "ep-podcast-S1E06-283",
+        "pos": 283,
         "timestamp": 1376840000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4220,8 +4265,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-281",
-        "pos": 281,
+        "id": "ep-podcast-S1E06-284",
+        "pos": 284,
         "timestamp": 1380280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4235,8 +4280,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-282",
-        "pos": 282,
+        "id": "ep-podcast-S1E06-285",
+        "pos": 285,
         "timestamp": 1381510000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4250,8 +4295,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-283",
-        "pos": 283,
+        "id": "ep-podcast-S1E06-286",
+        "pos": 286,
         "timestamp": 1383760000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4265,8 +4310,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-284",
-        "pos": 284,
+        "id": "ep-podcast-S1E06-287",
+        "pos": 287,
         "timestamp": 1384414000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -4280,8 +4325,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-285",
-        "pos": 285,
+        "id": "ep-podcast-S1E06-288",
+        "pos": 288,
         "timestamp": 1387580000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4295,8 +4340,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-286",
-        "pos": 286,
+        "id": "ep-podcast-S1E06-289",
+        "pos": 289,
         "timestamp": 1388910000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4310,8 +4355,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-287",
-        "pos": 287,
+        "id": "ep-podcast-S1E06-290",
+        "pos": 290,
         "timestamp": 1391070000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4325,8 +4370,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-288",
-        "pos": 288,
+        "id": "ep-podcast-S1E06-291",
+        "pos": 291,
         "timestamp": 1393520000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4340,8 +4385,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-289",
-        "pos": 289,
+        "id": "ep-podcast-S1E06-292",
+        "pos": 292,
         "timestamp": 1400480000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4355,8 +4400,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-290",
-        "pos": 290,
+        "id": "ep-podcast-S1E06-293",
+        "pos": 293,
         "timestamp": 1405070000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4370,8 +4415,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-291",
-        "pos": 291,
+        "id": "ep-podcast-S1E06-294",
+        "pos": 294,
         "timestamp": 1405350000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4385,8 +4430,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-292",
-        "pos": 292,
+        "id": "ep-podcast-S1E06-295",
+        "pos": 295,
         "timestamp": 1407910000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4400,8 +4445,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-293",
-        "pos": 293,
+        "id": "ep-podcast-S1E06-296",
+        "pos": 296,
         "timestamp": 1409130000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4415,8 +4460,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-294",
-        "pos": 294,
+        "id": "ep-podcast-S1E06-297",
+        "pos": 297,
         "timestamp": 1409820000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4430,8 +4475,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-295",
-        "pos": 295,
+        "id": "ep-podcast-S1E06-298",
+        "pos": 298,
         "timestamp": 1414750000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4445,8 +4490,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-296",
-        "pos": 296,
+        "id": "ep-podcast-S1E06-299",
+        "pos": 299,
         "timestamp": 1418260000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4460,8 +4505,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-297",
-        "pos": 297,
+        "id": "ep-podcast-S1E06-300",
+        "pos": 300,
         "timestamp": 1418630000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4475,8 +4520,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-298",
-        "pos": 298,
+        "id": "ep-podcast-S1E06-301",
+        "pos": 301,
         "timestamp": 1423050000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4490,8 +4535,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-299",
-        "pos": 299,
+        "id": "ep-podcast-S1E06-302",
+        "pos": 302,
         "timestamp": 1423750000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4505,8 +4550,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-300",
-        "pos": 300,
+        "id": "ep-podcast-S1E06-303",
+        "pos": 303,
         "timestamp": 1424570000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4520,8 +4565,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-301",
-        "pos": 301,
+        "id": "ep-podcast-S1E06-304",
+        "pos": 304,
         "timestamp": 1427880000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4535,8 +4580,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-302",
-        "pos": 302,
+        "id": "ep-podcast-S1E06-305",
+        "pos": 305,
         "timestamp": 1428540000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4550,8 +4595,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-303",
-        "pos": 303,
+        "id": "ep-podcast-S1E06-306",
+        "pos": 306,
         "timestamp": 1435960000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4565,8 +4610,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-304",
-        "pos": 304,
+        "id": "ep-podcast-S1E06-307",
+        "pos": 307,
         "timestamp": 1440910000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4580,8 +4625,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-305",
-        "pos": 305,
+        "id": "ep-podcast-S1E06-308",
+        "pos": 308,
         "timestamp": 1441300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4595,8 +4640,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-306",
-        "pos": 306,
+        "id": "ep-podcast-S1E06-309",
+        "pos": 309,
         "timestamp": 1461660000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4610,8 +4655,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-307",
-        "pos": 307,
+        "id": "ep-podcast-S1E06-310",
+        "pos": 310,
         "timestamp": 1463090000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4625,8 +4670,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-308",
-        "pos": 308,
+        "id": "ep-podcast-S1E06-311",
+        "pos": 311,
         "timestamp": 1475590000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4640,8 +4685,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-309",
-        "pos": 309,
+        "id": "ep-podcast-S1E06-312",
+        "pos": 312,
         "timestamp": 1475960000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4655,8 +4700,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-310",
-        "pos": 310,
+        "id": "ep-podcast-S1E06-313",
+        "pos": 313,
         "timestamp": 1477430000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4670,8 +4715,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-311",
-        "pos": 311,
+        "id": "ep-podcast-S1E06-314",
+        "pos": 314,
         "timestamp": 1479970000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4685,8 +4730,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-312",
-        "pos": 312,
+        "id": "ep-podcast-S1E06-315",
+        "pos": 315,
         "timestamp": 1481750000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4700,8 +4745,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-313",
-        "pos": 313,
+        "id": "ep-podcast-S1E06-316",
+        "pos": 316,
         "timestamp": 1482790000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4715,8 +4760,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-314",
-        "pos": 314,
+        "id": "ep-podcast-S1E06-317",
+        "pos": 317,
         "timestamp": 1486110000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4730,8 +4775,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-315",
-        "pos": 315,
+        "id": "ep-podcast-S1E06-318",
+        "pos": 318,
         "timestamp": 1492034000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -4745,8 +4790,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-316",
-        "pos": 316,
+        "id": "ep-podcast-S1E06-319",
+        "pos": 319,
         "timestamp": 1494480000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4760,8 +4805,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-317",
-        "pos": 317,
+        "id": "ep-podcast-S1E06-320",
+        "pos": 320,
         "timestamp": 1495460000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4775,8 +4820,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-318",
-        "pos": 318,
+        "id": "ep-podcast-S1E06-321",
+        "pos": 321,
         "timestamp": 1501240000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4790,8 +4835,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-319",
-        "pos": 319,
+        "id": "ep-podcast-S1E06-322",
+        "pos": 322,
         "timestamp": 1504320000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4805,8 +4850,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-320",
-        "pos": 320,
+        "id": "ep-podcast-S1E06-323",
+        "pos": 323,
         "timestamp": 1507040000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4820,8 +4865,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-321",
-        "pos": 321,
+        "id": "ep-podcast-S1E06-324",
+        "pos": 324,
         "timestamp": 1513789000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -4835,8 +4880,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-322",
-        "pos": 322,
+        "id": "ep-podcast-S1E06-325",
+        "pos": 325,
         "timestamp": 1514720000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4850,8 +4895,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-323",
-        "pos": 323,
+        "id": "ep-podcast-S1E06-326",
+        "pos": 326,
         "timestamp": 1516250000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4865,8 +4910,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-324",
-        "pos": 324,
+        "id": "ep-podcast-S1E06-327",
+        "pos": 327,
         "timestamp": 1517000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4880,8 +4925,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-325",
-        "pos": 325,
+        "id": "ep-podcast-S1E06-328",
+        "pos": 328,
         "timestamp": 1520901000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -4895,8 +4940,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-326",
-        "pos": 326,
+        "id": "ep-podcast-S1E06-329",
+        "pos": 329,
         "timestamp": 1521632000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -4910,8 +4955,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-327",
-        "pos": 327,
+        "id": "ep-podcast-S1E06-330",
+        "pos": 330,
         "timestamp": 1523200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4925,8 +4970,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-328",
-        "pos": 328,
+        "id": "ep-podcast-S1E06-331",
+        "pos": 331,
         "timestamp": 1527320000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4940,8 +4985,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-329",
-        "pos": 329,
+        "id": "ep-podcast-S1E06-332",
+        "pos": 332,
         "timestamp": 1529160000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4955,8 +5000,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-330",
-        "pos": 330,
+        "id": "ep-podcast-S1E06-333",
+        "pos": 333,
         "timestamp": 1530100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4970,8 +5015,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-331",
-        "pos": 331,
+        "id": "ep-podcast-S1E06-334",
+        "pos": 334,
         "timestamp": 1530800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -4985,8 +5030,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-332",
-        "pos": 332,
+        "id": "ep-podcast-S1E06-335",
+        "pos": 335,
         "timestamp": 1531600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5000,8 +5045,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-333",
-        "pos": 333,
+        "id": "ep-podcast-S1E06-336",
+        "pos": 336,
         "timestamp": 1532500000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5015,8 +5060,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-334",
-        "pos": 334,
+        "id": "ep-podcast-S1E06-337",
+        "pos": 337,
         "timestamp": 1537190000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5030,8 +5075,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-335",
-        "pos": 335,
+        "id": "ep-podcast-S1E06-338",
+        "pos": 338,
         "timestamp": 1543600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5045,8 +5090,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-336",
-        "pos": 336,
+        "id": "ep-podcast-S1E06-339",
+        "pos": 339,
         "timestamp": 1544584000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5060,8 +5105,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-337",
-        "pos": 337,
+        "id": "ep-podcast-S1E06-340",
+        "pos": 340,
         "timestamp": 1546800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5075,8 +5120,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-338",
-        "pos": 338,
+        "id": "ep-podcast-S1E06-341",
+        "pos": 341,
         "timestamp": 1549126000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5090,8 +5135,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-339",
-        "pos": 339,
+        "id": "ep-podcast-S1E06-342",
+        "pos": 342,
         "timestamp": 1549400000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5105,8 +5150,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-340",
-        "pos": 340,
+        "id": "ep-podcast-S1E06-343",
+        "pos": 343,
         "timestamp": 1555780000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5120,8 +5165,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-341",
-        "pos": 341,
+        "id": "ep-podcast-S1E06-344",
+        "pos": 344,
         "timestamp": 1556700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5135,8 +5180,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-342",
-        "pos": 342,
+        "id": "ep-podcast-S1E06-345",
+        "pos": 345,
         "timestamp": 1571000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5150,8 +5195,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-343",
-        "pos": 343,
+        "id": "ep-podcast-S1E06-346",
+        "pos": 346,
         "timestamp": 1571550000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5165,8 +5210,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-344",
-        "pos": 344,
+        "id": "ep-podcast-S1E06-347",
+        "pos": 347,
         "timestamp": 1572504000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -5180,8 +5225,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-345",
-        "pos": 345,
+        "id": "ep-podcast-S1E06-348",
+        "pos": 348,
         "timestamp": 1573020000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5195,8 +5240,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-346",
-        "pos": 346,
+        "id": "ep-podcast-S1E06-349",
+        "pos": 349,
         "timestamp": 1574300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5210,8 +5255,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-347",
-        "pos": 347,
+        "id": "ep-podcast-S1E06-350",
+        "pos": 350,
         "timestamp": 1582100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5225,8 +5270,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-348",
-        "pos": 348,
+        "id": "ep-podcast-S1E06-351",
+        "pos": 351,
         "timestamp": 1586965000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5240,8 +5285,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-349",
-        "pos": 349,
+        "id": "ep-podcast-S1E06-352",
+        "pos": 352,
         "timestamp": 1587600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5255,8 +5300,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-350",
-        "pos": 350,
+        "id": "ep-podcast-S1E06-353",
+        "pos": 353,
         "timestamp": 1589370000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5270,8 +5315,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-351",
-        "pos": 351,
+        "id": "ep-podcast-S1E06-354",
+        "pos": 354,
         "timestamp": 1593700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5285,8 +5330,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-352",
-        "pos": 352,
+        "id": "ep-podcast-S1E06-355",
+        "pos": 355,
         "timestamp": 1593922000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5300,8 +5345,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-353",
-        "pos": 353,
+        "id": "ep-podcast-S1E06-356",
+        "pos": 356,
         "timestamp": 1595300000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5315,8 +5360,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-354",
-        "pos": 354,
+        "id": "ep-podcast-S1E06-357",
+        "pos": 357,
         "timestamp": 1598700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5330,8 +5375,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-355",
-        "pos": 355,
+        "id": "ep-podcast-S1E06-358",
+        "pos": 358,
         "timestamp": 1604900000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5345,8 +5390,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-356",
-        "pos": 356,
+        "id": "ep-podcast-S1E06-359",
+        "pos": 359,
         "timestamp": 1606200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5360,8 +5405,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-357",
-        "pos": 357,
+        "id": "ep-podcast-S1E06-360",
+        "pos": 360,
         "timestamp": 1606833000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5375,8 +5420,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-358",
-        "pos": 358,
+        "id": "ep-podcast-S1E06-361",
+        "pos": 361,
         "timestamp": 1608600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5390,8 +5435,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-359",
-        "pos": 359,
+        "id": "ep-podcast-S1E06-362",
+        "pos": 362,
         "timestamp": 1610600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5405,8 +5450,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-360",
-        "pos": 360,
+        "id": "ep-podcast-S1E06-363",
+        "pos": 363,
         "timestamp": 1610818000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5420,8 +5465,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-361",
-        "pos": 361,
+        "id": "ep-podcast-S1E06-364",
+        "pos": 364,
         "timestamp": 1612000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5435,8 +5480,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-362",
-        "pos": 362,
+        "id": "ep-podcast-S1E06-365",
+        "pos": 365,
         "timestamp": 1616900000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5450,8 +5495,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-363",
-        "pos": 363,
+        "id": "ep-podcast-S1E06-366",
+        "pos": 366,
         "timestamp": 1623450000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5465,8 +5510,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-364",
-        "pos": 364,
+        "id": "ep-podcast-S1E06-367",
+        "pos": 367,
         "timestamp": 1635200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5480,8 +5525,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-365",
-        "pos": 365,
+        "id": "ep-podcast-S1E06-368",
+        "pos": 368,
         "timestamp": 1636615000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5495,8 +5540,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-366",
-        "pos": 366,
+        "id": "ep-podcast-S1E06-369",
+        "pos": 369,
         "timestamp": 1638313000000,
         "timestamp_inferred": true,
         "timestamp_distance": 2,
@@ -5510,8 +5555,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-367",
-        "pos": 367,
+        "id": "ep-podcast-S1E06-370",
+        "pos": 370,
         "timestamp": 1638800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5525,8 +5570,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-368",
-        "pos": 368,
+        "id": "ep-podcast-S1E06-371",
+        "pos": 371,
         "timestamp": 1643000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5540,8 +5585,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-369",
-        "pos": 369,
+        "id": "ep-podcast-S1E06-372",
+        "pos": 372,
         "timestamp": 1662000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5555,8 +5600,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-370",
-        "pos": 370,
+        "id": "ep-podcast-S1E06-373",
+        "pos": 373,
         "timestamp": 1662420000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5570,8 +5615,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-371",
-        "pos": 371,
+        "id": "ep-podcast-S1E06-374",
+        "pos": 374,
         "timestamp": 1664000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5585,8 +5630,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-372",
-        "pos": 372,
+        "id": "ep-podcast-S1E06-375",
+        "pos": 375,
         "timestamp": 1673000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5600,8 +5645,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-373",
-        "pos": 373,
+        "id": "ep-podcast-S1E06-376",
+        "pos": 376,
         "timestamp": 1674500000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5615,8 +5660,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-374",
-        "pos": 374,
+        "id": "ep-podcast-S1E06-377",
+        "pos": 377,
         "timestamp": 1675700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5630,8 +5675,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-375",
-        "pos": 375,
+        "id": "ep-podcast-S1E06-378",
+        "pos": 378,
         "timestamp": 1677200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5645,8 +5690,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-376",
-        "pos": 376,
+        "id": "ep-podcast-S1E06-379",
+        "pos": 379,
         "timestamp": 1680600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5660,8 +5705,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-377",
-        "pos": 377,
+        "id": "ep-podcast-S1E06-380",
+        "pos": 380,
         "timestamp": 1681900000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5675,8 +5720,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-378",
-        "pos": 378,
+        "id": "ep-podcast-S1E06-381",
+        "pos": 381,
         "timestamp": 1682360000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5690,8 +5735,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-379",
-        "pos": 379,
+        "id": "ep-podcast-S1E06-382",
+        "pos": 382,
         "timestamp": 1684350000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5705,8 +5750,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-380",
-        "pos": 380,
+        "id": "ep-podcast-S1E06-383",
+        "pos": 383,
         "timestamp": 1684775000000,
         "timestamp_inferred": true,
         "timestamp_distance": 1,
@@ -5720,8 +5765,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-381",
-        "pos": 381,
+        "id": "ep-podcast-S1E06-384",
+        "pos": 384,
         "timestamp": 1685200000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5735,8 +5780,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-382",
-        "pos": 382,
+        "id": "ep-podcast-S1E06-385",
+        "pos": 385,
         "timestamp": 1685950000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5750,8 +5795,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-383",
-        "pos": 383,
+        "id": "ep-podcast-S1E06-386",
+        "pos": 386,
         "timestamp": 1686900000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5765,8 +5810,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-384",
-        "pos": 384,
+        "id": "ep-podcast-S1E06-387",
+        "pos": 387,
         "timestamp": 1688100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5780,8 +5825,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-385",
-        "pos": 385,
+        "id": "ep-podcast-S1E06-388",
+        "pos": 388,
         "timestamp": 1688400000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5795,8 +5840,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-386",
-        "pos": 386,
+        "id": "ep-podcast-S1E06-389",
+        "pos": 389,
         "timestamp": 1690000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5810,8 +5855,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-387",
-        "pos": 387,
+        "id": "ep-podcast-S1E06-390",
+        "pos": 390,
         "timestamp": 1693600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5825,8 +5870,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-388",
-        "pos": 388,
+        "id": "ep-podcast-S1E06-391",
+        "pos": 391,
         "timestamp": 1694600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5840,8 +5885,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-389",
-        "pos": 389,
+        "id": "ep-podcast-S1E06-392",
+        "pos": 392,
         "timestamp": 1696070000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5855,8 +5900,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-390",
-        "pos": 390,
+        "id": "ep-podcast-S1E06-393",
+        "pos": 393,
         "timestamp": 1698100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5870,8 +5915,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-391",
-        "pos": 391,
+        "id": "ep-podcast-S1E06-394",
+        "pos": 394,
         "timestamp": 1700280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5885,8 +5930,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-392",
-        "pos": 392,
+        "id": "ep-podcast-S1E06-395",
+        "pos": 395,
         "timestamp": 1705280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5900,8 +5945,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-393",
-        "pos": 393,
+        "id": "ep-podcast-S1E06-396",
+        "pos": 396,
         "timestamp": 1705940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5915,8 +5960,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-394",
-        "pos": 394,
+        "id": "ep-podcast-S1E06-397",
+        "pos": 397,
         "timestamp": 1707100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5930,8 +5975,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-395",
-        "pos": 395,
+        "id": "ep-podcast-S1E06-398",
+        "pos": 398,
         "timestamp": 1710060000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5945,8 +5990,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-396",
-        "pos": 396,
+        "id": "ep-podcast-S1E06-399",
+        "pos": 399,
         "timestamp": 1718390000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5960,8 +6005,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-397",
-        "pos": 397,
+        "id": "ep-podcast-S1E06-400",
+        "pos": 400,
         "timestamp": 1719570000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5975,8 +6020,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-398",
-        "pos": 398,
+        "id": "ep-podcast-S1E06-401",
+        "pos": 401,
         "timestamp": 1726840000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -5990,8 +6035,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-399",
-        "pos": 399,
+        "id": "ep-podcast-S1E06-402",
+        "pos": 402,
         "timestamp": 1727710000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6005,8 +6050,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-400",
-        "pos": 400,
+        "id": "ep-podcast-S1E06-403",
+        "pos": 403,
         "timestamp": 1730210000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6020,8 +6065,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-401",
-        "pos": 401,
+        "id": "ep-podcast-S1E06-404",
+        "pos": 404,
         "timestamp": 1731150000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6035,8 +6080,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-402",
-        "pos": 402,
+        "id": "ep-podcast-S1E06-405",
+        "pos": 405,
         "timestamp": 1732920000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6050,8 +6095,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-403",
-        "pos": 403,
+        "id": "ep-podcast-S1E06-406",
+        "pos": 406,
         "timestamp": 1733410000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6065,8 +6110,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-404",
-        "pos": 404,
+        "id": "ep-podcast-S1E06-407",
+        "pos": 407,
         "timestamp": 1743710000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6080,8 +6125,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-405",
-        "pos": 405,
+        "id": "ep-podcast-S1E06-408",
+        "pos": 408,
         "timestamp": 1744090000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6095,8 +6140,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-406",
-        "pos": 406,
+        "id": "ep-podcast-S1E06-409",
+        "pos": 409,
         "timestamp": 1744790000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6110,8 +6155,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-407",
-        "pos": 407,
+        "id": "ep-podcast-S1E06-410",
+        "pos": 410,
         "timestamp": 1746220000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6125,8 +6170,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-408",
-        "pos": 408,
+        "id": "ep-podcast-S1E06-411",
+        "pos": 411,
         "timestamp": 1754020000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6140,8 +6185,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-409",
-        "pos": 409,
+        "id": "ep-podcast-S1E06-412",
+        "pos": 412,
         "timestamp": 1756760000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6155,8 +6200,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-410",
-        "pos": 410,
+        "id": "ep-podcast-S1E06-413",
+        "pos": 413,
         "timestamp": 1758100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6170,8 +6215,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-411",
-        "pos": 411,
+        "id": "ep-podcast-S1E06-414",
+        "pos": 414,
         "timestamp": 1764540000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6185,8 +6230,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-412",
-        "pos": 412,
+        "id": "ep-podcast-S1E06-415",
+        "pos": 415,
         "timestamp": 1764980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6200,8 +6245,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-413",
-        "pos": 413,
+        "id": "ep-podcast-S1E06-416",
+        "pos": 416,
         "timestamp": 1769020000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6215,8 +6260,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-414",
-        "pos": 414,
+        "id": "ep-podcast-S1E06-417",
+        "pos": 417,
         "timestamp": 1770240000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6230,8 +6275,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-415",
-        "pos": 415,
+        "id": "ep-podcast-S1E06-418",
+        "pos": 418,
         "timestamp": 1771740000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6245,8 +6290,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-416",
-        "pos": 416,
+        "id": "ep-podcast-S1E06-419",
+        "pos": 419,
         "timestamp": 1780610000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6260,8 +6305,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-417",
-        "pos": 417,
+        "id": "ep-podcast-S1E06-420",
+        "pos": 420,
         "timestamp": 1781280000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6275,8 +6320,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-418",
-        "pos": 418,
+        "id": "ep-podcast-S1E06-421",
+        "pos": 421,
         "timestamp": 1782140000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6290,8 +6335,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-419",
-        "pos": 419,
+        "id": "ep-podcast-S1E06-422",
+        "pos": 422,
         "timestamp": 1782940000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6305,8 +6350,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-420",
-        "pos": 420,
+        "id": "ep-podcast-S1E06-423",
+        "pos": 423,
         "timestamp": 1789680000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6320,8 +6365,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-421",
-        "pos": 421,
+        "id": "ep-podcast-S1E06-424",
+        "pos": 424,
         "timestamp": 1797970000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6335,42 +6380,87 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-422",
-        "pos": 422,
+        "id": "ep-podcast-S1E06-425",
+        "pos": 425,
         "timestamp": 1798640000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 2810000000,
+        "duration": 1900000000,
         "type": "chat",
         "actor": "karl",
         "metadata": null,
-        "content": "It was good at climbing into small spaces.",
+        "content": "It was good at climbing into small spaces and stuff like that.",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-423",
-        "pos": 423,
-        "timestamp": 1801450000000,
+        "id": "ep-podcast-S1E06-426",
+        "pos": 426,
+        "timestamp": 1800540000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 6490000000,
+        "duration": 1060000000,
         "type": "chat",
         "actor": "ricky",
         "metadata": null,
-        "content": "Oh, yeah! It's big enough to carry a fully grown man, but small enough to climb through a cat flap.",
+        "content": "Oh, yeah!",
         "notable": false,
         "placeholder": false,
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-424",
-        "pos": 424,
-        "timestamp": 1807940000000,
+        "id": "ep-podcast-S1E06-427",
+        "pos": 427,
+        "timestamp": 1801600000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
-        "duration": 370000000,
+        "duration": 350000000,
+        "type": "chat",
+        "actor": "karl",
+        "metadata": null,
+        "content": "Anyway, it managed to-",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S1E06-428",
+        "pos": 428,
+        "timestamp": 1801950000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 5970000000,
+        "type": "chat",
+        "actor": "ricky",
+        "metadata": null,
+        "content": "But it was big- so it's big enough to carry a fully grown man, but small enough to climb through a- a cat flap.",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S1E06-429",
+        "pos": 429,
+        "timestamp": 1807920000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 60000000,
+        "type": "chat",
+        "actor": "karl",
+        "metadata": null,
+        "content": "Yeah, so, er-",
+        "notable": false,
+        "placeholder": false,
+        "sentiment": ""
+      },
+      {
+        "id": "ep-podcast-S1E06-430",
+        "pos": 430,
+        "timestamp": 1807980000000,
+        "timestamp_inferred": false,
+        "timestamp_distance": 0,
+        "duration": 330000000,
         "type": "chat",
         "actor": "steve",
         "metadata": null,
@@ -6380,8 +6470,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-425",
-        "pos": 425,
+        "id": "ep-podcast-S1E06-431",
+        "pos": 431,
         "timestamp": 1808310000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6395,8 +6485,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-426",
-        "pos": 426,
+        "id": "ep-podcast-S1E06-432",
+        "pos": 432,
         "timestamp": 1809370000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6410,8 +6500,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-427",
-        "pos": 427,
+        "id": "ep-podcast-S1E06-433",
+        "pos": 433,
         "timestamp": 1811570000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6425,8 +6515,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-428",
-        "pos": 428,
+        "id": "ep-podcast-S1E06-434",
+        "pos": 434,
         "timestamp": 1812810000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6440,8 +6530,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-429",
-        "pos": 429,
+        "id": "ep-podcast-S1E06-435",
+        "pos": 435,
         "timestamp": 1820590000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6455,8 +6545,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-430",
-        "pos": 430,
+        "id": "ep-podcast-S1E06-436",
+        "pos": 436,
         "timestamp": 1826370000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6470,8 +6560,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-431",
-        "pos": 431,
+        "id": "ep-podcast-S1E06-437",
+        "pos": 437,
         "timestamp": 1828700000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6485,8 +6575,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-432",
-        "pos": 432,
+        "id": "ep-podcast-S1E06-438",
+        "pos": 438,
         "timestamp": 1828740000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6500,8 +6590,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-433",
-        "pos": 433,
+        "id": "ep-podcast-S1E06-439",
+        "pos": 439,
         "timestamp": 1834140000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6515,8 +6605,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-434",
-        "pos": 434,
+        "id": "ep-podcast-S1E06-440",
+        "pos": 440,
         "timestamp": 1842800000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6530,8 +6620,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-435",
-        "pos": 435,
+        "id": "ep-podcast-S1E06-441",
+        "pos": 441,
         "timestamp": 1843660000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6545,8 +6635,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-436",
-        "pos": 436,
+        "id": "ep-podcast-S1E06-442",
+        "pos": 442,
         "timestamp": 1844980000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6560,8 +6650,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-437",
-        "pos": 437,
+        "id": "ep-podcast-S1E06-443",
+        "pos": 443,
         "timestamp": 1845000000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6575,8 +6665,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-438",
-        "pos": 438,
+        "id": "ep-podcast-S1E06-444",
+        "pos": 444,
         "timestamp": 1857400000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6584,11 +6674,10 @@
         "type": "song",
         "actor": "",
         "metadata": {
-          "song_album": "Midnight Call",
-          "song_album_art": "https://i.scdn.co/image/ab67616d0000b2735b5f44e397a35f08f3deed44",
-          "song_artist": "Tonasion",
-          "song_track": "Reach",
-          "spotify_uri": "spotify:track:5BJ5xAZy4AXIIL5EJqqnjV"
+          "song_album": "UTOPIA",
+          "song_album_art": "https://i.scdn.co/image/ab67616d0000b27304481c826dd292e5e4983b3f",
+          "song_track": "SKITZO (feat. Young Thug)",
+          "spotify_uri": "spotify:track:0bkV1iQHSxBaksUqgEkcbc"
         },
         "content": "DJ Reacharound - I Could Eat a Knob At Night",
         "notable": false,
@@ -6596,8 +6685,8 @@
         "sentiment": ""
       },
       {
-        "id": "ep-podcast-S1E06-439",
-        "pos": 439,
+        "id": "ep-podcast-S1E06-445",
+        "pos": 445,
         "timestamp": 1934100000000,
         "timestamp_inferred": false,
         "timestamp_distance": 0,
@@ -6640,17 +6729,17 @@
       {
         "description": "Animal intelligence",
         "start_pos": 234,
-        "end_pos": 288
+        "end_pos": 291
       },
       {
         "description": "Severed heads",
-        "start_pos": 289,
-        "end_pos": 361
+        "start_pos": 292,
+        "end_pos": 364
       },
       {
         "description": "Monkey News: the firefighter",
-        "start_pos": 362,
-        "end_pos": 430
+        "start_pos": 365,
+        "end_pos": 436
       }
     ],
     "contributors": [

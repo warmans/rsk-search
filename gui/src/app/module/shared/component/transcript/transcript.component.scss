@@ -33,7 +33,7 @@
 .line .actor {
   width: 100px;
   font-weight: bold;
-  overflow: hidden;
+  overflow-wrap: anywhere;
 }
 
 .line.mute,
