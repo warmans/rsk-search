@@ -185,14 +185,16 @@ dev.extract.ratings: build
 # Misc.
 #----------------------------------------------------------------------------------------------
 
-# Keep nightly exports to ratings and tags. Transcript changes are reviewed in Git.
 .PHONY: extract.prod
 extract.prod: build
 ifndef PROD_DB_DSN
 	$(error "PROD_DB_DSN required")
 endif
+	./bin/rsk-search db extract-tscript --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
+	./bin/rsk-search db merge-transcript-changes --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
 	./bin/rsk-search db merge-transcript-ratings --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
 	./bin/rsk-search db merge-transcript-tags --rw-db-dsn=${PROD_DB_DSN} --dry-run=false
+	$(MAKE) dev.infer-offsets dev.refresh-transcripts
 
 .PHONY: extract.dev
 extract.dev: build
@@ -213,11 +215,14 @@ endif
 dev.infer-offsets:
 	./bin/rsk-search data infer-missing-offsets
 
-.PHONY: dev.refresh-data
-dev.refresh-data:
+.PHONY: dev.refresh-transcripts
+dev.refresh-transcripts:
 	./bin/rsk-search data refresh && \
- 	./bin/rsk-search data infer-missing-offsets && \
- 	./bin/rsk-search data dump-metadata-embeds && \
+	./bin/rsk-search data infer-missing-offsets && \
+	./bin/rsk-search data dump-metadata-embeds
+
+.PHONY: dev.refresh-data
+dev.refresh-data: dev.refresh-transcripts
 	$(MAKE) update.spotify-links
 
 .PHONY: dev.merge-sentiments

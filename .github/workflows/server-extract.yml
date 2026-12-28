@@ -63,7 +63,7 @@ jobs:
           echo "Tunnel failed to come up"
           exit 1
 
-      - name: Export ratings and tags
+      - name: Extract prod data
         working-directory: server
         env:
           PROD_DB_DSN: "postgres://${{ secrets.PROD_DB_USERNAME }}:${{ secrets.PROD_DB_PASSWORD }}@127.0.0.1:5433/${{ secrets.PROD_DB_DATABASE }}?sslmode=disable"
