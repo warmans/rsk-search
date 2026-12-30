@@ -42,7 +42,7 @@ func InferOffsets(episode *models.Transcript) *models.Transcript {
 		}
 	}
 
-	if episode.Transcript[len(episode.Transcript)-1].TimestampInferred == true {
+	if episode.Transcript[len(episode.Transcript)-1].TimestampInferred {
 		// the final line's duration must be calculated based on the episode duration
 		lastDuration := episodeDuration - episode.Transcript[len(episode.Transcript)-1].Timestamp
 		if lastDuration < 0 {
