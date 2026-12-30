@@ -13,6 +13,13 @@ func InferOffsets(episode *models.Transcript) *models.Transcript {
 		return nil
 	}
 
+	// any lines that are outside episode duration cannot be accurate offsets.
+	for lineNum, line := range episode.Transcript {
+		if line.Timestamp > episodeDuration {
+			episode.Transcript[lineNum].TimestampInferred = true
+		}
+	}
+
 	wpm := calculateWordsPerSecond(episodeDuration, episode.Transcript)
 
 	numAccurateOffsets := float64(0)
