@@ -39,4 +39,4 @@ diff -u "var/data/episodes/$file" "$scratch/first.json"
 
 Review first-pass changes, including durations on fixed lines. Repeat until both diffs are empty. Go distributes time by text length between fixed starts. Stability only proves repeatability. Check ordered starts, nonnegative durations, episode bounds, gap lengths and song transitions separately.
 
-Spot-check playback in the local Scrimpton player, including the largest corrections. Run `git diff --check` and review the complete diff. Report how many episodes and lines changed, how many starts were measured or estimated, which clips were heard and what still needs review. Start with S3E10, then group the rest by series.
+Spot-check playback in the local Scrimpton player, including the largest corrections. Run `git diff --check` and review the complete diff. Report how many episodes and lines changed, how many starts were measured or estimated, which clips were heard and what still needs review.
