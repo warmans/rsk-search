@@ -1,9 +1,10 @@
 package transcript
 
 import (
-	"github.com/warmans/rsk-search/pkg/models"
 	"math"
 	"time"
+
+	"github.com/warmans/rsk-search/pkg/models"
 )
 
 func InferOffsets(episode *models.Transcript) *models.Transcript {
@@ -33,8 +34,17 @@ func InferOffsets(episode *models.Transcript) *models.Transcript {
 			}
 		}
 	}
-	// the final line's duration must be calculated based on the episode duration
-	episode.Transcript[len(episode.Transcript)-1].Duration = episodeDuration - episode.Transcript[len(episode.Transcript)-1].Timestamp
+
+	if episode.Transcript[len(episode.Transcript)-1].TimestampInferred == true {
+		// the final line's duration must be calculated based on the episode duration
+		lastDuration := episodeDuration - episode.Transcript[len(episode.Transcript)-1].Timestamp
+		if lastDuration < 0 {
+			// if the overall episode duration has changed, this may end up as a negative duration.
+			// Just zero it out and assume the timestamps will be fixed later.
+			lastDuration = 0
+		}
+		episode.Transcript[len(episode.Transcript)-1].Duration = lastDuration
+	}
 	episode.OffsetAccuracy = int32(numAccurateOffsets / float64(len(episode.Transcript)) * 100)
 
 	return episode
