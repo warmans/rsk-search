@@ -9,7 +9,6 @@ export enum PlayerMode {
   Default = 'default',
   Standalone = 'standalone',
   Radio = 'radio',
-  ForceRemastered = 'force_remastered',
 }
 
 export interface Status {
@@ -199,9 +198,6 @@ export class AudioService {
     let query = new HttpParams();
     if (startMs || endMs) {
       query = query.set('ts', `${startMs}${endMs ? '-' + endMs : ''}`);
-    }
-    if (mode === PlayerMode.Radio || mode === PlayerMode.ForceRemastered) {
-      query = query.set('remastered', '1');
     }
     let audioUri: string = `/dl/media/${id}.mp3?` + query.toString();
 

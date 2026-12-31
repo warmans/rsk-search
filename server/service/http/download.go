@@ -363,12 +363,7 @@ func (c *DownloadService) DownloadEpisodeMedia(resp http.ResponseWriter, req *ht
 		return
 	}
 
-	var mediaFilePath string
-	if req.URL.Query().Get("remastered") == "1" && episode.Media.RemasteredAudioFileName != "" {
-		mediaFilePath = path.Join(c.serviceConfig.MediaBasePath, "episode", episode.Media.RemasteredAudioFileName)
-	} else {
-		mediaFilePath = path.Join(c.serviceConfig.MediaBasePath, "episode", episode.Media.AudioFileName)
-	}
+	mediaFilePath := path.Join(c.serviceConfig.MediaBasePath, "episode", episode.Media.AudioFileName)
 
 	// partial file download
 	if req.URL.Query().Has("pos") || req.URL.Query().Has("ts") {

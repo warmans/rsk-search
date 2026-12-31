@@ -491,8 +491,6 @@ export function isRskDialog(arg: any): arg is models.RskDialog {
     ( typeof arg.offsetInferred === 'undefined' || typeof arg.offsetInferred === 'boolean' ) &&
     // offsetMs?: number
     ( typeof arg.offsetMs === 'undefined' || typeof arg.offsetMs === 'number' ) &&
-    // offsetSec?: string
-    ( typeof arg.offsetSec === 'undefined' || typeof arg.offsetSec === 'string' ) &&
     // placeholder?: boolean
     ( typeof arg.placeholder === 'undefined' || typeof arg.placeholder === 'boolean' ) &&
     // pos?: number

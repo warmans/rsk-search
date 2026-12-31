@@ -14,7 +14,6 @@ export interface RskDialog {
   offsetDistance?: number;
   offsetInferred?: boolean;
   offsetMs?: number;
-  offsetSec?: string;
   placeholder?: boolean;
   pos?: number;
   type?: DialogType;

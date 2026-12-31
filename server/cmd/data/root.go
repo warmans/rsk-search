@@ -1,8 +1,9 @@
 package data
 
 import (
-	"github.com/spf13/cobra"
 	"os"
+
+	"github.com/spf13/cobra"
 )
 
 type dataConfig struct {
@@ -54,8 +55,6 @@ func RootCmd() *cobra.Command {
 	//misc
 	root.AddCommand(CountWords())
 	root.AddCommand(RefreshAudioMetadataCmd())
-	root.AddCommand(AddRemasterAudioCmd())
-	root.AddCommand(PromoteRemasterAudioCmd())
 	root.AddCommand(DumpMetadataEmbedsCmd())
 
 	//video

@@ -151,7 +151,6 @@ func (d Dialog) Proto(matchedRow bool) *api.Dialog {
 	dialog := &api.Dialog{
 		Id:             d.ID,
 		Pos:            int32(d.Position),
-		OffsetSec:      int64(d.Timestamp.Seconds()),
 		OffsetMs:       int32(d.Timestamp.Milliseconds()),
 		OffsetInferred: d.TimestampInferred,
 		OffsetDistance: int32(d.TimestampDistance),
@@ -168,12 +167,10 @@ func (d Dialog) Proto(matchedRow bool) *api.Dialog {
 }
 
 type Media struct {
-	VideoFileName             string `json:"video_file_name"`
-	VideoDurationMs           int64  `json:"video_duration_ms"`
-	AudioFileName             string `json:"audio_file_name"`
-	AudioDurationMs           int64  `json:"audio_duration_ms"`
-	RemasteredAudioFileName   string `json:"remastered_audio_file_name"`
-	RemasteredAudioDurationMs int64  `json:"remastered_audio_duration_ms"`
+	VideoFileName   string `json:"video_file_name"`
+	VideoDurationMs int64  `json:"video_duration_ms"`
+	AudioFileName   string `json:"audio_file_name"`
+	AudioDurationMs int64  `json:"audio_duration_ms"`
 	// tell the UI to only expose minimal audio (e.g. in the editor).
 	AudioRestricted bool `json:"audio_restricted"`
 }
@@ -181,7 +178,7 @@ type Media struct {
 func (m Media) Proto() *api.Media {
 	return &api.Media{
 		Video:           m.VideoFileName != "",
-		Audio:           m.AudioFileName != "" || m.RemasteredAudioFileName != "",
+		Audio:           m.AudioFileName != "",
 		AudioRestricted: m.AudioRestricted,
 	}
 }

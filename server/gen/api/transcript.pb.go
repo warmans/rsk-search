@@ -1164,7 +1164,6 @@ type Dialog struct {
 	Metadata       map[string]string      `protobuf:"bytes,6,rep,name=metadata,proto3" json:"metadata,omitempty" protobuf_key:"bytes,1,opt,name=key" protobuf_val:"bytes,2,opt,name=value"`
 	IsMatchedRow   bool                   `protobuf:"varint,8,opt,name=is_matched_row,json=isMatchedRow,proto3" json:"is_matched_row,omitempty"`
 	Notable        bool                   `protobuf:"varint,9,opt,name=notable,proto3" json:"notable,omitempty"`
-	OffsetSec      int64                  `protobuf:"varint,10,opt,name=offset_sec,json=offsetSec,proto3" json:"offset_sec,omitempty"` //deprecated
 	OffsetInferred bool                   `protobuf:"varint,11,opt,name=offset_inferred,json=offsetInferred,proto3" json:"offset_inferred,omitempty"`
 	OffsetDistance int32                  `protobuf:"varint,12,opt,name=offset_distance,json=offsetDistance,proto3" json:"offset_distance,omitempty"`
 	OffsetMs       int32                  `protobuf:"varint,13,opt,name=offset_ms,json=offsetMs,proto3" json:"offset_ms,omitempty"`
@@ -1255,13 +1254,6 @@ func (x *Dialog) GetNotable() bool {
 	return false
 }
 
-func (x *Dialog) GetOffsetSec() int64 {
-	if x != nil {
-		return x.OffsetSec
-	}
-	return 0
-}
-
 func (x *Dialog) GetOffsetInferred() bool {
 	if x != nil {
 		return x.OffsetInferred
@@ -1329,10 +1321,6 @@ func (x *Dialog) SetNotable(v bool) {
 	x.Notable = v
 }
 
-func (x *Dialog) SetOffsetSec(v int64) {
-	x.OffsetSec = v
-}
-
 func (x *Dialog) SetOffsetInferred(v bool) {
 	x.OffsetInferred = v
 }
@@ -1364,7 +1352,6 @@ type Dialog_builder struct {
 	Metadata       map[string]string
 	IsMatchedRow   bool
 	Notable        bool
-	OffsetSec      int64
 	OffsetInferred bool
 	OffsetDistance int32
 	OffsetMs       int32
@@ -1384,7 +1371,6 @@ func (b0 Dialog_builder) Build() *Dialog {
 	x.Metadata = b.Metadata
 	x.IsMatchedRow = b.IsMatchedRow
 	x.Notable = b.Notable
-	x.OffsetSec = b.OffsetSec
 	x.OffsetInferred = b.OffsetInferred
 	x.OffsetDistance = b.OffsetDistance
 	x.OffsetMs = b.OffsetMs
@@ -5400,7 +5386,7 @@ const file_transcript_proto_rawDesc = "" +
 	"\x14RatingBreakdownEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
 	"\x05value\x18\x02 \x01(\x02R\x05value:\x028\x01B\x0f\n" +
-	"\r_rating_score\"\xcd\x04\n" +
+	"\r_rating_score\"\xae\x04\n" +
 	"\x06Dialog\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x10\n" +
 	"\x03pos\x18\x02 \x01(\x05R\x03pos\x12*\n" +
@@ -5409,10 +5395,7 @@ const file_transcript_proto_rawDesc = "" +
 	"\acontent\x18\x05 \x01(\tR\acontent\x125\n" +
 	"\bmetadata\x18\x06 \x03(\v2\x19.rsk.Dialog.MetadataEntryR\bmetadata\x12$\n" +
 	"\x0eis_matched_row\x18\b \x01(\bR\fisMatchedRow\x12\x18\n" +
-	"\anotable\x18\t \x01(\bR\anotable\x12\x1d\n" +
-	"\n" +
-	"offset_sec\x18\n" +
-	" \x01(\x03R\toffsetSec\x12'\n" +
+	"\anotable\x18\t \x01(\bR\anotable\x12'\n" +
 	"\x0foffset_inferred\x18\v \x01(\bR\x0eoffsetInferred\x12'\n" +
 	"\x0foffset_distance\x18\f \x01(\x05R\x0eoffsetDistance\x12\x1b\n" +
 	"\toffset_ms\x18\r \x01(\x05R\boffsetMs\x12\x1f\n" +

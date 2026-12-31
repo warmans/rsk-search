@@ -452,11 +452,6 @@
         "notable": {
           "type": "boolean"
         },
-        "offsetSec": {
-          "type": "string",
-          "format": "int64",
-          "title": "deprecated"
-        },
         "offsetInferred": {
           "type": "boolean"
         },
