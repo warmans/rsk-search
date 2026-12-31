@@ -1,6 +1,29 @@
 import { ChangeDetectionStrategy, Component, Input, OnInit } from '@angular/core';
 import { marked } from 'marked';
-import { DomSanitizer } from '@angular/platform-browser';
+import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import DOMPurify, { type Config as SanitizeConfig } from 'dompurify';
+
+// marked copies raw HTML from the source into its output, so anything a contributor writes reaches the DOM unless
+// it is removed here. Embeds are only ever produced by the image renderer below, for this fixed set of providers,
+// so iframes pointing anywhere else are dropped.
+const EMBEDDED_MEDIA_SRC =
+  /^(?:https?:)?\/\/(?:www\.youtube\.com\/embed\/|player\.vimeo\.com\/video\/|www\.viddler\.com\/player\/|www\.dailymotion\.com\/embed\/video\/)/;
+
+DOMPurify.addHook('afterSanitizeAttributes', (node: Element) => {
+  if (node.tagName === 'IFRAME' && !EMBEDDED_MEDIA_SRC.test(node.getAttribute('src') || '')) {
+    node.remove();
+  }
+});
+
+const SANITIZE_OPTIONS: SanitizeConfig = {
+  // The defaults also permit SVG and MathML, which this content never uses.
+  USE_PROFILES: { html: true },
+  ADD_TAGS: ['iframe'],
+  ADD_ATTR: ['allowfullscreen', 'webkitallowfullscreen', 'mozallowfullscreen', 'frameborder'],
+  // Allowed by default, but nothing in transcript or changelog content needs them and each can be used to
+  // replace the page the reviewer is looking at.
+  FORBID_TAGS: ['style', 'form', 'input', 'button', 'select', 'textarea', 'option', 'optgroup'],
+};
 
 @Component({
   selector: 'app-markdown',
@@ -21,9 +44,9 @@ export class MarkdownComponent implements OnInit {
 
   private _raw: string;
 
-  renderedHTML: any;
+  renderedHTML: SafeHtml;
 
-  constructor(public sanitizer: DomSanitizer) {}
+  constructor(private sanitizer: DomSanitizer) {}
 
   ngOnInit(): void {}
 
@@ -74,18 +97,18 @@ export class MarkdownComponent implements OnInit {
       var Html5 = mediaParseIdFromUrl('html5', url);
       let res = '';
       if (YouTube !== undefined) {
-        res = create_iframe('//www.youtube.com/embed/' + YouTube, title, alt, height, width);
+        res = create_iframe('//www.youtube.com/embed/' + sanitize(YouTube), title, alt, height, width);
       } else if (Vimeo !== undefined) {
-        res = create_iframe('//player.vimeo.com/video/' + Vimeo + '?api=1', title, alt, height, width);
+        res = create_iframe('//player.vimeo.com/video/' + sanitize(Vimeo) + '?api=1', title, alt, height, width);
       } else if (Viddler !== undefined) {
-        res = create_iframe('//www.viddler.com/player/' + Viddler, title, alt, height, width);
+        res = create_iframe('//www.viddler.com/player/' + sanitize(Viddler), title, alt, height, width);
       } else if (DailyMotion !== undefined) {
-        res = create_iframe('//www.dailymotion.com/embed/video/' + DailyMotion, title, alt, height, width);
+        res = create_iframe('//www.dailymotion.com/embed/video/' + sanitize(DailyMotion), title, alt, height, width);
       } else if (Html5) {
         res = '<video';
         if (height) res += ' height="' + height + '"';
         if (width) res += ' width="' + width + '"';
-        res += ' controls><source src="' + Html5['link'] + '" type="video/' + Html5['extension'] + '">';
+        res += ' controls><source src="' + sanitize(Html5['link']) + '" type="video/' + Html5['extension'] + '">';
         if (alt) res += sanitize(alt);
         res += '</video>';
       } else {
@@ -102,7 +125,7 @@ export class MarkdownComponent implements OnInit {
     let markd = marked.setOptions({
       renderer: renderer,
     });
-    this.renderedHTML = markd(this.raw);
+    this.renderedHTML = this.sanitizer.bypassSecurityTrustHtml(DOMPurify.sanitize(markd(this.raw) as string, SANITIZE_OPTIONS));
   }
 }
 
