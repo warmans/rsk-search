@@ -87,3 +87,7 @@ port: http://localhost:4200
 2. Update `./deploy/docker-compose.yaml` with correct image names/versions and credentials.
 3. Copy docker-compose file to your server.
 4. Run `docker-compose up -d`
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
