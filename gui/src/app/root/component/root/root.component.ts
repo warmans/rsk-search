@@ -1,9 +1,8 @@
 import { Component, EventEmitter, OnDestroy, OnInit, Renderer2 } from '@angular/core';
 import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { Claims, SessionService } from 'module/core/service/session/session.service';
-import { catchError, finalize, map, switchMap, takeUntil } from 'rxjs/operators';
-import { EMPTY } from 'rxjs';
-import { RskQuotas, RskRandomQuote, RskTranscript } from 'lib/api-client/models';
+import { finalize, takeUntil } from 'rxjs/operators';
+import { RskQuotas, RskRandomQuote } from 'lib/api-client/models';
 import { SearchAPIClient } from 'lib/api-client/services/search';
 import { QuotaService } from 'module/core/service/quota/quota.service';
 import { AlertService } from 'module/core/service/alert/alert.service';
@@ -121,36 +120,23 @@ export class RootComponent implements OnInit, OnDestroy {
     this.apiClient
       .getRandomQuote()
       .pipe(
-        switchMap((quote: RskRandomQuote) => {
-          if (!quote.epid || quote.pos === undefined) {
-            throw new Error('Random quote response did not include an episode and position.');
-          }
-          return this.apiClient.getTranscript({ epid: quote.epid }).pipe(map((transcript: RskTranscript) => ({ quote, transcript })));
-        }),
-        catchError((err) => {
-          console.error('failed to play random clip', err);
-          this.alertService.danger('Failed to play a random clip');
-          return EMPTY;
-        }),
         finalize(() => {
           this.randomClipLoading = false;
         }),
         takeUntil(this.destroy$),
       )
-      .subscribe(({ quote, transcript }) => {
-        const position = quote.pos;
-        if (position === undefined) {
-          return;
-        }
-
-        const line = transcript.transcript?.find((dialog) => dialog.pos === position) ?? transcript.transcript?.[position - 1];
-        const offsetMs = Math.max(0, line?.offsetMs ?? 0);
-        const episodeId = transcript.shortId || quote.epid;
-
-        this.audioService.setAudioSrcFromEpisodeName(episodeId, transcript.name || episodeId, PlayerMode.Default);
-        this.audioService.seekAudio(offsetMs / 1000);
-        this.audioService.playAudio();
-        this.router.navigate(['/ep', quote.epid], { fragment: `pos-${position}` });
+      .subscribe({
+        next: (quote: RskRandomQuote) => {
+          // the player identifies episodes by short ID e.g. xfm-S1E01 rather than ep-xfm-S1E01
+          this.audioService.setAudioSrcFromEpisodeName(quote.epid.replace(/^ep-/, ''), '', PlayerMode.Default);
+          this.audioService.seekAudio((quote.offsetMs ?? 0) / 1000);
+          this.audioService.playAudio();
+          this.router.navigate(['/ep', quote.epid], { fragment: `pos-${quote.pos}` });
+        },
+        error: (err) => {
+          console.error('failed to play random clip', err);
+          this.alertService.danger('Failed to play a random clip');
+        },
       });
   }
 }
