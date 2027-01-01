@@ -1,9 +1,12 @@
 import { Component, EventEmitter, OnDestroy, OnInit, Renderer2 } from '@angular/core';
 import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { Claims, SessionService } from 'module/core/service/session/session.service';
-import { takeUntil } from 'rxjs/operators';
-import { RskQuotas } from 'lib/api-client/models';
+import { finalize, takeUntil } from 'rxjs/operators';
+import { RskQuotas, RskRandomQuote } from 'lib/api-client/models';
+import { SearchAPIClient } from 'lib/api-client/services/search';
 import { QuotaService } from 'module/core/service/quota/quota.service';
+import { AlertService } from 'module/core/service/alert/alert.service';
+import { AudioService, PlayerMode } from 'module/core/service/audio/audio.service';
 import { RadioService } from '../../../module/core/service/radio/radio.service';
 import { SearchBarCompatComponent } from '../../../module/search/component/search-bar-compat/search-bar-compat.component';
 import { NgClass, DecimalPipe } from '@angular/common';
@@ -38,12 +41,16 @@ export class RootComponent implements OnInit, OnDestroy {
 
   quotas: RskQuotas;
   bandwidthQuotaUsedPcnt: number = 0;
+  randomClipLoading: boolean = false;
 
   constructor(
     private renderer: Renderer2,
     private router: Router,
     private session: SessionService,
     private quotaService: QuotaService,
+    private apiClient: SearchAPIClient,
+    private audioService: AudioService,
+    private alertService: AlertService,
     public radioService: RadioService,
   ) {
     session.onTokenChange.pipe(takeUntil(this.destroy$)).subscribe((token: string) => {
@@ -102,5 +109,34 @@ export class RootComponent implements OnInit, OnDestroy {
     } else {
       this.radioService.stop();
     }
+  }
+
+  playRandomClip() {
+    if (this.randomClipLoading) {
+      return;
+    }
+
+    this.randomClipLoading = true;
+    this.apiClient
+      .getRandomQuote()
+      .pipe(
+        finalize(() => {
+          this.randomClipLoading = false;
+        }),
+        takeUntil(this.destroy$),
+      )
+      .subscribe({
+        next: (quote: RskRandomQuote) => {
+          // the player identifies episodes by short ID e.g. xfm-S1E01 rather than ep-xfm-S1E01
+          this.audioService.setAudioSrcFromEpisodeName(quote.epid.replace(/^ep-/, ''), '', PlayerMode.Default);
+          this.audioService.seekAudio((quote.offsetMs ?? 0) / 1000);
+          this.audioService.playAudio();
+          this.router.navigate(['/ep', quote.epid], { fragment: `pos-${quote.pos}` });
+        },
+        error: (err) => {
+          console.error('failed to play random clip', err);
+          this.alertService.danger('Failed to play a random clip');
+        },
+      });
   }
 }
